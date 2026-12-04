@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T06:13:42+08:00",
+ "updated_at": "2026-12-04T19:37:46+08:00",
  "days": 14,
  "source": "YouTube Data API",
  "channels": [
@@ -126,8 +126,212 @@
     "segment": null,
     "duration": 2924
    },
-   "parts": [],
-   "clips": [],
+   "parts": [
+    {
+     "id": "5x8MT72tu5Q",
+     "channel": "理財達人秀",
+     "kind": "part",
+     "title": "【理財達人秀】收復42K 聽證會利空出盡？ 拚績效 低軌、CPO買中小｜李兆華、容逸燊 2026.12.03 part1",
+     "topic": "【理財達人秀】收復42K 聽證會利空出盡？ 拚績效 低軌、CPO買中小｜李兆華、容逸燊 2026.12.03 part1",
+     "raw_title": "【理財達人秀】收復42K 聽證會利空出盡？ 拚績效 低軌、CPO買中小｜李兆華、容逸燊 2026.12.03 part1",
+     "series": "理財達人秀",
+     "published": "2026-12-04",
+     "show_date": "2026-12-03",
+     "guests": [
+      "李兆華",
+      "容逸燊"
+     ],
+     "chapters": [],
+     "hashtags": [
+      "GTC",
+      "PMI",
+      "台達電"
+     ],
+     "companies": [
+      {
+       "name": "台達電",
+       "code": "2308",
+       "market": "上市"
+      }
+     ],
+     "part": 1,
+     "part_label": "",
+     "segment": null,
+     "duration": 1023
+    },
+    {
+     "id": "-qhEBkf-1eI",
+     "channel": "理財達人秀",
+     "kind": "part",
+     "title": "【理財達人秀】美基建衝電 台達電們復活！ 台光電漲停 投信買PCB｜李兆華、陳唯泰 2026.12.03 part2",
+     "topic": "【理財達人秀】美基建衝電 台達電們復活！ 台光電漲停 投信買PCB｜李兆華、陳唯泰 2026.12.03 part2",
+     "raw_title": "【理財達人秀】美基建衝電 台達電們復活！ 台光電漲停 投信買PCB｜李兆華、陳唯泰 2026.12.03 part2",
+     "series": "理財達人秀",
+     "published": "2026-12-04",
+     "show_date": "2026-12-03",
+     "guests": [
+      "李兆華",
+      "陳唯泰"
+     ],
+     "chapters": [],
+     "hashtags": [
+      "GTC",
+      "PMI",
+      "台達電"
+     ],
+     "companies": [
+      {
+       "name": "台達電",
+       "code": "2308",
+       "market": "上市"
+      },
+      {
+       "name": "台光電",
+       "code": "2383",
+       "market": "上市"
+      }
+     ],
+     "part": 2,
+     "part_label": "",
+     "segment": null,
+     "duration": 806
+    },
+    {
+     "id": "ScFSrCtnqHc",
+     "channel": "理財達人秀",
+     "kind": "part",
+     "title": "【理財達人秀】PMI動能強 5年來最猛時刻 ASIC、封測 營11月黑馬｜李兆華、陳於晨 2026.12.03 part3",
+     "topic": "【理財達人秀】PMI動能強 5年來最猛時刻 ASIC、封測 營11月黑馬｜李兆華、陳於晨 2026.12.03 part3",
+     "raw_title": "【理財達人秀】PMI動能強 5年來最猛時刻 ASIC、封測 營11月黑馬｜李兆華、陳於晨 2026.12.03 part3",
+     "series": "理財達人秀",
+     "published": "2026-12-04",
+     "show_date": "2026-12-03",
+     "guests": [
+      "李兆華",
+      "陳於晨"
+     ],
+     "chapters": [],
+     "hashtags": [
+      "GTC",
+      "PMI",
+      "台達電"
+     ],
+     "companies": [
+      {
+       "name": "台達電",
+       "code": "2308",
+       "market": "上市"
+      }
+     ],
+     "part": 3,
+     "part_label": "",
+     "segment": null,
+     "duration": 976
+    }
+   ],
+   "clips": [
+    {
+     "id": "tOxVF3-7cRo",
+     "channel": "理財達人秀",
+     "kind": "clip",
+     "title": "陳於晨獨家！11月營收誰能爆衝？南電年增九成欣興挑戰200億 旺矽財測保守大幅超預期！🔥🚀 feat.陳於晨",
+     "topic": "陳於晨獨家！11月營收誰能爆衝？南電年增九成欣興挑戰200億 旺矽財測保守大幅超預期！🔥🚀 feat.陳於晨",
+     "raw_title": "👑 陳於晨獨家！11月營收誰能爆衝？南電年增九成欣興挑戰200億 旺矽財測保守大幅超預期！🔥🚀 feat.陳於晨 #理財達人秀",
+     "series": "",
+     "published": "2026-12-04",
+     "show_date": "2026-12-04",
+     "guests": [
+      "陳於晨"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [
+      {
+       "name": "欣興",
+       "code": "3037",
+       "market": "上市"
+      },
+      {
+       "name": "南電",
+       "code": "8046",
+       "market": "上市"
+      },
+      {
+       "name": "旺矽",
+       "code": "6223",
+       "market": "上櫃"
+      }
+     ],
+     "part": null,
+     "part_label": "",
+     "segment": null,
+     "duration": 58
+    },
+    {
+     "id": "SnLPUguwxH0",
+     "channel": "理財達人秀",
+     "kind": "clip",
+     "title": "選股教練陳唯泰親授！電源雙雄誰是指標股？光寶科率先漲停跑比台達電快 雙腳底突破拉回找買點！💸 feat.陳唯泰",
+     "topic": "選股教練陳唯泰親授！電源雙雄誰是指標股？光寶科率先漲停跑比台達電快 雙腳底突破拉回找買點！💸 feat.陳唯泰",
+     "raw_title": "👑 選股教練陳唯泰親授！電源雙雄誰是指標股？光寶科率先漲停跑比台達電快 雙腳底突破拉回找買點！💸 feat.陳唯泰 #理財達人秀",
+     "series": "",
+     "published": "2026-12-04",
+     "show_date": "2026-12-04",
+     "guests": [
+      "陳唯泰"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [
+      {
+       "name": "光寶科",
+       "code": "2301",
+       "market": "上市"
+      },
+      {
+       "name": "台達電",
+       "code": "2308",
+       "market": "上市"
+      }
+     ],
+     "part": null,
+     "part_label": "",
+     "segment": null,
+     "duration": 62
+    },
+    {
+     "id": "LC9dN58z7OQ",
+     "channel": "理財達人秀",
+     "kind": "clip",
+     "title": "股科大夫親授！CPO全面低檔轉強？光聖本益比不到10倍散戶洗乾淨 波若威明年EPS跳升3倍！🔥 feat.容逸燊",
+     "topic": "股科大夫親授！CPO全面低檔轉強？光聖本益比不到10倍散戶洗乾淨 波若威明年EPS跳升3倍！🔥 feat.容逸燊",
+     "raw_title": "👑 股科大夫親授！CPO全面低檔轉強？光聖本益比不到10倍散戶洗乾淨 波若威明年EPS跳升3倍！🔥 feat.容逸燊 #理財達人秀",
+     "series": "",
+     "published": "2026-12-04",
+     "show_date": "2026-12-04",
+     "guests": [
+      "容逸燊"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [
+      {
+       "name": "波若威",
+       "code": "3163",
+       "market": "上櫃"
+      },
+      {
+       "name": "光聖",
+       "code": "6442",
+       "market": "上市"
+      }
+     ],
+     "part": null,
+     "part_label": "",
+     "segment": null,
+     "duration": 57
+    }
+   ],
    "guests": [
     "容逸燊",
     "陳唯泰",
@@ -138,11 +342,47 @@
      "name": "台達電",
      "code": "2308",
      "market": "上市",
-     "count": 1
+     "count": 5
     },
     {
      "name": "台光電",
      "code": "2383",
+     "market": "上市",
+     "count": 2
+    },
+    {
+     "name": "欣興",
+     "code": "3037",
+     "market": "上市",
+     "count": 1
+    },
+    {
+     "name": "南電",
+     "code": "8046",
+     "market": "上市",
+     "count": 1
+    },
+    {
+     "name": "旺矽",
+     "code": "6223",
+     "market": "上櫃",
+     "count": 1
+    },
+    {
+     "name": "光寶科",
+     "code": "2301",
+     "market": "上市",
+     "count": 1
+    },
+    {
+     "name": "波若威",
+     "code": "3163",
+     "market": "上櫃",
+     "count": 1
+    },
+    {
+     "name": "光聖",
+     "code": "6442",
      "market": "上市",
      "count": 1
     }
@@ -3607,6 +3847,51 @@
   {
    "channel": "孫慶龍",
    "format": "single",
+   "date": "2026-11-29",
+   "full": {
+    "id": "4wJv1SEcmII",
+    "channel": "孫慶龍",
+    "kind": "single",
+    "title": "台股會跌到哪裡？聯電（2303）可以買嗎？",
+    "topic": "台股會跌到哪裡？聯電（2303）可以買嗎？",
+    "raw_title": "台股會跌到哪裡？聯電（2303）可以買嗎？",
+    "series": "",
+    "published": "2026-11-29",
+    "show_date": "2026-11-29",
+    "guests": [],
+    "chapters": [],
+    "hashtags": [],
+    "companies": [
+     {
+      "name": "聯電",
+      "code": "2303",
+      "market": "上市"
+     }
+    ],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": null
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "孫慶龍",
+   "title": "台股會跌到哪裡？聯電（2303）可以買嗎？",
+   "series": "",
+   "companies": [
+    {
+     "name": "聯電",
+     "code": "2303",
+     "market": "上市",
+     "count": 1
+    }
+   ],
+   "hashtags": []
+  },
+  {
+   "channel": "孫慶龍",
+   "format": "single",
    "date": "2026-11-27",
    "full": {
     "id": "BDKiHkmPtZc",
@@ -3832,6 +4117,91 @@
    "host": "闕又上",
    "title": "你總是心太軟，寧可割肉，不願割愛！",
    "series": "又上財經#387",
+   "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "游庭皓",
+   "format": "single",
+   "date": "2026-12-04",
+   "full": {
+    "id": "7FXOUkCMzDQ",
+    "channel": "游庭皓",
+    "kind": "single",
+    "title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
+    "topic": "老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?",
+    "raw_title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
+    "series": "早晨財經速解讀",
+    "published": "2026-12-04",
+    "show_date": "2026-12-04",
+    "guests": [],
+    "chapters": [
+     {
+      "time": "00:00",
+      "topic": "市場總覽"
+     },
+     {
+      "time": "02:00",
+      "topic": "兩黨圍攻"
+     },
+     {
+      "time": "04:50",
+      "topic": "Megaspeed疑雲"
+     },
+     {
+      "time": "06:50",
+      "topic": "愛情時間軸"
+     },
+     {
+      "time": "09:10",
+      "topic": "法務長證詞"
+     },
+     {
+      "time": "11:00",
+      "topic": "Jensen聽證"
+     },
+     {
+      "time": "13:20",
+      "topic": "東亞漏洞補足"
+     },
+     {
+      "time": "15:30",
+      "topic": "台灣人半導體"
+     },
+     {
+      "time": "18:40",
+      "topic": "流動性告急"
+     },
+     {
+      "time": "23:50",
+      "topic": "名目與體感經濟"
+     },
+     {
+      "time": "27:00",
+      "topic": "比特幣風暴"
+     },
+     {
+      "time": "29:00",
+      "topic": "資安風暴"
+     },
+     {
+      "time": "32:50",
+      "topic": "讓AI為你投資"
+     }
+    ],
+    "hashtags": [],
+    "companies": [],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 2170
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "游庭皓",
+   "title": "老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?",
+   "series": "早晨財經速解讀",
    "companies": [],
    "hashtags": []
   },
@@ -16463,6 +16833,345 @@
    "part_label": "",
    "segment": null,
    "duration": 57
+  },
+  {
+   "id": "tOxVF3-7cRo",
+   "channel": "理財達人秀",
+   "kind": "clip",
+   "title": "陳於晨獨家！11月營收誰能爆衝？南電年增九成欣興挑戰200億 旺矽財測保守大幅超預期！🔥🚀 feat.陳於晨",
+   "topic": "陳於晨獨家！11月營收誰能爆衝？南電年增九成欣興挑戰200億 旺矽財測保守大幅超預期！🔥🚀 feat.陳於晨",
+   "raw_title": "👑 陳於晨獨家！11月營收誰能爆衝？南電年增九成欣興挑戰200億 旺矽財測保守大幅超預期！🔥🚀 feat.陳於晨 #理財達人秀",
+   "series": "",
+   "published": "2026-12-04",
+   "show_date": "2026-12-04",
+   "guests": [
+    "陳於晨"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "欣興",
+     "code": "3037",
+     "market": "上市"
+    },
+    {
+     "name": "南電",
+     "code": "8046",
+     "market": "上市"
+    },
+    {
+     "name": "旺矽",
+     "code": "6223",
+     "market": "上櫃"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 58
+  },
+  {
+   "id": "SnLPUguwxH0",
+   "channel": "理財達人秀",
+   "kind": "clip",
+   "title": "選股教練陳唯泰親授！電源雙雄誰是指標股？光寶科率先漲停跑比台達電快 雙腳底突破拉回找買點！💸 feat.陳唯泰",
+   "topic": "選股教練陳唯泰親授！電源雙雄誰是指標股？光寶科率先漲停跑比台達電快 雙腳底突破拉回找買點！💸 feat.陳唯泰",
+   "raw_title": "👑 選股教練陳唯泰親授！電源雙雄誰是指標股？光寶科率先漲停跑比台達電快 雙腳底突破拉回找買點！💸 feat.陳唯泰 #理財達人秀",
+   "series": "",
+   "published": "2026-12-04",
+   "show_date": "2026-12-04",
+   "guests": [
+    "陳唯泰"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "光寶科",
+     "code": "2301",
+     "market": "上市"
+    },
+    {
+     "name": "台達電",
+     "code": "2308",
+     "market": "上市"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 62
+  },
+  {
+   "id": "LC9dN58z7OQ",
+   "channel": "理財達人秀",
+   "kind": "clip",
+   "title": "股科大夫親授！CPO全面低檔轉強？光聖本益比不到10倍散戶洗乾淨 波若威明年EPS跳升3倍！🔥 feat.容逸燊",
+   "topic": "股科大夫親授！CPO全面低檔轉強？光聖本益比不到10倍散戶洗乾淨 波若威明年EPS跳升3倍！🔥 feat.容逸燊",
+   "raw_title": "👑 股科大夫親授！CPO全面低檔轉強？光聖本益比不到10倍散戶洗乾淨 波若威明年EPS跳升3倍！🔥 feat.容逸燊 #理財達人秀",
+   "series": "",
+   "published": "2026-12-04",
+   "show_date": "2026-12-04",
+   "guests": [
+    "容逸燊"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "波若威",
+     "code": "3163",
+     "market": "上櫃"
+    },
+    {
+     "name": "光聖",
+     "code": "6442",
+     "market": "上市"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 57
+  },
+  {
+   "id": "ScFSrCtnqHc",
+   "channel": "理財達人秀",
+   "kind": "part",
+   "title": "【理財達人秀】PMI動能強 5年來最猛時刻 ASIC、封測 營11月黑馬｜李兆華、陳於晨 2026.12.03 part3",
+   "topic": "【理財達人秀】PMI動能強 5年來最猛時刻 ASIC、封測 營11月黑馬｜李兆華、陳於晨 2026.12.03 part3",
+   "raw_title": "【理財達人秀】PMI動能強 5年來最猛時刻 ASIC、封測 營11月黑馬｜李兆華、陳於晨 2026.12.03 part3",
+   "series": "理財達人秀",
+   "published": "2026-12-04",
+   "show_date": "2026-12-03",
+   "guests": [
+    "李兆華",
+    "陳於晨"
+   ],
+   "chapters": [],
+   "hashtags": [
+    "GTC",
+    "PMI",
+    "台達電"
+   ],
+   "companies": [
+    {
+     "name": "台達電",
+     "code": "2308",
+     "market": "上市"
+    }
+   ],
+   "part": 3,
+   "part_label": "",
+   "segment": null,
+   "duration": 976
+  },
+  {
+   "id": "-qhEBkf-1eI",
+   "channel": "理財達人秀",
+   "kind": "part",
+   "title": "【理財達人秀】美基建衝電 台達電們復活！ 台光電漲停 投信買PCB｜李兆華、陳唯泰 2026.12.03 part2",
+   "topic": "【理財達人秀】美基建衝電 台達電們復活！ 台光電漲停 投信買PCB｜李兆華、陳唯泰 2026.12.03 part2",
+   "raw_title": "【理財達人秀】美基建衝電 台達電們復活！ 台光電漲停 投信買PCB｜李兆華、陳唯泰 2026.12.03 part2",
+   "series": "理財達人秀",
+   "published": "2026-12-04",
+   "show_date": "2026-12-03",
+   "guests": [
+    "李兆華",
+    "陳唯泰"
+   ],
+   "chapters": [],
+   "hashtags": [
+    "GTC",
+    "PMI",
+    "台達電"
+   ],
+   "companies": [
+    {
+     "name": "台達電",
+     "code": "2308",
+     "market": "上市"
+    },
+    {
+     "name": "台光電",
+     "code": "2383",
+     "market": "上市"
+    }
+   ],
+   "part": 2,
+   "part_label": "",
+   "segment": null,
+   "duration": 806
+  },
+  {
+   "id": "5x8MT72tu5Q",
+   "channel": "理財達人秀",
+   "kind": "part",
+   "title": "【理財達人秀】收復42K 聽證會利空出盡？ 拚績效 低軌、CPO買中小｜李兆華、容逸燊 2026.12.03 part1",
+   "topic": "【理財達人秀】收復42K 聽證會利空出盡？ 拚績效 低軌、CPO買中小｜李兆華、容逸燊 2026.12.03 part1",
+   "raw_title": "【理財達人秀】收復42K 聽證會利空出盡？ 拚績效 低軌、CPO買中小｜李兆華、容逸燊 2026.12.03 part1",
+   "series": "理財達人秀",
+   "published": "2026-12-04",
+   "show_date": "2026-12-03",
+   "guests": [
+    "李兆華",
+    "容逸燊"
+   ],
+   "chapters": [],
+   "hashtags": [
+    "GTC",
+    "PMI",
+    "台達電"
+   ],
+   "companies": [
+    {
+     "name": "台達電",
+     "code": "2308",
+     "market": "上市"
+    }
+   ],
+   "part": 1,
+   "part_label": "",
+   "segment": null,
+   "duration": 1023
+  },
+  {
+   "id": "4wJv1SEcmII",
+   "channel": "孫慶龍",
+   "kind": "single",
+   "title": "台股會跌到哪裡？聯電（2303）可以買嗎？",
+   "topic": "台股會跌到哪裡？聯電（2303）可以買嗎？",
+   "raw_title": "台股會跌到哪裡？聯電（2303）可以買嗎？",
+   "series": "",
+   "published": "2026-11-29",
+   "show_date": "2026-11-29",
+   "guests": [],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "聯電",
+     "code": "2303",
+     "market": "上市"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": null
+  },
+  {
+   "id": "cbdgOROvjho",
+   "channel": "闕又上",
+   "kind": "single",
+   "title": "【又上生活漫談# 320】讀你千遍也不厭倦 | 2026 論壇大會 開放報名（台北TICC） | 會員訂閱 | 闕又上 2026.12.04",
+   "topic": "讀你千遍也不厭倦",
+   "raw_title": "【又上生活漫談# 320】讀你千遍也不厭倦 | 2026 論壇大會 開放報名（台北TICC） | 會員訂閱 | 闕又上 2026.12.04",
+   "series": "又上生活漫談#320",
+   "published": "2026-12-04",
+   "show_date": "2026-12-04",
+   "guests": [],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 802
+  },
+  {
+   "id": "7FXOUkCMzDQ",
+   "channel": "游庭皓",
+   "kind": "single",
+   "title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
+   "topic": "老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?",
+   "raw_title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
+   "series": "早晨財經速解讀",
+   "published": "2026-12-04",
+   "show_date": "2026-12-04",
+   "guests": [],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "市場總覽"
+    },
+    {
+     "time": "02:00",
+     "topic": "兩黨圍攻"
+    },
+    {
+     "time": "04:50",
+     "topic": "Megaspeed疑雲"
+    },
+    {
+     "time": "06:50",
+     "topic": "愛情時間軸"
+    },
+    {
+     "time": "09:10",
+     "topic": "法務長證詞"
+    },
+    {
+     "time": "11:00",
+     "topic": "Jensen聽證"
+    },
+    {
+     "time": "13:20",
+     "topic": "東亞漏洞補足"
+    },
+    {
+     "time": "15:30",
+     "topic": "台灣人半導體"
+    },
+    {
+     "time": "18:40",
+     "topic": "流動性告急"
+    },
+    {
+     "time": "23:50",
+     "topic": "名目與體感經濟"
+    },
+    {
+     "time": "27:00",
+     "topic": "比特幣風暴"
+    },
+    {
+     "time": "29:00",
+     "topic": "資安風暴"
+    },
+    {
+     "time": "32:50",
+     "topic": "讓AI為你投資"
+    }
+   ],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 2170
+  },
+  {
+   "id": "qVBeycdP1aA",
+   "channel": "錢線百分百",
+   "kind": "skip",
+   "title": "錢線百分百1204台股觀盤重點#shorts",
+   "topic": "錢線百分百1204台股觀盤重點#shorts",
+   "raw_title": "錢線百分百1204台股觀盤重點#shorts",
+   "series": "",
+   "published": "2026-12-04",
+   "show_date": "2026-12-04",
+   "guests": [
+    "shorts"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 56
   }
  ]
 }
