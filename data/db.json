@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-03T22:16:03.529093",
-  "total": 87,
+  "generated_at": "2026-12-04T18:54:40.772669",
+  "total": 88,
   "articles": [
+    {
+      "slug": "2026-12-04-brief",
+      "filename": "news/2026-12-04-brief.md",
+      "title": "新聞快訊 (2026-12-04 週五)",
+      "date": "2026-12-04",
+      "week": "2026-W49",
+      "category": "新聞快訊",
+      "regions": [
+        "韓國",
+        "中國大陸",
+        "美國",
+        "歐洲",
+        "台灣",
+        "日本"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Samsung",
+        "Tesla",
+        "TSMC",
+        "SK Hynix",
+        "Micron",
+        "Intel",
+        "Meta",
+        "Acer",
+        "Marvell"
+      ],
+      "tags": [
+        "新聞快訊",
+        "半導體",
+        "AI 供應鏈"
+      ],
+      "summary": "本日抓取 149 則半導體與 AI 供應鏈相關新聞,涵蓋 6 個區域、10 家主要公司。",
+      "cover_image": "",
+      "word_count": 44317
+    },
     {
       "slug": "2026-12-03-brief",
       "filename": "news/2026-12-03-brief.md",
