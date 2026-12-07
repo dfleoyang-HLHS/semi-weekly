@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T12:10:23+08:00",
+ "updated_at": "2026-12-07T12:25:59+08:00",
  "days": 14,
  "source": "YouTube Data API",
  "channels": [
@@ -3437,6 +3437,51 @@
   {
    "channel": "孫慶龍",
    "format": "single",
+   "date": "2026-12-06",
+   "full": {
+    "id": "wjeUY1iaAfQ",
+    "channel": "孫慶龍",
+    "kind": "single",
+    "title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
+    "topic": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
+    "raw_title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
+    "series": "",
+    "published": "2026-12-06",
+    "show_date": "2026-12-06",
+    "guests": [],
+    "chapters": [],
+    "hashtags": [],
+    "companies": [
+     {
+      "name": "台達電",
+      "code": "2308",
+      "market": "上市"
+     }
+    ],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 1561
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "孫慶龍",
+   "title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
+   "series": "",
+   "companies": [
+    {
+     "name": "台達電",
+     "code": "2308",
+     "market": "上市",
+     "count": 1
+    }
+   ],
+   "hashtags": []
+  },
+  {
+   "channel": "孫慶龍",
+   "format": "single",
    "date": "2026-12-04",
    "full": {
     "id": "4wJv1SEcmII",
@@ -3698,51 +3743,6 @@
    "hashtags": []
   },
   {
-   "channel": "孫慶龍",
-   "format": "single",
-   "date": "2026-11-22",
-   "full": {
-    "id": "7ppGlOmYcIg",
-    "channel": "孫慶龍",
-    "kind": "single",
-    "title": "孫慶龍放棄鴻海(2317)了嗎？",
-    "topic": "孫慶龍放棄鴻海(2317)了嗎？",
-    "raw_title": "孫慶龍放棄鴻海(2317)了嗎？",
-    "series": "",
-    "published": "2026-11-22",
-    "show_date": "2026-11-22",
-    "guests": [],
-    "chapters": [],
-    "hashtags": [],
-    "companies": [
-     {
-      "name": "鴻海",
-      "code": "2317",
-      "market": "上市"
-     }
-    ],
-    "part": null,
-    "part_label": "",
-    "segment": null,
-    "duration": 1176
-   },
-   "parts": [],
-   "clips": [],
-   "guests": [],
-   "host": "孫慶龍",
-   "title": "孫慶龍放棄鴻海(2317)了嗎？",
-   "series": "",
-   "companies": [
-    {
-     "name": "鴻海",
-     "code": "2317",
-     "market": "上市",
-     "count": 1
-    }
-   ],
-   "hashtags": []
-  },
-  {
    "channel": "闕又上",
    "format": "single",
    "date": "2026-11-30",
@@ -3804,6 +3804,92 @@
    "title": "你總是心太軟，寧可割肉，不願割愛！",
    "series": "又上財經#387",
    "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "游庭皓",
+   "format": "single",
+   "date": "2026-12-07",
+   "full": {
+    "id": "QKbaAihYQMQ",
+    "channel": "游庭皓",
+    "kind": "single",
+    "title": "2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】",
+    "topic": "輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?",
+    "raw_title": "2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】",
+    "series": "早晨財經速解讀",
+    "published": "2026-12-07",
+    "show_date": "2026-12-07",
+    "guests": [],
+    "chapters": [
+     {
+      "time": "00:00",
+      "topic": "市場總覽"
+     },
+     {
+      "time": "04:40",
+      "topic": "情緒放大"
+     },
+     {
+      "time": "07:00",
+      "topic": "比特幣衝擊"
+     },
+     {
+      "time": "11:00",
+      "topic": "美股位階"
+     },
+     {
+      "time": "14:00",
+      "topic": "超額流動性"
+     },
+     {
+      "time": "17:00",
+      "topic": "美股台股追蹤"
+     },
+     {
+      "time": "20:30",
+      "topic": "青樓韻語"
+     },
+     {
+      "time": "23:10",
+      "topic": "輝達風暴"
+     },
+     {
+      "time": "28:20",
+      "topic": "多重博弈"
+     },
+     {
+      "time": "31:10",
+      "topic": "總結"
+     }
+    ],
+    "hashtags": [],
+    "companies": [
+     {
+      "name": "輝達",
+      "code": "NVDA",
+      "market": "美股"
+     }
+    ],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 1988
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "游庭皓",
+   "title": "輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?",
+   "series": "早晨財經速解讀",
+   "companies": [
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股",
+     "count": 1
+    }
+   ],
    "hashtags": []
   },
   {
@@ -8523,62 +8609,6 @@
   }
  ],
  "videos": [
-  {
-   "id": "7ppGlOmYcIg",
-   "channel": "孫慶龍",
-   "kind": "single",
-   "title": "孫慶龍放棄鴻海(2317)了嗎？",
-   "topic": "孫慶龍放棄鴻海(2317)了嗎？",
-   "raw_title": "孫慶龍放棄鴻海(2317)了嗎？",
-   "series": "",
-   "published": "2026-11-22",
-   "show_date": "2026-11-22",
-   "guests": [],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [
-    {
-     "name": "鴻海",
-     "code": "2317",
-     "market": "上市"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 1176
-  },
-  {
-   "id": "10CyB2yGH7o",
-   "channel": "闕又上",
-   "kind": "single",
-   "title": "槓桿遇上股災有多可怕？老師用自己的帳戶示範｜#學員真心話",
-   "topic": "槓桿遇上股災有多可怕？老師用自己的帳戶示範",
-   "raw_title": "槓桿遇上股災有多可怕？老師用自己的帳戶示範｜#學員真心話 #shorts #又上財經學院",
-   "series": "",
-   "published": "2026-11-22",
-   "show_date": "2026-11-22",
-   "guests": [
-    "#學員真心話 #shorts #又上財經學院"
-   ],
-   "chapters": [],
-   "hashtags": [
-    "闕又上",
-    "又上財經學院",
-    "論壇大會",
-    "學員見證",
-    "投資理財",
-    "槓桿",
-    "股災",
-    "shorts",
-    "學員真心話"
-   ],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 63
-  },
   {
    "id": "wUTABzLMekc",
    "channel": "游庭皓",
@@ -16289,6 +16319,97 @@
    "part_label": "上集",
    "segment": null,
    "duration": 2900
+  },
+  {
+   "id": "wjeUY1iaAfQ",
+   "channel": "孫慶龍",
+   "kind": "single",
+   "title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
+   "topic": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
+   "raw_title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
+   "series": "",
+   "published": "2026-12-06",
+   "show_date": "2026-12-06",
+   "guests": [],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "台達電",
+     "code": "2308",
+     "market": "上市"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 1561
+  },
+  {
+   "id": "QKbaAihYQMQ",
+   "channel": "游庭皓",
+   "kind": "single",
+   "title": "2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】",
+   "topic": "輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?",
+   "raw_title": "2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】",
+   "series": "早晨財經速解讀",
+   "published": "2026-12-07",
+   "show_date": "2026-12-07",
+   "guests": [],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "市場總覽"
+    },
+    {
+     "time": "04:40",
+     "topic": "情緒放大"
+    },
+    {
+     "time": "07:00",
+     "topic": "比特幣衝擊"
+    },
+    {
+     "time": "11:00",
+     "topic": "美股位階"
+    },
+    {
+     "time": "14:00",
+     "topic": "超額流動性"
+    },
+    {
+     "time": "17:00",
+     "topic": "美股台股追蹤"
+    },
+    {
+     "time": "20:30",
+     "topic": "青樓韻語"
+    },
+    {
+     "time": "23:10",
+     "topic": "輝達風暴"
+    },
+    {
+     "time": "28:20",
+     "topic": "多重博弈"
+    },
+    {
+     "time": "31:10",
+     "topic": "總結"
+    }
+   ],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 1988
   }
  ]
 }
