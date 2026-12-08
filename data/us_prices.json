@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T02:57:59+00:00",
- "as_of": "2026-12-04",
+ "updated_at": "2026-12-08T07:11:31+00:00",
+ "as_of": "2026-12-07",
  "source": "Finnhub",
  "roe_levels": {
   "a": 30,
@@ -11,336 +11,336 @@
  "stocks": {
   "NVDA": {
    "name": "NVIDIA",
-   "price": 138.81,
-   "change": -11.76,
-   "change_pct": -7.81,
-   "prev_close": 150.57,
-   "open": 140.05,
-   "high": 141.18,
-   "low": 136.51,
-   "trade_date": "2026-12-04",
-   "ret_5d": 0.05,
-   "ret_mtd": -1.3,
-   "ret_13w": -32.9,
-   "ret_ytd": -19.27,
+   "price": 130.87,
+   "change": -7.94,
+   "change_pct": -5.72,
+   "prev_close": 138.81,
+   "open": 129.68,
+   "high": 132.46,
+   "low": 126.54,
+   "trade_date": "2026-12-07",
+   "ret_5d": -9.01,
+   "ret_mtd": -9.01,
+   "ret_13w": -39.24,
+   "ret_ytd": -25.57,
    "high_52w": 243.37,
    "low_52w": 124.5,
-   "market_cap_m": 3628737.2,
+   "market_cap_m": 3345321.0,
    "roe": 106.7,
    "roe_basis": "TTM",
    "level": "a"
   },
   "AVGO": {
    "name": "Broadcom",
-   "price": 317.18,
-   "change": -26.9,
-   "change_pct": -7.82,
-   "prev_close": 344.08,
-   "open": 328.02,
-   "high": 328.92,
-   "low": 312.8,
-   "trade_date": "2026-12-04",
-   "ret_5d": 10.16,
-   "ret_mtd": 6.1,
-   "ret_13w": -6.31,
-   "ret_ytd": -0.58,
+   "price": 310.22,
+   "change": -6.96,
+   "change_pct": -2.19,
+   "prev_close": 317.18,
+   "open": 306.62,
+   "high": 311.5,
+   "low": 300.75,
+   "trade_date": "2026-12-07",
+   "ret_5d": -2.2,
+   "ret_mtd": -2.2,
+   "ret_13w": -11.19,
+   "ret_ytd": -8.36,
    "high_52w": 495.0,
    "low_52w": 278.0,
-   "market_cap_m": 1505364.1,
+   "market_cap_m": 1474383.2,
    "roe": 43.9,
    "roe_basis": "TTM",
    "level": "a"
   },
   "AMD": {
    "name": "AMD",
-   "price": 451.14,
-   "change": -39.29,
-   "change_pct": -8.01,
-   "prev_close": 490.43,
-   "open": 465.19,
-   "high": 466.0,
-   "low": 441.35,
-   "trade_date": "2026-12-04",
-   "ret_5d": 12.74,
-   "ret_mtd": 7.01,
-   "ret_13w": -0.4,
-   "ret_ytd": 113.74,
+   "price": 428.69,
+   "change": -22.45,
+   "change_pct": -4.98,
+   "prev_close": 451.14,
+   "open": 425.52,
+   "high": 431.97,
+   "low": 417.72,
+   "trade_date": "2026-12-07",
+   "ret_5d": 5.46,
+   "ret_mtd": 5.46,
+   "ret_13w": -1.1,
+   "ret_ytd": 110.66,
    "high_52w": 658.52,
    "low_52w": 188.22,
-   "market_cap_m": 745977.3,
+   "market_cap_m": 700776.5,
    "roe": 11.6,
    "roe_basis": "TTM",
    "level": "c"
   },
   "SMCI": {
    "name": "Super Micro",
-   "price": 24.53,
-   "change": -1.4,
-   "change_pct": -5.4,
-   "prev_close": 25.93,
-   "open": 24.7,
-   "high": 25.07,
-   "low": 23.73,
-   "trade_date": "2026-12-04",
-   "ret_5d": 9.13,
-   "ret_mtd": 9.04,
-   "ret_13w": -29.92,
-   "ret_ytd": -11.41,
+   "price": 23.08,
+   "change": -1.45,
+   "change_pct": -5.91,
+   "prev_close": 24.53,
+   "open": 23.59,
+   "high": 23.59,
+   "low": 22.74,
+   "trade_date": "2026-12-07",
+   "ret_5d": 3.15,
+   "ret_mtd": 3.15,
+   "ret_13w": -35.23,
+   "ret_ytd": -16.19,
    "high_52w": 51.4,
    "low_52w": 19.48,
-   "market_cap_m": 16329.06,
+   "market_cap_m": 15165.52,
    "roe": 32.4,
    "roe_basis": "TTM",
    "level": "a"
   },
   "INTC": {
    "name": "Intel",
-   "price": 58.51,
-   "change": -4.55,
-   "change_pct": -7.22,
-   "prev_close": 63.06,
-   "open": 59.84,
-   "high": 60.19,
-   "low": 57.68,
-   "trade_date": "2026-12-04",
-   "ret_5d": 9.86,
-   "ret_mtd": 6.52,
-   "ret_13w": -29.97,
-   "ret_ytd": 70.89,
+   "price": 55.64,
+   "change": -2.87,
+   "change_pct": -4.91,
+   "prev_close": 58.51,
+   "open": 55.98,
+   "high": 56.2,
+   "low": 54.36,
+   "trade_date": "2026-12-07",
+   "ret_5d": -1.17,
+   "ret_mtd": -1.17,
+   "ret_13w": -36.17,
+   "ret_ytd": 58.56,
    "high_52w": 142.35,
    "low_52w": 34.95,
-   "market_cap_m": 310654.3,
+   "market_cap_m": 294530.72,
    "roe": -11.2,
    "roe_basis": "TTM",
    "level": "d"
   },
   "AMAT": {
    "name": "Applied Materials",
-   "price": 321.6,
-   "change": -22.48,
-   "change_pct": -6.53,
-   "prev_close": 344.08,
-   "open": 327.09,
-   "high": 328.07,
-   "low": 318.34,
-   "trade_date": "2026-12-04",
-   "ret_5d": 6.84,
-   "ret_mtd": 3.75,
-   "ret_13w": -21.53,
-   "ret_ytd": 33.89,
+   "price": 312.06,
+   "change": -9.54,
+   "change_pct": -2.97,
+   "prev_close": 321.6,
+   "open": 310.94,
+   "high": 314.86,
+   "low": 304.03,
+   "trade_date": "2026-12-07",
+   "ret_5d": -3.02,
+   "ret_mtd": -3.02,
+   "ret_13w": -26.22,
+   "ret_ytd": 25.14,
    "high_52w": 739.67,
    "low_52w": 246.92,
-   "market_cap_m": 273061.0,
+   "market_cap_m": 255220.94,
    "roe": 41.4,
    "roe_basis": "TTM",
    "level": "a"
   },
   "MU": {
    "name": "Micron",
-   "price": 727.08,
-   "change": -34.02,
-   "change_pct": -4.47,
-   "prev_close": 761.1,
-   "open": 719.5,
-   "high": 743.43,
-   "low": 705.61,
-   "trade_date": "2026-12-04",
-   "ret_5d": 17.64,
-   "ret_mtd": 10.23,
-   "ret_13w": -20.39,
-   "ret_ytd": 166.67,
+   "price": 678.12,
+   "change": -48.96,
+   "change_pct": -6.73,
+   "prev_close": 727.08,
+   "open": 682.12,
+   "high": 682.12,
+   "low": 653.88,
+   "trade_date": "2026-12-07",
+   "ret_5d": 5.3,
+   "ret_mtd": 5.3,
+   "ret_13w": -24.12,
+   "ret_ytd": 154.75,
    "high_52w": 1255.0,
    "low_52w": 221.69,
-   "market_cap_m": 921331.2,
+   "market_cap_m": 864035.06,
    "roe": 91.8,
    "roe_basis": "TTM",
    "level": "a"
   },
   "AMKR": {
    "name": "Amkor",
-   "price": 33.31,
-   "change": -2.93,
-   "change_pct": -8.09,
-   "prev_close": 36.24,
-   "open": 34.3,
-   "high": 34.45,
-   "low": 33.14,
-   "trade_date": "2026-12-04",
-   "ret_5d": 5.56,
-   "ret_mtd": 1.8,
-   "ret_13w": -23.17,
-   "ret_ytd": -8.21,
+   "price": 31.63,
+   "change": -1.68,
+   "change_pct": -5.04,
+   "prev_close": 33.31,
+   "open": 32.11,
+   "high": 32.14,
+   "low": 31.23,
+   "trade_date": "2026-12-07",
+   "ret_5d": -6.43,
+   "ret_mtd": -6.43,
+   "ret_13w": -29.04,
+   "ret_ytd": -15.63,
    "high_52w": 96.68,
    "low_52w": 29.2,
-   "market_cap_m": 8314.87,
+   "market_cap_m": 7880.36,
    "roe": 13.4,
    "roe_basis": "TTM",
    "level": "c"
   },
   "DELL": {
    "name": "Dell Technologies",
-   "price": 355.17,
-   "change": -21.01,
-   "change_pct": -5.59,
-   "prev_close": 376.18,
-   "open": 357.17,
-   "high": 364.9,
-   "low": 347.06,
-   "trade_date": "2026-12-04",
-   "ret_5d": 18.68,
-   "ret_mtd": 14.55,
-   "ret_13w": -23.57,
-   "ret_ytd": 198.84,
+   "price": 334.14,
+   "change": -21.03,
+   "change_pct": -5.92,
+   "prev_close": 355.17,
+   "open": 333.96,
+   "high": 336.52,
+   "low": 318.88,
+   "trade_date": "2026-12-07",
+   "ret_5d": 8.15,
+   "ret_mtd": 8.15,
+   "ret_13w": -31.22,
+   "ret_ytd": 182.15,
    "high_52w": 595.51,
    "low_52w": 110.22,
-   "market_cap_m": 229185.06,
+   "market_cap_m": 210803.73,
    "roe": 130.7,
    "roe_basis": "TTM",
    "level": "a"
   },
   "HPE": {
    "name": "HPE",
-   "price": 46.22,
-   "change": -1.79,
-   "change_pct": -3.73,
-   "prev_close": 48.01,
-   "open": 45.77,
-   "high": 46.94,
-   "low": 45.48,
-   "trade_date": "2026-12-04",
-   "ret_5d": 13.01,
-   "ret_mtd": 3.31,
-   "ret_13w": -9.32,
-   "ret_ytd": 92.05,
+   "price": 43.97,
+   "change": -2.25,
+   "change_pct": -4.87,
+   "prev_close": 46.22,
+   "open": 44.4,
+   "high": 44.78,
+   "low": 43.7,
+   "trade_date": "2026-12-07",
+   "ret_5d": 3.52,
+   "ret_mtd": 3.52,
+   "ret_13w": -15.1,
+   "ret_ytd": 92.42,
    "high_52w": 73.56,
    "low_52w": 19.84,
-   "market_cap_m": 61450.62,
+   "market_cap_m": 58279.06,
    "roe": 17.0,
    "roe_basis": "TTM",
    "level": "b"
   },
   "AAPL": {
    "name": "Apple",
-   "price": 345.87,
-   "change": -0.98,
-   "change_pct": -0.28,
-   "prev_close": 346.85,
-   "open": 349.76,
-   "high": 350.92,
-   "low": 344.27,
-   "trade_date": "2026-12-04",
-   "ret_5d": -3.26,
-   "ret_mtd": -2.02,
-   "ret_13w": 6.74,
-   "ret_ytd": 27.58,
+   "price": 349.46,
+   "change": 3.59,
+   "change_pct": 1.04,
+   "prev_close": 345.87,
+   "open": 348.84,
+   "high": 352.16,
+   "low": 345.33,
+   "trade_date": "2026-12-07",
+   "ret_5d": -2.3,
+   "ret_mtd": -2.3,
+   "ret_13w": 5.38,
+   "ret_ytd": 27.22,
    "high_52w": 360.83,
    "low_52w": 243.42,
-   "market_cap_m": 5047245.0,
+   "market_cap_m": 5034965.0,
    "roe": 127.6,
    "roe_basis": "TTM",
    "level": "a"
   },
   "GOOGL": {
    "name": "Alphabet",
-   "price": 285.39,
-   "change": -6.32,
-   "change_pct": -2.17,
-   "prev_close": 291.71,
-   "open": 289.53,
-   "high": 294.42,
-   "low": 283.34,
-   "trade_date": "2026-12-04",
-   "ret_5d": 6.09,
-   "ret_mtd": -1.17,
-   "ret_13w": -13.47,
-   "ret_ytd": -6.8,
+   "price": 287.75,
+   "change": 2.36,
+   "change_pct": 0.83,
+   "prev_close": 285.39,
+   "open": 290.52,
+   "high": 291.76,
+   "low": 286.74,
+   "trade_date": "2026-12-07",
+   "ret_5d": -3.31,
+   "ret_mtd": -3.31,
+   "ret_13w": -16.67,
+   "ret_ytd": -8.82,
    "high_52w": 408.61,
    "low_52w": 262.73,
-   "market_cap_m": 3524997.2,
+   "market_cap_m": 3556777.2,
    "roe": 42.6,
    "roe_basis": "TTM",
    "level": "a"
   },
   "META": {
    "name": "Meta",
-   "price": 625.7,
-   "change": -1.81,
-   "change_pct": -0.29,
-   "prev_close": 627.51,
-   "open": 631.17,
-   "high": 651.28,
-   "low": 622.45,
-   "trade_date": "2026-12-04",
-   "ret_5d": 5.97,
-   "ret_mtd": 2.03,
-   "ret_13w": 11.71,
-   "ret_ytd": -2.09,
+   "price": 650.6,
+   "change": 24.9,
+   "change_pct": 3.98,
+   "prev_close": 625.7,
+   "open": 638.05,
+   "high": 659.18,
+   "low": 637.32,
+   "trade_date": "2026-12-07",
+   "ret_5d": -1.23,
+   "ret_mtd": -1.23,
+   "ret_13w": 2.46,
+   "ret_ytd": -5.21,
    "high_52w": 779.82,
    "low_52w": 520.26,
-   "market_cap_m": 1604066.9,
+   "market_cap_m": 1599440.0,
    "roe": 30.3,
    "roe_basis": "TTM",
    "level": "a"
   },
   "LRCX": {
    "name": "Lam Research",
-   "price": 196.5,
-   "change": -14.44,
-   "change_pct": -6.85,
-   "prev_close": 210.94,
-   "open": 198.77,
-   "high": 200.78,
-   "low": 194.1,
-   "trade_date": "2026-12-04",
-   "ret_5d": 9.47,
-   "ret_mtd": 6.49,
-   "ret_13w": -26.84,
-   "ret_ytd": 23.23,
+   "price": 190.42,
+   "change": -6.08,
+   "change_pct": -3.09,
+   "prev_close": 196.5,
+   "open": 190.51,
+   "high": 191.72,
+   "low": 183.4,
+   "trade_date": "2026-12-07",
+   "ret_5d": -0.8,
+   "ret_mtd": -0.8,
+   "ret_13w": -32.86,
+   "ret_ytd": 14.79,
    "high_52w": 438.5,
-   "low_52w": 153.15,
-   "market_cap_m": 263500.12,
+   "low_52w": 153.6,
+   "market_cap_m": 245462.11,
    "roe": 71.8,
    "roe_basis": "TTM",
    "level": "a"
   },
   "MRVL": {
    "name": "Marvell",
-   "price": 151.91,
-   "change": -9.54,
-   "change_pct": -5.91,
-   "prev_close": 161.45,
-   "open": 152.26,
-   "high": 155.09,
-   "low": 147.83,
-   "trade_date": "2026-12-04",
-   "ret_5d": 17.56,
-   "ret_mtd": 6.2,
-   "ret_13w": -26.84,
-   "ret_ytd": 81.12,
+   "price": 146.71,
+   "change": -5.2,
+   "change_pct": -3.42,
+   "prev_close": 151.91,
+   "open": 143.65,
+   "high": 149.0,
+   "low": 138.97,
+   "trade_date": "2026-12-07",
+   "ret_5d": 4.82,
+   "ret_mtd": 4.82,
+   "ret_13w": -27.26,
+   "ret_ytd": 78.76,
    "high_52w": 329.88,
    "low_52w": 70.69,
-   "market_cap_m": 133407.36,
+   "market_cap_m": 128840.73,
    "roe": 8.2,
    "roe_basis": "TTM",
    "level": "c"
   },
   "TSLA": {
    "name": "Tesla",
-   "price": 410.65,
-   "change": -14.11,
-   "change_pct": -3.32,
-   "prev_close": 424.76,
-   "open": 420.31,
-   "high": 424.57,
-   "low": 408.35,
-   "trade_date": "2026-12-04",
-   "ret_5d": 6.19,
-   "ret_mtd": 2.67,
-   "ret_13w": 18.98,
-   "ret_ytd": -5.55,
+   "price": 368.12,
+   "change": -42.53,
+   "change_pct": -10.36,
+   "prev_close": 410.65,
+   "open": 370.81,
+   "high": 371.6,
+   "low": 357.69,
+   "trade_date": "2026-12-07",
+   "ret_5d": -0.74,
+   "ret_mtd": -0.74,
+   "ret_13w": 9.11,
+   "ret_ytd": -8.69,
    "high_52w": 498.83,
    "low_52w": 297.38,
-   "market_cap_m": 1678973.5,
+   "market_cap_m": 1623200.1,
    "roe": 3.8,
    "roe_basis": "TTM",
    "level": "d"
@@ -531,6 +531,10 @@
    [
     "2026-12-04",
     138.81
+   ],
+   [
+    "2026-12-07",
+    130.87
    ]
   ],
   "AVGO": [
@@ -713,6 +717,10 @@
    [
     "2026-12-04",
     317.18
+   ],
+   [
+    "2026-12-07",
+    310.22
    ]
   ],
   "AMD": [
@@ -899,6 +907,10 @@
    [
     "2026-12-04",
     451.14
+   ],
+   [
+    "2026-12-07",
+    428.69
    ]
   ],
   "SMCI": [
@@ -1085,6 +1097,10 @@
    [
     "2026-12-04",
     24.53
+   ],
+   [
+    "2026-12-07",
+    23.08
    ]
   ],
   "INTC": [
@@ -1271,6 +1287,10 @@
    [
     "2026-12-04",
     58.51
+   ],
+   [
+    "2026-12-07",
+    55.64
    ]
   ],
   "AMAT": [
@@ -1457,6 +1477,10 @@
    [
     "2026-12-04",
     321.6
+   ],
+   [
+    "2026-12-07",
+    312.06
    ]
   ],
   "MU": [
@@ -1643,6 +1667,10 @@
    [
     "2026-12-04",
     727.08
+   ],
+   [
+    "2026-12-07",
+    678.12
    ]
   ],
   "AMKR": [
@@ -1829,6 +1857,10 @@
    [
     "2026-12-04",
     33.31
+   ],
+   [
+    "2026-12-07",
+    31.63
    ]
   ],
   "DELL": [
@@ -2015,6 +2047,10 @@
    [
     "2026-12-04",
     355.17
+   ],
+   [
+    "2026-12-07",
+    334.14
    ]
   ],
   "HPE": [
@@ -2201,6 +2237,10 @@
    [
     "2026-12-04",
     46.22
+   ],
+   [
+    "2026-12-07",
+    43.97
    ]
   ],
   "AAPL": [
@@ -2387,6 +2427,10 @@
    [
     "2026-12-04",
     345.87
+   ],
+   [
+    "2026-12-07",
+    349.46
    ]
   ],
   "GOOGL": [
@@ -2569,6 +2613,10 @@
    [
     "2026-12-04",
     285.39
+   ],
+   [
+    "2026-12-07",
+    287.75
    ]
   ],
   "META": [
@@ -2755,6 +2803,10 @@
    [
     "2026-12-04",
     625.7
+   ],
+   [
+    "2026-12-07",
+    650.6
    ]
   ],
   "LRCX": [
@@ -2941,6 +2993,10 @@
    [
     "2026-12-04",
     196.5
+   ],
+   [
+    "2026-12-07",
+    190.42
    ]
   ],
   "MRVL": [
@@ -3127,6 +3183,10 @@
    [
     "2026-12-04",
     151.91
+   ],
+   [
+    "2026-12-07",
+    146.71
    ]
   ],
   "TSLA": [
@@ -3313,6 +3373,10 @@
    [
     "2026-12-04",
     410.65
+   ],
+   [
+    "2026-12-07",
+    368.12
    ]
   ]
  }
