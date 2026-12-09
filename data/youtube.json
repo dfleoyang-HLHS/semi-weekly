@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:27:24+08:00",
+ "updated_at": "2026-12-09T15:48:50+08:00",
  "days": 14,
  "source": "YouTube Data API",
  "channels": [
@@ -69,46 +69,52 @@
  "episodes": [
   {
    "channel": "理財達人秀",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "full": {
-    "id": "_WnyuHojOrg",
+    "id": "INEzdjEkBl4",
     "channel": "理財達人秀",
     "kind": "full",
-    "title": "【理財達人秀】崩2077點 國安基金錢荒！輝達季報慢 供應鏈團滅？ASIC.資安趁機撿 台積.老AI.記憶體止跌？｜李兆華、李永年、楊雲翔、林漢偉2026.12.07【電視完整版】",
-    "topic": "【理財達人秀】崩2077點 國安基金錢荒！輝達季報慢 供應鏈團滅？ASIC.資安趁機撿 台積.老AI.記憶體止跌？｜李兆華、李永年、楊雲翔、林漢偉2026.12.07【電視完整版】",
-    "raw_title": "【理財達人秀】崩2077點 國安基金錢荒！輝達季報慢 供應鏈團滅？ASIC.資安趁機撿 台積.老AI.記憶體止跌？｜李兆華、李永年、楊雲翔、林漢偉2026.12.07【電視完整版】",
+    "title": "【理財達人秀】新創AI支出砍4成 輝達測利空！SpaceX不併 低軌再飛！台積營收不創高？ETF.績優股多空雙賺！｜李兆華、蔡明翰、紀緯明、張林忠2026.12.08【電視完整版】",
+    "topic": "【理財達人秀】新創AI支出砍4成 輝達測利空！SpaceX不併 低軌再飛！台積營收不創高？ETF.績優股多空雙賺！｜李兆華、蔡明翰、紀緯明、張林忠2026.12.08【電視完整版】",
+    "raw_title": "【理財達人秀】新創AI支出砍4成 輝達測利空！SpaceX不併 低軌再飛！台積營收不創高？ETF.績優股多空雙賺！｜李兆華、蔡明翰、紀緯明、張林忠2026.12.08【電視完整版】",
     "series": "理財達人秀",
-    "published": "2026-12-07",
-    "show_date": "2026-12-07",
+    "published": "2026-12-08",
+    "show_date": "2026-12-08",
     "guests": [
      "李兆華",
-     "李永年",
-     "楊雲翔",
-     "林漢偉"
+     "蔡明翰",
+     "紀緯明",
+     "張林忠"
     ],
     "chapters": [
      {
       "time": "00:00",
-      "topic": "台股崩跌2077點 創第4大跌點! 誰偷跑?"
+      "topic": "量縮黑翻紅 挖好股!中小搶吸金 誰先突圍?"
      },
      {
-      "time": "04:37",
-      "topic": "輝達燒到哪 貨賣誰.帳有沒有問題?"
+      "time": "04:28",
+      "topic": "AI雲端支出砍40%? 下修潮要擔心?"
      },
      {
-      "time": "18:13",
-      "topic": "國安擴編拚2兆 台股頭肩底成形上攻?"
+      "time": "19:02",
+      "topic": "SpaceX併特斯拉破局 低軌衛星照飛?"
      },
      {
-      "time": "33:01",
-      "topic": "6大關鍵台股決戰週四 AI有壓換誰當家?"
+      "time": "34:15",
+      "topic": "川普下馬威 Fed鴿式升息? 超跌迎轉折?"
      }
     ],
     "hashtags": [
-     "台新日本AI機器人",
-     "ETF"
+     "CoreWeave",
+     "GPU",
+     "SpaceX"
     ],
     "companies": [
+     {
+      "name": "特斯拉",
+      "code": "TSLA",
+      "market": "美股"
+     },
      {
       "name": "台積電",
       "code": "2330",
@@ -123,7 +129,221 @@
     "part": null,
     "part_label": "",
     "segment": null,
-    "duration": 2925
+    "duration": 2911
+   },
+   "parts": [
+    {
+     "id": "dN0kJ4GzqLI",
+     "channel": "理財達人秀",
+     "kind": "part",
+     "title": "【理財達人秀】雲端支出砍4成 再測利空 台鏈獲利打折？ 營家買點｜李兆華、蔡明翰 2026.12.08 part1",
+     "topic": "【理財達人秀】雲端支出砍4成 再測利空 台鏈獲利打折？ 營家買點｜李兆華、蔡明翰 2026.12.08 part1",
+     "raw_title": "【理財達人秀】雲端支出砍4成 再測利空 台鏈獲利打折？ 營家買點｜李兆華、蔡明翰 2026.12.08 part1",
+     "series": "理財達人秀",
+     "published": "2026-12-09",
+     "show_date": "2026-12-08",
+     "guests": [
+      "李兆華",
+      "蔡明翰"
+     ],
+     "chapters": [],
+     "hashtags": [
+      "CoreWeave",
+      "GPU",
+      "SpaceX"
+     ],
+     "companies": [],
+     "part": 1,
+     "part_label": "",
+     "segment": null,
+     "duration": 1005
+    },
+    {
+     "id": "GqG9GFCl-CU",
+     "channel": "理財達人秀",
+     "kind": "part",
+     "title": "【理財達人秀】SpaceX不併 低軌不減速 估值降 籌碼鎖低本益比｜李兆華、紀緯明 2026.12.08 part2",
+     "topic": "【理財達人秀】SpaceX不併 低軌不減速 估值降 籌碼鎖低本益比｜李兆華、紀緯明 2026.12.08 part2",
+     "raw_title": "【理財達人秀】SpaceX不併 低軌不減速 估值降 籌碼鎖低本益比｜李兆華、紀緯明 2026.12.08 part2",
+     "series": "理財達人秀",
+     "published": "2026-12-09",
+     "show_date": "2026-12-08",
+     "guests": [
+      "李兆華",
+      "紀緯明"
+     ],
+     "chapters": [],
+     "hashtags": [
+      "CoreWeave",
+      "GPU",
+      "SpaceX"
+     ],
+     "companies": [],
+     "part": 2,
+     "part_label": "",
+     "segment": null,
+     "duration": 847
+    },
+    {
+     "id": "fYGQd7THmg0",
+     "channel": "理財達人秀",
+     "kind": "part",
+     "title": "【理財達人秀】Fed鴿式升息 超跌迎轉折？ ETF、績優股搶底 多空雙賺｜李兆華、張林忠 2026.12.08 part3",
+     "topic": "【理財達人秀】Fed鴿式升息 超跌迎轉折？ ETF、績優股搶底 多空雙賺｜李兆華、張林忠 2026.12.08 part3",
+     "raw_title": "【理財達人秀】Fed鴿式升息 超跌迎轉折？ ETF、績優股搶底 多空雙賺｜李兆華、張林忠 2026.12.08 part3",
+     "series": "理財達人秀",
+     "published": "2026-12-09",
+     "show_date": "2026-12-08",
+     "guests": [
+      "李兆華",
+      "張林忠"
+     ],
+     "chapters": [],
+     "hashtags": [
+      "CoreWeave",
+      "GPU",
+      "SpaceX"
+     ],
+     "companies": [],
+     "part": 3,
+     "part_label": "",
+     "segment": null,
+     "duration": 907
+    }
+   ],
+   "clips": [
+    {
+     "id": "n7KsJC3FO6g",
+     "channel": "理財達人秀",
+     "kind": "clip",
+     "title": "期權王子張林忠警告！🩸 大盤暴跌只會蓋牌裝死？內行靠「8,700元不便險」精準對沖 1 張配 1 口  feat.張林忠#理財達人秀",
+     "topic": "期權王子張林忠警告！🩸 大盤暴跌只會蓋牌裝死？內行靠「8,700元不便險」精準對沖 1 張配 1 口  feat.張林忠#理財達人秀",
+     "raw_title": "👑 期權王子張林忠警告！🩸 大盤暴跌只會蓋牌裝死？內行靠「8,700元不便險」精準對沖 1 張配 1 口  feat.張林忠#理財達人秀",
+     "series": "",
+     "published": "2026-12-09",
+     "show_date": "2026-12-09",
+     "guests": [
+      "張林忠"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": null,
+     "duration": 96
+    },
+    {
+     "id": "HzxF6U2W0LE",
+     "channel": "理財達人秀",
+     "kind": "clip",
+     "title": "股期分析師紀緯明揭密！💸 買股票怕買貴被套牢？學會「擠水分算回本」爽撿 5.5 倍超低本益比好股 feat.紀緯明#理財達人秀",
+     "topic": "股期分析師紀緯明揭密！💸 買股票怕買貴被套牢？學會「擠水分算回本」爽撿 5.5 倍超低本益比好股 feat.紀緯明#理財達人秀",
+     "raw_title": "👑 股期分析師紀緯明揭密！💸 買股票怕買貴被套牢？學會「擠水分算回本」爽撿 5.5 倍超低本益比好股 feat.紀緯明#理財達人秀",
+     "series": "",
+     "published": "2026-12-09",
+     "show_date": "2026-12-09",
+     "guests": [
+      "紀緯明"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": null,
+     "duration": 65
+    },
+    {
+     "id": "U5lLWEBK4Jw",
+     "channel": "理財達人秀",
+     "kind": "clip",
+     "title": "AI達人蔡明翰開示！🔥 別再被鬼故事嚇到亂砍股！小白與老手都必看的「1個每日指標」秒判 AI 會不會泡沫 feat.蔡明翰",
+     "topic": "AI達人蔡明翰開示！🔥 別再被鬼故事嚇到亂砍股！小白與老手都必看的「1個每日指標」秒判 AI 會不會泡沫 feat.蔡明翰",
+     "raw_title": "👑 AI達人蔡明翰開示！🔥 別再被鬼故事嚇到亂砍股！小白與老手都必看的「1個每日指標」秒判 AI 會不會泡沫 feat.蔡明翰 #理財達人秀",
+     "series": "",
+     "published": "2026-12-09",
+     "show_date": "2026-12-09",
+     "guests": [
+      "蔡明翰"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": null,
+     "duration": 78
+    }
+   ],
+   "guests": [
+    "蔡明翰",
+    "紀緯明",
+    "張林忠"
+   ],
+   "companies": [
+    {
+     "name": "特斯拉",
+     "code": "TSLA",
+     "market": "美股",
+     "count": 1
+    },
+    {
+     "name": "台積電",
+     "code": "2330",
+     "market": "上市",
+     "count": 1
+    },
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股",
+     "count": 1
+    }
+   ],
+   "hashtags": [
+    "CoreWeave",
+    "GPU",
+    "SpaceX"
+   ],
+   "title": "【理財達人秀】新創AI支出砍4成 輝達測利空！SpaceX不併 低軌再飛！台積營收不創高？ETF.績優股多空雙賺！｜李兆華、蔡明翰、紀緯明、張林忠2026.12.08【電視完整版】",
+   "parts_title": "",
+   "clips_title": "",
+   "host": "李兆華"
+  },
+  {
+   "channel": "理財達人秀",
+   "date": "2026-12-07",
+   "full": {
+    "id": "jzq16zXvZVI",
+    "channel": "理財達人秀",
+    "kind": "full",
+    "title": "【理財達人秀】扛特斯拉8成營收 機器人大時代正要來臨？｜李兆華、林漢偉 2026.12.07 精華",
+    "topic": "【理財達人秀】扛特斯拉8成營收 機器人大時代正要來臨？｜李兆華、林漢偉 2026.12.07 精華",
+    "raw_title": "【理財達人秀】扛特斯拉8成營收 機器人大時代正要來臨？｜李兆華、林漢偉 2026.12.07 精華",
+    "series": "理財達人秀",
+    "published": "2026-12-08",
+    "show_date": "2026-12-07",
+    "guests": [
+     "李兆華",
+     "林漢偉"
+    ],
+    "chapters": [],
+    "hashtags": [
+     "台新日本AI機器人",
+     "ETF"
+    ],
+    "companies": [
+     {
+      "name": "特斯拉",
+      "code": "TSLA",
+      "market": "美股"
+     }
+    ],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 532
    },
    "parts": [
     {
@@ -311,13 +531,19 @@
      "name": "台積電",
      "code": "2330",
      "market": "上市",
-     "count": 3
+     "count": 2
+    },
+    {
+     "name": "特斯拉",
+     "code": "TSLA",
+     "market": "美股",
+     "count": 1
     },
     {
      "name": "輝達",
      "code": "NVDA",
      "market": "美股",
-     "count": 2
+     "count": 1
     },
     {
      "name": "華邦電",
@@ -342,7 +568,7 @@
     "台新日本AI機器人",
     "ETF"
    ],
-   "title": "【理財達人秀】崩2077點 國安基金錢荒！輝達季報慢 供應鏈團滅？ASIC.資安趁機撿 台積.老AI.記憶體止跌？｜李兆華、李永年、楊雲翔、林漢偉2026.12.07【電視完整版】",
+   "title": "【理財達人秀】扛特斯拉8成營收 機器人大時代正要來臨？｜李兆華、林漢偉 2026.12.07 精華",
    "parts_title": "",
    "clips_title": "",
    "host": "李兆華"
@@ -3181,57 +3407,7 @@
   {
    "channel": "理財達人秀",
    "date": "2026-11-24",
-   "full": {
-    "id": "0Aw-5sfJcWc",
-    "channel": "理財達人秀",
-    "kind": "full",
-    "title": "【理財達人秀】川普寫黃仁勳劇本 史上最大漲點！輝達+AMD雙吃股搶誰？主力買+庫藏股 PCB.記憶體.被動解套？｜李兆華、蔡明翰、紀緯明、權證小哥2026.11.24【電視完整版】",
-    "topic": "【理財達人秀】川普寫黃仁勳劇本 史上最大漲點！輝達+AMD雙吃股搶誰？主力買+庫藏股 PCB.記憶體.被動解套？｜李兆華、蔡明翰、紀緯明、權證小哥2026.11.24【電視完整版】",
-    "raw_title": "【理財達人秀】川普寫黃仁勳劇本 史上最大漲點！輝達+AMD雙吃股搶誰？主力買+庫藏股 PCB.記憶體.被動解套？｜李兆華、蔡明翰、紀緯明、權證小哥2026.11.24【電視完整版】",
-    "series": "理財達人秀",
-    "published": "2026-11-24",
-    "show_date": "2026-11-24",
-    "guests": [
-     "李兆華",
-     "蔡明翰",
-     "紀緯明",
-     "權證小哥"
-    ],
-    "chapters": [
-     {
-      "time": "00:00",
-      "topic": "史上最大漲點 賣不賣?錯殺股 怎麼下就怎麼上?"
-     },
-     {
-      "time": "03:33",
-      "topic": "黃仁勳復出飆出最大漲點 續攻條件?"
-     },
-     {
-      "time": "18:44",
-      "topic": "報復反攻戰月線? 12月Fed升息再闖關?"
-     },
-     {
-      "time": "34:19",
-      "topic": "卓揆救市 喊擴大國安基金.鬆綁處置?"
-     }
-    ],
-    "hashtags": [
-     "川普",
-     "輝達",
-     "黃仁勳"
-    ],
-    "companies": [
-     {
-      "name": "輝達",
-      "code": "NVDA",
-      "market": "美股"
-     }
-    ],
-    "part": null,
-    "part_label": "",
-    "segment": null,
-    "duration": 2985
-   },
+   "full": null,
    "parts": [
     {
      "id": "O0bylpp8ezs",
@@ -3423,16 +3599,16 @@
     }
    ],
    "guests": [
-    "蔡明翰",
+    "權證小哥",
     "紀緯明",
-    "權證小哥"
+    "蔡明翰"
    ],
    "companies": [
     {
      "name": "輝達",
      "code": "NVDA",
      "market": "美股",
-     "count": 5
+     "count": 4
     },
     {
      "name": "智邦",
@@ -3464,211 +3640,74 @@
     "輝達",
     "黃仁勳"
    ],
-   "title": "【理財達人秀】川普寫黃仁勳劇本 史上最大漲點！輝達+AMD雙吃股搶誰？主力買+庫藏股 PCB.記憶體.被動解套？｜李兆華、蔡明翰、紀緯明、權證小哥2026.11.24【電視完整版】",
+   "title": "【理財達人秀】川普劇本 黃仁勳回宮傳奇 AI融資、業績拆彈 搶腰斬股｜李兆華、蔡明翰 2026.11.24 part1",
    "parts_title": "",
    "clips_title": "",
    "host": "李兆華"
   },
   {
-   "channel": "理財達人秀",
-   "date": "2026-11-23",
-   "full": null,
-   "parts": [
-    {
-     "id": "cHB5xA-pBcw",
-     "channel": "理財達人秀",
-     "kind": "part",
-     "title": "【理財達人秀】禁空震千點 止跌五訊號 搭國安順風 要買還是賣｜李兆華、李永年 2026.11.23 part1",
-     "topic": "【理財達人秀】禁空震千點 止跌五訊號 搭國安順風 要買還是賣｜李兆華、李永年 2026.11.23 part1",
-     "raw_title": "【理財達人秀】禁空震千點 止跌五訊號 搭國安順風 要買還是賣｜李兆華、李永年 2026.11.23 part1",
-     "series": "理財達人秀",
-     "published": "2026-11-24",
-     "show_date": "2026-11-23",
-     "guests": [
-      "李兆華",
-      "李永年"
-     ],
-     "chapters": [],
-     "hashtags": [
-      "融資",
-      "黃仁勳",
-      "國安基金"
-     ],
-     "companies": [],
-     "part": 1,
-     "part_label": "",
-     "segment": null,
-     "duration": 993
-    },
-    {
-     "id": "4dZUBkB2P3Y",
-     "channel": "理財達人秀",
-     "kind": "part",
-     "title": "【理財達人秀】川挺勳還巢 黑天鵝變喜鵲？ 融資砍出底 搶大戶法人買｜李兆華、林漢偉 2026.11.23 part2",
-     "topic": "【理財達人秀】川挺勳還巢 黑天鵝變喜鵲？ 融資砍出底 搶大戶法人買｜李兆華、林漢偉 2026.11.23 part2",
-     "raw_title": "【理財達人秀】川挺勳還巢 黑天鵝變喜鵲？ 融資砍出底 搶大戶法人買｜李兆華、林漢偉 2026.11.23 part2",
-     "series": "理財達人秀",
-     "published": "2026-11-24",
-     "show_date": "2026-11-23",
-     "guests": [
-      "李兆華",
-      "林漢偉"
-     ],
-     "chapters": [],
-     "hashtags": [
-      "融資",
-      "黃仁勳",
-      "國安基金"
-     ],
-     "companies": [],
-     "part": 2,
-     "part_label": "",
-     "segment": null,
-     "duration": 800
-    },
-    {
-     "id": "px9BPU0xfrk",
-     "channel": "理財達人秀",
-     "kind": "part",
-     "title": "【理財達人秀】資金表態 站週五高黑馬 正2搶反彈？ 10元長短打｜李兆華、陳威良 2026.11.23 part3",
-     "topic": "【理財達人秀】資金表態 站週五高黑馬 正2搶反彈？ 10元長短打｜李兆華、陳威良 2026.11.23 part3",
-     "raw_title": "【理財達人秀】資金表態 站週五高黑馬 正2搶反彈？ 10元長短打｜李兆華、陳威良 2026.11.23 part3",
-     "series": "理財達人秀",
-     "published": "2026-11-24",
-     "show_date": "2026-11-23",
-     "guests": [
-      "李兆華",
-      "陳威良"
-     ],
-     "chapters": [],
-     "hashtags": [
-      "融資",
-      "黃仁勳",
-      "國安基金"
-     ],
-     "companies": [],
-     "part": 3,
-     "part_label": "",
-     "segment": null,
-     "duration": 997
-    }
-   ],
-   "clips": [
-    {
-     "id": "1jVWtZBqN-w",
-     "channel": "理財達人秀",
-     "kind": "clip",
-     "title": "型男股神陳威良親授！融資買正二小心變正五斷頭？搞懂槓桿ETF減半存股法 留一半現金股災安心抄底！🔥 feat.陳威良",
-     "topic": "型男股神陳威良親授！融資買正二小心變正五斷頭？搞懂槓桿ETF減半存股法 留一半現金股災安心抄底！🔥 feat.陳威良",
-     "raw_title": "👑 型男股神陳威良親授！融資買正二小心變正五斷頭？搞懂槓桿ETF減半存股法 留一半現金股災安心抄底！🔥 feat.陳威良 #理財達人秀",
-     "series": "",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "陳威良"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": null,
-     "duration": 86
-    },
-    {
-     "id": "wyidSon6BM4",
-     "channel": "理財達人秀",
-     "kind": "clip",
-     "title": "題材獵人林漢偉爆料！記憶體融資斷頭大戶全接走？本益比不到5倍殖利率飆2成 鎖定群聯庫藏股強彈！🔥 feat.林漢偉",
-     "topic": "題材獵人林漢偉爆料！記憶體融資斷頭大戶全接走？本益比不到5倍殖利率飆2成 鎖定群聯庫藏股強彈！🔥 feat.林漢偉",
-     "raw_title": "👑 題材獵人林漢偉爆料！記憶體融資斷頭大戶全接走？本益比不到5倍殖利率飆2成 鎖定群聯庫藏股強彈！🔥 feat.林漢偉 #理財達人秀",
-     "series": "",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "林漢偉"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [
-      {
-       "name": "群聯",
-       "code": "8299",
-       "market": "上櫃"
-      }
-     ],
-     "part": null,
-     "part_label": "",
-     "segment": null,
-     "duration": 86
-    },
-    {
-     "id": "Rzy6WhElI70",
-     "channel": "理財達人秀",
-     "kind": "clip",
-     "title": "股市獅公李永年親授！連台積電都不敢買還能買什麼？聯發科本益比不到24倍 鎖定0050安全牌！🚀 feat.李永年",
-     "topic": "股市獅公李永年親授！連台積電都不敢買還能買什麼？聯發科本益比不到24倍 鎖定0050安全牌！🚀 feat.李永年",
-     "raw_title": "👑 股市獅公李永年親授！連台積電都不敢買還能買什麼？聯發科本益比不到24倍 鎖定0050安全牌！🚀 feat.李永年 #理財達人秀",
-     "series": "",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "李永年"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [
-      {
-       "name": "台積電",
-       "code": "2330",
-       "market": "上市"
-      },
-      {
-       "name": "聯發科",
-       "code": "2454",
-       "market": "上市"
-      }
-     ],
-     "part": null,
-     "part_label": "",
-     "segment": null,
-     "duration": 78
-    }
-   ],
-   "guests": [
-    "陳威良",
-    "林漢偉",
-    "李永年"
-   ],
-   "companies": [
-    {
-     "name": "群聯",
-     "code": "8299",
-     "market": "上櫃",
-     "count": 1
-    },
-    {
-     "name": "台積電",
-     "code": "2330",
-     "market": "上市",
-     "count": 1
-    },
-    {
-     "name": "聯發科",
-     "code": "2454",
-     "market": "上市",
-     "count": 1
-    }
-   ],
-   "hashtags": [
-    "融資",
-    "黃仁勳",
-    "國安基金"
-   ],
-   "title": "【理財達人秀】禁空震千點 止跌五訊號 搭國安順風 要買還是賣｜李兆華、李永年 2026.11.23 part1",
-   "parts_title": "",
-   "clips_title": "",
-   "host": "李兆華"
+   "channel": "孫慶龍",
+   "format": "single",
+   "date": "2026-12-09",
+   "full": {
+    "id": "qqEv3J68vqI",
+    "channel": "孫慶龍",
+    "kind": "single",
+    "title": "【臥虎藏龍】決戰2027",
+    "topic": "決戰2027",
+    "raw_title": "【臥虎藏龍】決戰2027",
+    "series": "臥虎藏龍",
+    "published": "2026-12-09",
+    "show_date": "2026-12-09",
+    "guests": [],
+    "chapters": [],
+    "hashtags": [],
+    "companies": [],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 0
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "孫慶龍",
+   "title": "決戰2027",
+   "series": "臥虎藏龍",
+   "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "孫慶龍",
+   "format": "single",
+   "date": "2026-12-08",
+   "full": {
+    "id": "RRxGMJNY2Kg",
+    "channel": "孫慶龍",
+    "kind": "single",
+    "title": "我砸858萬元持續買進",
+    "topic": "我砸858萬元持續買進",
+    "raw_title": "我砸858萬元持續買進",
+    "series": "",
+    "published": "2026-12-08",
+    "show_date": "2026-12-08",
+    "guests": [],
+    "chapters": [],
+    "hashtags": [],
+    "companies": [],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 882
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "孫慶龍",
+   "title": "我砸858萬元持續買進",
+   "series": "",
+   "companies": [],
+   "hashtags": []
   },
   {
    "channel": "孫慶龍",
@@ -3758,38 +3797,6 @@
      "count": 1
     }
    ],
-   "hashtags": []
-  },
-  {
-   "channel": "孫慶龍",
-   "format": "single",
-   "date": "2026-12-03",
-   "full": {
-    "id": "RRxGMJNY2Kg",
-    "channel": "孫慶龍",
-    "kind": "single",
-    "title": "我砸858萬元持續買進",
-    "topic": "我砸858萬元持續買進",
-    "raw_title": "我砸858萬元持續買進",
-    "series": "",
-    "published": "2026-12-03",
-    "show_date": "2026-12-03",
-    "guests": [],
-    "chapters": [],
-    "hashtags": [],
-    "companies": [],
-    "part": null,
-    "part_label": "",
-    "segment": null,
-    "duration": null
-   },
-   "parts": [],
-   "clips": [],
-   "guests": [],
-   "host": "孫慶龍",
-   "title": "我砸858萬元持續買進",
-   "series": "",
-   "companies": [],
    "hashtags": []
   },
   {
@@ -3966,51 +3973,6 @@
    "hashtags": []
   },
   {
-   "channel": "孫慶龍",
-   "format": "single",
-   "date": "2026-11-24",
-   "full": {
-    "id": "HsI4H8GikoY",
-    "channel": "孫慶龍",
-    "kind": "single",
-    "title": "京元電子（2449）該怎麼辦？",
-    "topic": "京元電子（2449）該怎麼辦？",
-    "raw_title": "京元電子（2449）該怎麼辦？",
-    "series": "",
-    "published": "2026-11-24",
-    "show_date": "2026-11-24",
-    "guests": [],
-    "chapters": [],
-    "hashtags": [],
-    "companies": [
-     {
-      "name": "京元電子",
-      "code": "2449",
-      "market": "上市"
-     }
-    ],
-    "part": null,
-    "part_label": "",
-    "segment": null,
-    "duration": 969
-   },
-   "parts": [],
-   "clips": [],
-   "guests": [],
-   "host": "孫慶龍",
-   "title": "京元電子（2449）該怎麼辦？",
-   "series": "",
-   "companies": [
-    {
-     "name": "京元電子",
-     "code": "2449",
-     "market": "上市",
-     "count": 1
-    }
-   ],
-   "hashtags": []
-  },
-  {
    "channel": "闕又上",
    "format": "single",
    "date": "2026-12-07",
@@ -4072,6 +4034,92 @@
    "title": "千萬學費，千萬學會：投資的浪花與方舟",
    "series": "又上財經#388",
    "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "游庭皓",
+   "format": "single",
+   "date": "2026-12-09",
+   "full": {
+    "id": "d6vS6KW4sWc",
+    "channel": "游庭皓",
+    "kind": "single",
+    "title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
+    "topic": "輝達連五跌 台股還有救?升息在即 美股扛得住?",
+    "raw_title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
+    "series": "早晨財經速解讀",
+    "published": "2026-12-09",
+    "show_date": "2026-12-09",
+    "guests": [],
+    "chapters": [
+     {
+      "time": "00:00",
+      "topic": "市場總覽"
+     },
+     {
+      "time": "04:30",
+      "topic": "輝達風暴外溢"
+     },
+     {
+      "time": "07:00",
+      "topic": "台灣走私案"
+     },
+     {
+      "time": "10:30",
+      "topic": "管制趨嚴"
+     },
+     {
+      "time": "13:00",
+      "topic": "成本壓力"
+     },
+     {
+      "time": "15:15",
+      "topic": "AI國產化"
+     },
+     {
+      "time": "19:00",
+      "topic": "推論邏輯線"
+     },
+     {
+      "time": "21:00",
+      "topic": "台灣角色"
+     },
+     {
+      "time": "25:00",
+      "topic": "利率衝擊"
+     },
+     {
+      "time": "30:00",
+      "topic": "總結"
+     }
+    ],
+    "hashtags": [],
+    "companies": [
+     {
+      "name": "輝達",
+      "code": "NVDA",
+      "market": "美股"
+     }
+    ],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 1944
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "游庭皓",
+   "title": "輝達連五跌 台股還有救?升息在即 美股扛得住?",
+   "series": "早晨財經速解讀",
+   "companies": [
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股",
+     "count": 1
+    }
+   ],
    "hashtags": []
   },
   {
@@ -4146,7 +4194,7 @@
     "part": null,
     "part_label": "",
     "segment": null,
-    "duration": 2185
+    "duration": 2155
    },
    "parts": [],
    "clips": [],
@@ -4892,98 +4940,408 @@
    "hashtags": []
   },
   {
-   "channel": "游庭皓",
-   "format": "single",
-   "date": "2026-11-24",
-   "full": {
-    "id": "BoizSUJ-z-s",
-    "channel": "游庭皓",
-    "kind": "single",
-    "title": "2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】",
-    "topic": "黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?",
-    "raw_title": "2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】",
-    "series": "早晨財經速解讀",
-    "published": "2026-11-24",
-    "show_date": "2026-11-24",
-    "guests": [],
-    "chapters": [
-     {
-      "time": "00:00",
-      "topic": "王者歸來"
-     },
-     {
-      "time": "01:45",
-      "topic": "市場總覽"
-     },
-     {
-      "time": "05:30",
-      "topic": "市場反應"
-     },
-     {
-      "time": "08:50",
-      "topic": "川普表態"
-     },
-     {
-      "time": "11:30",
-      "topic": "Jensen的好朋友"
-     },
-     {
-      "time": "15:35",
-      "topic": "輝達後續"
-     },
-     {
-      "time": "18:10",
-      "topic": "對中政策論調"
-     },
-     {
-      "time": "21:10",
-      "topic": "融資循環問題"
-     },
-     {
-      "time": "22:48",
-      "topic": "美股追蹤"
-     },
-     {
-      "time": "24:50",
-      "topic": "資產績效"
-     },
-     {
-      "time": "27:00",
-      "topic": "多空行情"
-     },
-     {
-      "time": "29:45",
-      "topic": "開盤"
-     }
-    ],
-    "hashtags": [],
-    "companies": [
-     {
-      "name": "輝達",
-      "code": "NVDA",
-      "market": "美股"
-     }
-    ],
-    "part": null,
-    "part_label": "",
-    "segment": null,
-    "duration": 1863
-   },
-   "parts": [],
-   "clips": [],
-   "guests": [],
-   "host": "游庭皓",
-   "title": "黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?",
-   "series": "早晨財經速解讀",
+   "channel": "錢線百分百",
+   "date": "2026-12-08",
+   "full": null,
+   "parts": [
+    {
+     "id": "9w4_rtHaQMA",
+     "channel": "錢線百分百",
+     "kind": "part",
+     "title": "【錢線百分百】20261208完整版(上集)《輝達鏈跌一片誰先復活? 2027獲利接棒密碼! 國安基金砸重金護盤? 狂押台積.銀彈恐告急?》│非凡財經新聞",
+     "topic": "輝達鏈跌一片誰先復活? 2027獲利接棒密碼! 國安基金砸重金護盤? 狂押台積.銀彈恐告急?",
+     "raw_title": "【錢線百分百】20261208完整版(上集)《輝達鏈跌一片誰先復活? 2027獲利接棒密碼! 國安基金砸重金護盤? 狂押台積.銀彈恐告急?》│非凡財經新聞",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [
+      {
+       "time": "00:00",
+       "topic": "◎輝達鏈跌一片誰先復活? 2027獲利接棒密碼!"
+      },
+      {
+       "time": "19:36",
+       "topic": "◎國安基金砸重金護盤? 狂押台積.銀彈恐告急?"
+      },
+      {
+       "time": "35:06",
+       "topic": "◎黃仁勳\"三層防線\"解密 誰?長線波段買點浮現!"
+      }
+     ],
+     "hashtags": [],
+     "companies": [
+      {
+       "name": "台積電",
+       "code": "2330",
+       "market": "上市"
+      },
+      {
+       "name": "輝達",
+       "code": "NVDA",
+       "market": "美股"
+      }
+     ],
+     "part": 2,
+     "part_label": "上集",
+     "segment": null,
+     "duration": 2901
+    },
+    {
+     "id": "n3rOAuHEKUs",
+     "channel": "錢線百分百",
+     "kind": "part",
+     "title": "【錢線百分百】20261208完整版(中集)《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身 掀!國家隊護盤底牌! 爆量人氣股操作全公開!》│非凡財經新聞│",
+     "topic": "大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身 掀!國家隊護盤底牌! 爆量人氣股操作全公開!",
+     "raw_title": "【錢線百分百】20261208完整版(中集)《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身 掀!國家隊護盤底牌! 爆量人氣股操作全公開!》│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [
+      {
+       "time": "00:00",
+       "topic": "◎大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身"
+      },
+      {
+       "time": "19:22",
+       "topic": "◎掀!國家隊護盤底牌! 爆量人氣股操作全公開!"
+      },
+      {
+       "time": "34:57",
+       "topic": "◎主動式ETF\"雙刀流\"絕招! 化動盪為動能!"
+      }
+     ],
+     "hashtags": [],
+     "companies": [],
+     "part": 3,
+     "part_label": "中集",
+     "segment": null,
+     "duration": 2916
+    },
+    {
+     "id": "vrAUUpLTyFM",
+     "channel": "錢線百分百",
+     "kind": "part",
+     "title": "【錢線百分百】20261208完整版(下集)《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將! 年底封關必勝絕招! ETF大洗牌攻略!》│非凡財經新聞│",
+     "topic": "雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將! 年底封關必勝絕招! ETF大洗牌攻略!",
+     "raw_title": "【錢線百分百】20261208完整版(下集)《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將! 年底封關必勝絕招! ETF大洗牌攻略!》│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [
+      {
+       "time": "00:00",
+       "topic": "◎雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!"
+      },
+      {
+       "time": "13:45",
+       "topic": "◎年底封關必勝絕招! ETF大洗牌攻略!"
+      }
+     ],
+     "hashtags": [],
+     "companies": [],
+     "part": 4,
+     "part_label": "下集",
+     "segment": null,
+     "duration": 1601
+    }
+   ],
+   "clips": [
+    {
+     "id": "B56DVaYrGnk",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《輝達鏈跌一片誰先復活? 2027獲利接棒密碼!》【錢線百分百】20261208-1│非凡財經新聞│",
+     "topic": "輝達鏈跌一片誰先復活? 2027獲利接棒密碼!",
+     "raw_title": "《輝達鏈跌一片誰先復活? 2027獲利接棒密碼!》【錢線百分百】20261208-1│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [
+      {
+       "name": "輝達",
+       "code": "NVDA",
+       "market": "美股"
+      }
+     ],
+     "part": null,
+     "part_label": "",
+     "segment": 1,
+     "duration": 1211
+    },
+    {
+     "id": "1Y3e6kBOrt8",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《國安基金砸重金護盤? 狂押台積.銀彈恐告急?》【錢線百分百】20261208-2│非凡財經新聞│",
+     "topic": "國安基金砸重金護盤? 狂押台積.銀彈恐告急?",
+     "raw_title": "《國安基金砸重金護盤? 狂押台積.銀彈恐告急?》【錢線百分百】20261208-2│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [
+      {
+       "name": "台積電",
+       "code": "2330",
+       "market": "上市"
+      }
+     ],
+     "part": null,
+     "part_label": "",
+     "segment": 2,
+     "duration": 965
+    },
+    {
+     "id": "mgoRrsX8jrE",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-3│非凡財經新聞│",
+     "topic": "黃仁勳\"三層防線\"解密 誰?長線波段買點浮現!",
+     "raw_title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-3│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 3,
+     "duration": 621
+    },
+    {
+     "id": "dX_eena_70M",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-4│非凡財經新聞│",
+     "topic": "黃仁勳\"三層防線\"解密 誰?長線波段買點浮現!",
+     "raw_title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-4│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 4,
+     "duration": 210
+    },
+    {
+     "id": "44IGxzluwcc",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身》【錢線百分百】20261208-5│非凡財經新聞│",
+     "topic": "大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身",
+     "raw_title": "《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身》【錢線百分百】20261208-5│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 5,
+     "duration": 1200
+    },
+    {
+     "id": "y7w9UWETESM",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《掀!國家隊護盤底牌! 爆量人氣股操作全公開!》【錢線百分百】20261208-6│非凡財經新聞│",
+     "topic": "掀!國家隊護盤底牌! 爆量人氣股操作全公開!",
+     "raw_title": "《掀!國家隊護盤底牌! 爆量人氣股操作全公開!》【錢線百分百】20261208-6│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 6,
+     "duration": 971
+    },
+    {
+     "id": "-1X8H3FrcDE",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-7│非凡財經新聞│",
+     "topic": "主動式ETF\"雙刀流\"絕招! 化動盪為動能!",
+     "raw_title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-7│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 7,
+     "duration": 647
+    },
+    {
+     "id": "aX3bBV2j8ms",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-8│非凡財經新聞│",
+     "topic": "主動式ETF\"雙刀流\"絕招! 化動盪為動能!",
+     "raw_title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-8│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-08",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 8,
+     "duration": 207
+    },
+    {
+     "id": "3z9QdtWPu6I",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!》【錢線百分百】20261208-9│非凡財經新聞│",
+     "topic": "雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!",
+     "raw_title": "《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!》【錢線百分百】20261208-9│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-09",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 9,
+     "duration": 861
+    },
+    {
+     "id": "nk1NxLdUocQ",
+     "channel": "錢線百分百",
+     "kind": "clip",
+     "title": "《年底封關必勝絕招! ETF大洗牌攻略!》【錢線百分百】20261208-10│非凡財經新聞│",
+     "topic": "年底封關必勝絕招! ETF大洗牌攻略!",
+     "raw_title": "《年底封關必勝絕招! ETF大洗牌攻略!》【錢線百分百】20261208-10│非凡財經新聞│",
+     "series": "錢線百分百",
+     "published": "2026-12-09",
+     "show_date": "2026-12-08",
+     "guests": [
+      "阮蕙慈",
+      "顧奎國",
+      "馮志源",
+      "錢冠州"
+     ],
+     "chapters": [],
+     "hashtags": [],
+     "companies": [],
+     "part": null,
+     "part_label": "",
+     "segment": 10,
+     "duration": 775
+    }
+   ],
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
    "companies": [
+    {
+     "name": "台積電",
+     "code": "2330",
+     "market": "上市",
+     "count": 2
+    },
     {
      "name": "輝達",
      "code": "NVDA",
      "market": "美股",
-     "count": 1
+     "count": 2
     }
    ],
-   "hashtags": []
+   "hashtags": [],
+   "title": "輝達鏈跌一片誰先復活? 2027獲利接棒密碼! 國安基金砸重金護盤? 狂押台積.銀彈恐告急? · 大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身 掀!國家隊護盤底牌! 爆量人氣股操作全公開! · 雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將! 年底封關必勝絕招! ETF大洗牌攻略!",
+   "parts_title": "完整版",
+   "clips_title": "主題片段",
+   "host": "李蜀芳"
   },
   {
    "channel": "錢線百分百",
@@ -8496,374 +8854,6 @@
    "parts_title": "完整版",
    "clips_title": "主題片段",
    "host": "李蜀芳"
-  },
-  {
-   "channel": "錢線百分百",
-   "date": "2026-11-24",
-   "full": null,
-   "parts": [
-    {
-     "id": "XVJEjcv5nyA",
-     "channel": "錢線百分百",
-     "kind": "part",
-     "title": "【錢線百分百】20261124完整版(上集)《台股狂漲3310點! 量縮藏玄機?暴漲全攻略! 國安護盤三大密碼!長線黑馬股全點名!》│非凡財經新聞│",
-     "topic": "台股狂漲3310點! 量縮藏玄機?暴漲全攻略! 國安護盤三大密碼!長線黑馬股全點名!",
-     "raw_title": "【錢線百分百】20261124完整版(上集)《台股狂漲3310點! 量縮藏玄機?暴漲全攻略! 國安護盤三大密碼!長線黑馬股全點名!》│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [
-      {
-       "time": "00:00",
-       "topic": "◎台股狂漲3310點! 量縮藏玄機?暴漲全攻略!"
-      },
-      {
-       "time": "21:53",
-       "topic": "◎國安護盤三大密碼!長線黑馬股全點名!"
-      },
-      {
-       "time": "34:35",
-       "topic": "◎真回升?軋空秀? 期貨籌碼曝多空!"
-      }
-     ],
-     "hashtags": [],
-     "companies": [],
-     "part": 2,
-     "part_label": "上集",
-     "segment": null,
-     "duration": 2911
-    },
-    {
-     "id": "mumzfNAPInc",
-     "channel": "錢線百分百",
-     "kind": "part",
-     "title": "【錢線百分百】20261124完整版(中集)《別亂追!第一波狂彈 哪些可抱?誰該減碼? 低位階概念股大反攻 十大爆量熱門股解析!》│非凡財經新聞│",
-     "topic": "別亂追!第一波狂彈 哪些可抱?誰該減碼? 低位階概念股大反攻 十大爆量熱門股解析!",
-     "raw_title": "【錢線百分百】20261124完整版(中集)《別亂追!第一波狂彈 哪些可抱?誰該減碼? 低位階概念股大反攻 十大爆量熱門股解析!》│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [
-      {
-       "time": "00:00",
-       "topic": "◎別亂追!第一波狂彈 哪些可抱?誰該減碼?"
-      },
-      {
-       "time": "21:34",
-       "topic": "◎低位階概念股大反攻 十大爆量熱門股解析!"
-      },
-      {
-       "time": "35:29",
-       "topic": "◎選舉行情作長?作短? \"跌深反彈王\"出列!"
-      }
-     ],
-     "hashtags": [],
-     "companies": [],
-     "part": 3,
-     "part_label": "中集",
-     "segment": null,
-     "duration": 2922
-    },
-    {
-     "id": "TqK0Da-opyk",
-     "channel": "錢線百分百",
-     "kind": "part",
-     "title": "【錢線百分百】20261124完整版(下集)《重挫照妖鏡現形 \"防禦神股\"曝光! 抄底?長抱?三指標! 股期教戰手冊2.0》│非凡財經新聞│",
-     "topic": "重挫照妖鏡現形 \"防禦神股\"曝光! 抄底?長抱?三指標! 股期教戰手冊2.0",
-     "raw_title": "【錢線百分百】20261124完整版(下集)《重挫照妖鏡現形 \"防禦神股\"曝光! 抄底?長抱?三指標! 股期教戰手冊2.0》│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [
-      {
-       "time": "00:00",
-       "topic": "◎重挫照妖鏡現形 \"防禦神股\"曝光!"
-      },
-      {
-       "time": "11:46",
-       "topic": "◎抄底?長抱?三指標! 股期教戰手冊2.0"
-      }
-     ],
-     "hashtags": [],
-     "companies": [],
-     "part": 4,
-     "part_label": "下集",
-     "segment": null,
-     "duration": 1600
-    }
-   ],
-   "clips": [
-    {
-     "id": "aS6Tbb0lH3A",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《台股狂漲3310點! 量縮藏玄機?暴漲全攻略!》【錢線百分百】20261124-1│非凡財經新聞│",
-     "topic": "台股狂漲3310點! 量縮藏玄機?暴漲全攻略!",
-     "raw_title": "《台股狂漲3310點! 量縮藏玄機?暴漲全攻略!》【錢線百分百】20261124-1│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 1,
-     "duration": 1348
-    },
-    {
-     "id": "tTekvbNp5XE",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《國安護盤三大密碼!長線黑馬股全點名!》【錢線百分百】20261124-2│非凡財經新聞│",
-     "topic": "國安護盤三大密碼!長線黑馬股全點名!",
-     "raw_title": "《國安護盤三大密碼!長線黑馬股全點名!》【錢線百分百】20261124-2│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 2,
-     "duration": 797
-    },
-    {
-     "id": "dJMPhM-YbOc",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-3│非凡財經新聞│",
-     "topic": "真回升?軋空秀? 期貨籌碼曝多空!",
-     "raw_title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-3│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 3,
-     "duration": 649
-    },
-    {
-     "id": "KDU_egal39I",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-4│非凡財經新聞│",
-     "topic": "真回升?軋空秀? 期貨籌碼曝多空!",
-     "raw_title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-4│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 4,
-     "duration": 222
-    },
-    {
-     "id": "PFR0AUqFpF4",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《別亂追!第一波狂彈 哪些可抱?誰該減碼?》【錢線百分百】20261124-5│非凡財經新聞│",
-     "topic": "別亂追!第一波狂彈 哪些可抱?誰該減碼?",
-     "raw_title": "《別亂追!第一波狂彈 哪些可抱?誰該減碼?》【錢線百分百】20261124-5│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 5,
-     "duration": 1332
-    },
-    {
-     "id": "gGT3Z384Ay0",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《低位階概念股大反攻 十大爆量熱門股解析!》【錢線百分百】20261124-6│非凡財經新聞│",
-     "topic": "低位階概念股大反攻 十大爆量熱門股解析!",
-     "raw_title": "《低位階概念股大反攻 十大爆量熱門股解析!》【錢線百分百】20261124-6│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 6,
-     "duration": 870
-    },
-    {
-     "id": "PN_TYg8HQvI",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-7│非凡財經新聞│",
-     "topic": "選舉行情作長?作短? \"跌深反彈王\"出列!",
-     "raw_title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-7│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 7,
-     "duration": 602
-    },
-    {
-     "id": "BAUgkvQb4Eo",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-8│非凡財經新聞│",
-     "topic": "選舉行情作長?作短? \"跌深反彈王\"出列!",
-     "raw_title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-8│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-24",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 8,
-     "duration": 226
-    },
-    {
-     "id": "-c66n-tLiCM",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《重挫照妖鏡現形 \"防禦神股\"曝光!》【錢線百分百】20261124-9│非凡財經新聞│",
-     "topic": "重挫照妖鏡現形 \"防禦神股\"曝光!",
-     "raw_title": "《重挫照妖鏡現形 \"防禦神股\"曝光!》【錢線百分百】20261124-9│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-25",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 9,
-     "duration": 742
-    },
-    {
-     "id": "KjLo4qicA-E",
-     "channel": "錢線百分百",
-     "kind": "clip",
-     "title": "《抄底?長抱?三指標! 股期教戰手冊2.0》【錢線百分百】20261124-10│非凡財經新聞│",
-     "topic": "抄底?長抱?三指標! 股期教戰手冊2.0",
-     "raw_title": "《抄底?長抱?三指標! 股期教戰手冊2.0》【錢線百分百】20261124-10│非凡財經新聞│",
-     "series": "錢線百分百",
-     "published": "2026-11-25",
-     "show_date": "2026-11-24",
-     "guests": [
-      "阮蕙慈",
-      "顧奎國",
-      "呂漢威",
-      "劉佳倫"
-     ],
-     "chapters": [],
-     "hashtags": [],
-     "companies": [],
-     "part": null,
-     "part_label": "",
-     "segment": 10,
-     "duration": 893
-    }
-   ],
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "companies": [],
-   "hashtags": [],
-   "title": "台股狂漲3310點! 量縮藏玄機?暴漲全攻略! 國安護盤三大密碼!長線黑馬股全點名! · 別亂追!第一波狂彈 哪些可抱?誰該減碼? 低位階概念股大反攻 十大爆量熱門股解析! · 重挫照妖鏡現形 \"防禦神股\"曝光! 抄底?長抱?三指標! 股期教戰手冊2.0",
-   "parts_title": "完整版",
-   "clips_title": "主題片段",
-   "host": "李蜀芳"
   }
  ],
  "extras": [
@@ -8889,20 +8879,20 @@
    "duration": 41
   },
   {
-   "id": "1Bnif-Ay4AE",
+   "id": "-c66n-tLiCM",
    "channel": "錢線百分百",
    "kind": "clip",
-   "title": "《2027股房同行大逆轉 專家預言:Q3黃金交叉!》【錢線百分百】20261123-9│非凡財經新聞│",
-   "topic": "2027股房同行大逆轉 專家預言:Q3黃金交叉!",
-   "raw_title": "《2027股房同行大逆轉 專家預言:Q3黃金交叉!》【錢線百分百】20261123-9│非凡財經新聞│",
+   "title": "《重挫照妖鏡現形 \"防禦神股\"曝光!》【錢線百分百】20261124-9│非凡財經新聞│",
+   "topic": "重挫照妖鏡現形 \"防禦神股\"曝光!",
+   "raw_title": "《重挫照妖鏡現形 \"防禦神股\"曝光!》【錢線百分百】20261124-9│非凡財經新聞│",
    "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-23",
+   "published": "2026-11-25",
+   "show_date": "2026-11-24",
    "guests": [
-    "胡毓棠",
-    "孫嘉明",
-    "陳奇琛",
-    "李同榮"
+    "阮蕙慈",
+    "顧奎國",
+    "呂漢威",
+    "劉佳倫"
    ],
    "chapters": [],
    "hashtags": [],
@@ -8910,23 +8900,23 @@
    "part": null,
    "part_label": "",
    "segment": 9,
-   "duration": 879
+   "duration": 742
   },
   {
-   "id": "HW_3TO_pHIw",
+   "id": "KjLo4qicA-E",
    "channel": "錢線百分百",
    "kind": "clip",
-   "title": "《低波動+高成交量 低Beta神股全揭密!》【錢線百分百】20261123-10│非凡財經新聞│",
-   "topic": "低波動+高成交量 低Beta神股全揭密!",
-   "raw_title": "《低波動+高成交量 低Beta神股全揭密!》【錢線百分百】20261123-10│非凡財經新聞│",
+   "title": "《抄底?長抱?三指標! 股期教戰手冊2.0》【錢線百分百】20261124-10│非凡財經新聞│",
+   "topic": "抄底?長抱?三指標! 股期教戰手冊2.0",
+   "raw_title": "《抄底?長抱?三指標! 股期教戰手冊2.0》【錢線百分百】20261124-10│非凡財經新聞│",
    "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-23",
+   "published": "2026-11-25",
+   "show_date": "2026-11-24",
    "guests": [
-    "胡毓棠",
-    "孫嘉明",
-    "陳奇琛",
-    "李同榮"
+    "阮蕙慈",
+    "顧奎國",
+    "呂漢威",
+    "劉佳倫"
    ],
    "chapters": [],
    "hashtags": [],
@@ -8934,346 +8924,10 @@
    "part": null,
    "part_label": "",
    "segment": 10,
-   "duration": 758
+   "duration": 893
   }
  ],
  "videos": [
-  {
-   "id": "1jVWtZBqN-w",
-   "channel": "理財達人秀",
-   "kind": "clip",
-   "title": "型男股神陳威良親授！融資買正二小心變正五斷頭？搞懂槓桿ETF減半存股法 留一半現金股災安心抄底！🔥 feat.陳威良",
-   "topic": "型男股神陳威良親授！融資買正二小心變正五斷頭？搞懂槓桿ETF減半存股法 留一半現金股災安心抄底！🔥 feat.陳威良",
-   "raw_title": "👑 型男股神陳威良親授！融資買正二小心變正五斷頭？搞懂槓桿ETF減半存股法 留一半現金股災安心抄底！🔥 feat.陳威良 #理財達人秀",
-   "series": "",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "陳威良"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 86
-  },
-  {
-   "id": "wyidSon6BM4",
-   "channel": "理財達人秀",
-   "kind": "clip",
-   "title": "題材獵人林漢偉爆料！記憶體融資斷頭大戶全接走？本益比不到5倍殖利率飆2成 鎖定群聯庫藏股強彈！🔥 feat.林漢偉",
-   "topic": "題材獵人林漢偉爆料！記憶體融資斷頭大戶全接走？本益比不到5倍殖利率飆2成 鎖定群聯庫藏股強彈！🔥 feat.林漢偉",
-   "raw_title": "👑 題材獵人林漢偉爆料！記憶體融資斷頭大戶全接走？本益比不到5倍殖利率飆2成 鎖定群聯庫藏股強彈！🔥 feat.林漢偉 #理財達人秀",
-   "series": "",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "林漢偉"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [
-    {
-     "name": "群聯",
-     "code": "8299",
-     "market": "上櫃"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 86
-  },
-  {
-   "id": "Rzy6WhElI70",
-   "channel": "理財達人秀",
-   "kind": "clip",
-   "title": "股市獅公李永年親授！連台積電都不敢買還能買什麼？聯發科本益比不到24倍 鎖定0050安全牌！🚀 feat.李永年",
-   "topic": "股市獅公李永年親授！連台積電都不敢買還能買什麼？聯發科本益比不到24倍 鎖定0050安全牌！🚀 feat.李永年",
-   "raw_title": "👑 股市獅公李永年親授！連台積電都不敢買還能買什麼？聯發科本益比不到24倍 鎖定0050安全牌！🚀 feat.李永年 #理財達人秀",
-   "series": "",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "李永年"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [
-    {
-     "name": "台積電",
-     "code": "2330",
-     "market": "上市"
-    },
-    {
-     "name": "聯發科",
-     "code": "2454",
-     "market": "上市"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 78
-  },
-  {
-   "id": "px9BPU0xfrk",
-   "channel": "理財達人秀",
-   "kind": "part",
-   "title": "【理財達人秀】資金表態 站週五高黑馬 正2搶反彈？ 10元長短打｜李兆華、陳威良 2026.11.23 part3",
-   "topic": "【理財達人秀】資金表態 站週五高黑馬 正2搶反彈？ 10元長短打｜李兆華、陳威良 2026.11.23 part3",
-   "raw_title": "【理財達人秀】資金表態 站週五高黑馬 正2搶反彈？ 10元長短打｜李兆華、陳威良 2026.11.23 part3",
-   "series": "理財達人秀",
-   "published": "2026-11-24",
-   "show_date": "2026-11-23",
-   "guests": [
-    "李兆華",
-    "陳威良"
-   ],
-   "chapters": [],
-   "hashtags": [
-    "融資",
-    "黃仁勳",
-    "國安基金"
-   ],
-   "companies": [],
-   "part": 3,
-   "part_label": "",
-   "segment": null,
-   "duration": 997
-  },
-  {
-   "id": "4dZUBkB2P3Y",
-   "channel": "理財達人秀",
-   "kind": "part",
-   "title": "【理財達人秀】川挺勳還巢 黑天鵝變喜鵲？ 融資砍出底 搶大戶法人買｜李兆華、林漢偉 2026.11.23 part2",
-   "topic": "【理財達人秀】川挺勳還巢 黑天鵝變喜鵲？ 融資砍出底 搶大戶法人買｜李兆華、林漢偉 2026.11.23 part2",
-   "raw_title": "【理財達人秀】川挺勳還巢 黑天鵝變喜鵲？ 融資砍出底 搶大戶法人買｜李兆華、林漢偉 2026.11.23 part2",
-   "series": "理財達人秀",
-   "published": "2026-11-24",
-   "show_date": "2026-11-23",
-   "guests": [
-    "李兆華",
-    "林漢偉"
-   ],
-   "chapters": [],
-   "hashtags": [
-    "融資",
-    "黃仁勳",
-    "國安基金"
-   ],
-   "companies": [],
-   "part": 2,
-   "part_label": "",
-   "segment": null,
-   "duration": 800
-  },
-  {
-   "id": "cHB5xA-pBcw",
-   "channel": "理財達人秀",
-   "kind": "part",
-   "title": "【理財達人秀】禁空震千點 止跌五訊號 搭國安順風 要買還是賣｜李兆華、李永年 2026.11.23 part1",
-   "topic": "【理財達人秀】禁空震千點 止跌五訊號 搭國安順風 要買還是賣｜李兆華、李永年 2026.11.23 part1",
-   "raw_title": "【理財達人秀】禁空震千點 止跌五訊號 搭國安順風 要買還是賣｜李兆華、李永年 2026.11.23 part1",
-   "series": "理財達人秀",
-   "published": "2026-11-24",
-   "show_date": "2026-11-23",
-   "guests": [
-    "李兆華",
-    "李永年"
-   ],
-   "chapters": [],
-   "hashtags": [
-    "融資",
-    "黃仁勳",
-    "國安基金"
-   ],
-   "companies": [],
-   "part": 1,
-   "part_label": "",
-   "segment": null,
-   "duration": 993
-  },
-  {
-   "id": "wnRgditl-1k",
-   "channel": "闕又上",
-   "kind": "single",
-   "title": "小資抓住股災機會財｜一生最重要的決定 #2330台積電 #0050ETF",
-   "topic": "小資抓住股災機會財",
-   "raw_title": "小資抓住股災機會財｜一生最重要的決定 #https #闕又上 #2330台積電 #又上財經學院  #論壇大會 #投資心法 #阿甘投資法 #0050ETF",
-   "series": "",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "一生最重要的決定 #https #闕又上 #2330台積電 #又上財經學院  #論壇大會 #投資心法 #阿甘投資法 #0050ETF"
-   ],
-   "chapters": [],
-   "hashtags": [
-    "https",
-    "闕又上",
-    "2330台積電",
-    "又上財經學院",
-    "論壇大會",
-    "投資心法",
-    "阿甘投資法"
-   ],
-   "companies": [
-    {
-     "name": "台積電",
-     "code": "2330",
-     "market": "上市"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 74
-  },
-  {
-   "id": "BoizSUJ-z-s",
-   "channel": "游庭皓",
-   "kind": "single",
-   "title": "2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】",
-   "topic": "黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?",
-   "raw_title": "2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】",
-   "series": "早晨財經速解讀",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [],
-   "chapters": [
-    {
-     "time": "00:00",
-     "topic": "王者歸來"
-    },
-    {
-     "time": "01:45",
-     "topic": "市場總覽"
-    },
-    {
-     "time": "05:30",
-     "topic": "市場反應"
-    },
-    {
-     "time": "08:50",
-     "topic": "川普表態"
-    },
-    {
-     "time": "11:30",
-     "topic": "Jensen的好朋友"
-    },
-    {
-     "time": "15:35",
-     "topic": "輝達後續"
-    },
-    {
-     "time": "18:10",
-     "topic": "對中政策論調"
-    },
-    {
-     "time": "21:10",
-     "topic": "融資循環問題"
-    },
-    {
-     "time": "22:48",
-     "topic": "美股追蹤"
-    },
-    {
-     "time": "24:50",
-     "topic": "資產績效"
-    },
-    {
-     "time": "27:00",
-     "topic": "多空行情"
-    },
-    {
-     "time": "29:45",
-     "topic": "開盤"
-    }
-   ],
-   "hashtags": [],
-   "companies": [
-    {
-     "name": "輝達",
-     "code": "NVDA",
-     "market": "美股"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 1863
-  },
-  {
-   "id": "Gl5RFUeHXH4",
-   "channel": "錢線百分百",
-   "kind": "skip",
-   "title": "錢線百分百1124台股觀盤重點#shorts",
-   "topic": "錢線百分百1124台股觀盤重點#shorts",
-   "raw_title": "錢線百分百1124台股觀盤重點#shorts",
-   "series": "",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "shorts"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 41
-  },
-  {
-   "id": "1Bnif-Ay4AE",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《2027股房同行大逆轉 專家預言:Q3黃金交叉!》【錢線百分百】20261123-9│非凡財經新聞│",
-   "topic": "2027股房同行大逆轉 專家預言:Q3黃金交叉!",
-   "raw_title": "《2027股房同行大逆轉 專家預言:Q3黃金交叉!》【錢線百分百】20261123-9│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-23",
-   "guests": [
-    "胡毓棠",
-    "孫嘉明",
-    "陳奇琛",
-    "李同榮"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 9,
-   "duration": 879
-  },
-  {
-   "id": "HW_3TO_pHIw",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《低波動+高成交量 低Beta神股全揭密!》【錢線百分百】20261123-10│非凡財經新聞│",
-   "topic": "低波動+高成交量 低Beta神股全揭密!",
-   "raw_title": "《低波動+高成交量 低Beta神股全揭密!》【錢線百分百】20261123-10│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-23",
-   "guests": [
-    "胡毓棠",
-    "孫嘉明",
-    "陳奇琛",
-    "李同榮"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 10,
-   "duration": 758
-  },
   {
    "id": "7w9-YzUf2Zk",
    "channel": "理財達人秀",
@@ -9461,82 +9115,6 @@
    "duration": 978
   },
   {
-   "id": "0Aw-5sfJcWc",
-   "channel": "理財達人秀",
-   "kind": "full",
-   "title": "【理財達人秀】川普寫黃仁勳劇本 史上最大漲點！輝達+AMD雙吃股搶誰？主力買+庫藏股 PCB.記憶體.被動解套？｜李兆華、蔡明翰、紀緯明、權證小哥2026.11.24【電視完整版】",
-   "topic": "【理財達人秀】川普寫黃仁勳劇本 史上最大漲點！輝達+AMD雙吃股搶誰？主力買+庫藏股 PCB.記憶體.被動解套？｜李兆華、蔡明翰、紀緯明、權證小哥2026.11.24【電視完整版】",
-   "raw_title": "【理財達人秀】川普寫黃仁勳劇本 史上最大漲點！輝達+AMD雙吃股搶誰？主力買+庫藏股 PCB.記憶體.被動解套？｜李兆華、蔡明翰、紀緯明、權證小哥2026.11.24【電視完整版】",
-   "series": "理財達人秀",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "李兆華",
-    "蔡明翰",
-    "紀緯明",
-    "權證小哥"
-   ],
-   "chapters": [
-    {
-     "time": "00:00",
-     "topic": "史上最大漲點 賣不賣?錯殺股 怎麼下就怎麼上?"
-    },
-    {
-     "time": "03:33",
-     "topic": "黃仁勳復出飆出最大漲點 續攻條件?"
-    },
-    {
-     "time": "18:44",
-     "topic": "報復反攻戰月線? 12月Fed升息再闖關?"
-    },
-    {
-     "time": "34:19",
-     "topic": "卓揆救市 喊擴大國安基金.鬆綁處置?"
-    }
-   ],
-   "hashtags": [
-    "川普",
-    "輝達",
-    "黃仁勳"
-   ],
-   "companies": [
-    {
-     "name": "輝達",
-     "code": "NVDA",
-     "market": "美股"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 2985
-  },
-  {
-   "id": "HsI4H8GikoY",
-   "channel": "孫慶龍",
-   "kind": "single",
-   "title": "京元電子（2449）該怎麼辦？",
-   "topic": "京元電子（2449）該怎麼辦？",
-   "raw_title": "京元電子（2449）該怎麼辦？",
-   "series": "",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [
-    {
-     "name": "京元電子",
-     "code": "2449",
-     "market": "上市"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 969
-  },
-  {
    "id": "zUTxY-DHo9c",
    "channel": "闕又上",
    "kind": "single",
@@ -9695,305 +9273,6 @@
    "part_label": "",
    "segment": 10,
    "duration": 893
-  },
-  {
-   "id": "PN_TYg8HQvI",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-7│非凡財經新聞│",
-   "topic": "選舉行情作長?作短? \"跌深反彈王\"出列!",
-   "raw_title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-7│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 7,
-   "duration": 602
-  },
-  {
-   "id": "BAUgkvQb4Eo",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-8│非凡財經新聞│",
-   "topic": "選舉行情作長?作短? \"跌深反彈王\"出列!",
-   "raw_title": "《選舉行情作長?作短? \"跌深反彈王\"出列!》【錢線百分百】20261124-8│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 8,
-   "duration": 226
-  },
-  {
-   "id": "PFR0AUqFpF4",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《別亂追!第一波狂彈 哪些可抱?誰該減碼?》【錢線百分百】20261124-5│非凡財經新聞│",
-   "topic": "別亂追!第一波狂彈 哪些可抱?誰該減碼?",
-   "raw_title": "《別亂追!第一波狂彈 哪些可抱?誰該減碼?》【錢線百分百】20261124-5│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 5,
-   "duration": 1332
-  },
-  {
-   "id": "gGT3Z384Ay0",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《低位階概念股大反攻 十大爆量熱門股解析!》【錢線百分百】20261124-6│非凡財經新聞│",
-   "topic": "低位階概念股大反攻 十大爆量熱門股解析!",
-   "raw_title": "《低位階概念股大反攻 十大爆量熱門股解析!》【錢線百分百】20261124-6│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 6,
-   "duration": 870
-  },
-  {
-   "id": "tTekvbNp5XE",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《國安護盤三大密碼!長線黑馬股全點名!》【錢線百分百】20261124-2│非凡財經新聞│",
-   "topic": "國安護盤三大密碼!長線黑馬股全點名!",
-   "raw_title": "《國安護盤三大密碼!長線黑馬股全點名!》【錢線百分百】20261124-2│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 2,
-   "duration": 797
-  },
-  {
-   "id": "TqK0Da-opyk",
-   "channel": "錢線百分百",
-   "kind": "part",
-   "title": "【錢線百分百】20261124完整版(下集)《重挫照妖鏡現形 \"防禦神股\"曝光! 抄底?長抱?三指標! 股期教戰手冊2.0》│非凡財經新聞│",
-   "topic": "重挫照妖鏡現形 \"防禦神股\"曝光! 抄底?長抱?三指標! 股期教戰手冊2.0",
-   "raw_title": "【錢線百分百】20261124完整版(下集)《重挫照妖鏡現形 \"防禦神股\"曝光! 抄底?長抱?三指標! 股期教戰手冊2.0》│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [
-    {
-     "time": "00:00",
-     "topic": "◎重挫照妖鏡現形 \"防禦神股\"曝光!"
-    },
-    {
-     "time": "11:46",
-     "topic": "◎抄底?長抱?三指標! 股期教戰手冊2.0"
-    }
-   ],
-   "hashtags": [],
-   "companies": [],
-   "part": 4,
-   "part_label": "下集",
-   "segment": null,
-   "duration": 1600
-  },
-  {
-   "id": "KDU_egal39I",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-4│非凡財經新聞│",
-   "topic": "真回升?軋空秀? 期貨籌碼曝多空!",
-   "raw_title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-4│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 4,
-   "duration": 222
-  },
-  {
-   "id": "aS6Tbb0lH3A",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《台股狂漲3310點! 量縮藏玄機?暴漲全攻略!》【錢線百分百】20261124-1│非凡財經新聞│",
-   "topic": "台股狂漲3310點! 量縮藏玄機?暴漲全攻略!",
-   "raw_title": "《台股狂漲3310點! 量縮藏玄機?暴漲全攻略!》【錢線百分百】20261124-1│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 1,
-   "duration": 1348
-  },
-  {
-   "id": "dJMPhM-YbOc",
-   "channel": "錢線百分百",
-   "kind": "clip",
-   "title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-3│非凡財經新聞│",
-   "topic": "真回升?軋空秀? 期貨籌碼曝多空!",
-   "raw_title": "《真回升?軋空秀? 期貨籌碼曝多空!》【錢線百分百】20261124-3│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [],
-   "part": null,
-   "part_label": "",
-   "segment": 3,
-   "duration": 649
-  },
-  {
-   "id": "mumzfNAPInc",
-   "channel": "錢線百分百",
-   "kind": "part",
-   "title": "【錢線百分百】20261124完整版(中集)《別亂追!第一波狂彈 哪些可抱?誰該減碼? 低位階概念股大反攻 十大爆量熱門股解析!》│非凡財經新聞│",
-   "topic": "別亂追!第一波狂彈 哪些可抱?誰該減碼? 低位階概念股大反攻 十大爆量熱門股解析!",
-   "raw_title": "【錢線百分百】20261124完整版(中集)《別亂追!第一波狂彈 哪些可抱?誰該減碼? 低位階概念股大反攻 十大爆量熱門股解析!》│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [
-    {
-     "time": "00:00",
-     "topic": "◎別亂追!第一波狂彈 哪些可抱?誰該減碼?"
-    },
-    {
-     "time": "21:34",
-     "topic": "◎低位階概念股大反攻 十大爆量熱門股解析!"
-    },
-    {
-     "time": "35:29",
-     "topic": "◎選舉行情作長?作短? \"跌深反彈王\"出列!"
-    }
-   ],
-   "hashtags": [],
-   "companies": [],
-   "part": 3,
-   "part_label": "中集",
-   "segment": null,
-   "duration": 2922
-  },
-  {
-   "id": "XVJEjcv5nyA",
-   "channel": "錢線百分百",
-   "kind": "part",
-   "title": "【錢線百分百】20261124完整版(上集)《台股狂漲3310點! 量縮藏玄機?暴漲全攻略! 國安護盤三大密碼!長線黑馬股全點名!》│非凡財經新聞│",
-   "topic": "台股狂漲3310點! 量縮藏玄機?暴漲全攻略! 國安護盤三大密碼!長線黑馬股全點名!",
-   "raw_title": "【錢線百分百】20261124完整版(上集)《台股狂漲3310點! 量縮藏玄機?暴漲全攻略! 國安護盤三大密碼!長線黑馬股全點名!》│非凡財經新聞│",
-   "series": "錢線百分百",
-   "published": "2026-11-24",
-   "show_date": "2026-11-24",
-   "guests": [
-    "阮蕙慈",
-    "顧奎國",
-    "呂漢威",
-    "劉佳倫"
-   ],
-   "chapters": [
-    {
-     "time": "00:00",
-     "topic": "◎台股狂漲3310點! 量縮藏玄機?暴漲全攻略!"
-    },
-    {
-     "time": "21:53",
-     "topic": "◎國安護盤三大密碼!長線黑馬股全點名!"
-    },
-    {
-     "time": "34:35",
-     "topic": "◎真回升?軋空秀? 期貨籌碼曝多空!"
-    }
-   ],
-   "hashtags": [],
-   "companies": [],
-   "part": 2,
-   "part_label": "上集",
-   "segment": null,
-   "duration": 2911
   },
   {
    "id": "w_W-117Mkt4",
@@ -16526,8 +15805,8 @@
    "topic": "我砸858萬元持續買進",
    "raw_title": "我砸858萬元持續買進",
    "series": "",
-   "published": "2026-12-03",
-   "show_date": "2026-12-03",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
    "guests": [],
    "chapters": [],
    "hashtags": [],
@@ -16535,7 +15814,7 @@
    "part": null,
    "part_label": "",
    "segment": null,
-   "duration": null
+   "duration": 882
   },
   {
    "id": "qkdVfvZqhl8",
@@ -16624,7 +15903,7 @@
    "part": null,
    "part_label": "",
    "segment": null,
-   "duration": 2185
+   "duration": 2155
   },
   {
    "id": "UYgSdn_bois",
@@ -17015,6 +16294,715 @@
    "part_label": "",
    "segment": 2,
    "duration": 829
+  },
+  {
+   "id": "n7KsJC3FO6g",
+   "channel": "理財達人秀",
+   "kind": "clip",
+   "title": "期權王子張林忠警告！🩸 大盤暴跌只會蓋牌裝死？內行靠「8,700元不便險」精準對沖 1 張配 1 口  feat.張林忠#理財達人秀",
+   "topic": "期權王子張林忠警告！🩸 大盤暴跌只會蓋牌裝死？內行靠「8,700元不便險」精準對沖 1 張配 1 口  feat.張林忠#理財達人秀",
+   "raw_title": "👑 期權王子張林忠警告！🩸 大盤暴跌只會蓋牌裝死？內行靠「8,700元不便險」精準對沖 1 張配 1 口  feat.張林忠#理財達人秀",
+   "series": "",
+   "published": "2026-12-09",
+   "show_date": "2026-12-09",
+   "guests": [
+    "張林忠"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 96
+  },
+  {
+   "id": "HzxF6U2W0LE",
+   "channel": "理財達人秀",
+   "kind": "clip",
+   "title": "股期分析師紀緯明揭密！💸 買股票怕買貴被套牢？學會「擠水分算回本」爽撿 5.5 倍超低本益比好股 feat.紀緯明#理財達人秀",
+   "topic": "股期分析師紀緯明揭密！💸 買股票怕買貴被套牢？學會「擠水分算回本」爽撿 5.5 倍超低本益比好股 feat.紀緯明#理財達人秀",
+   "raw_title": "👑 股期分析師紀緯明揭密！💸 買股票怕買貴被套牢？學會「擠水分算回本」爽撿 5.5 倍超低本益比好股 feat.紀緯明#理財達人秀",
+   "series": "",
+   "published": "2026-12-09",
+   "show_date": "2026-12-09",
+   "guests": [
+    "紀緯明"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 65
+  },
+  {
+   "id": "U5lLWEBK4Jw",
+   "channel": "理財達人秀",
+   "kind": "clip",
+   "title": "AI達人蔡明翰開示！🔥 別再被鬼故事嚇到亂砍股！小白與老手都必看的「1個每日指標」秒判 AI 會不會泡沫 feat.蔡明翰",
+   "topic": "AI達人蔡明翰開示！🔥 別再被鬼故事嚇到亂砍股！小白與老手都必看的「1個每日指標」秒判 AI 會不會泡沫 feat.蔡明翰",
+   "raw_title": "👑 AI達人蔡明翰開示！🔥 別再被鬼故事嚇到亂砍股！小白與老手都必看的「1個每日指標」秒判 AI 會不會泡沫 feat.蔡明翰 #理財達人秀",
+   "series": "",
+   "published": "2026-12-09",
+   "show_date": "2026-12-09",
+   "guests": [
+    "蔡明翰"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 78
+  },
+  {
+   "id": "fYGQd7THmg0",
+   "channel": "理財達人秀",
+   "kind": "part",
+   "title": "【理財達人秀】Fed鴿式升息 超跌迎轉折？ ETF、績優股搶底 多空雙賺｜李兆華、張林忠 2026.12.08 part3",
+   "topic": "【理財達人秀】Fed鴿式升息 超跌迎轉折？ ETF、績優股搶底 多空雙賺｜李兆華、張林忠 2026.12.08 part3",
+   "raw_title": "【理財達人秀】Fed鴿式升息 超跌迎轉折？ ETF、績優股搶底 多空雙賺｜李兆華、張林忠 2026.12.08 part3",
+   "series": "理財達人秀",
+   "published": "2026-12-09",
+   "show_date": "2026-12-08",
+   "guests": [
+    "李兆華",
+    "張林忠"
+   ],
+   "chapters": [],
+   "hashtags": [
+    "CoreWeave",
+    "GPU",
+    "SpaceX"
+   ],
+   "companies": [],
+   "part": 3,
+   "part_label": "",
+   "segment": null,
+   "duration": 907
+  },
+  {
+   "id": "GqG9GFCl-CU",
+   "channel": "理財達人秀",
+   "kind": "part",
+   "title": "【理財達人秀】SpaceX不併 低軌不減速 估值降 籌碼鎖低本益比｜李兆華、紀緯明 2026.12.08 part2",
+   "topic": "【理財達人秀】SpaceX不併 低軌不減速 估值降 籌碼鎖低本益比｜李兆華、紀緯明 2026.12.08 part2",
+   "raw_title": "【理財達人秀】SpaceX不併 低軌不減速 估值降 籌碼鎖低本益比｜李兆華、紀緯明 2026.12.08 part2",
+   "series": "理財達人秀",
+   "published": "2026-12-09",
+   "show_date": "2026-12-08",
+   "guests": [
+    "李兆華",
+    "紀緯明"
+   ],
+   "chapters": [],
+   "hashtags": [
+    "CoreWeave",
+    "GPU",
+    "SpaceX"
+   ],
+   "companies": [],
+   "part": 2,
+   "part_label": "",
+   "segment": null,
+   "duration": 847
+  },
+  {
+   "id": "dN0kJ4GzqLI",
+   "channel": "理財達人秀",
+   "kind": "part",
+   "title": "【理財達人秀】雲端支出砍4成 再測利空 台鏈獲利打折？ 營家買點｜李兆華、蔡明翰 2026.12.08 part1",
+   "topic": "【理財達人秀】雲端支出砍4成 再測利空 台鏈獲利打折？ 營家買點｜李兆華、蔡明翰 2026.12.08 part1",
+   "raw_title": "【理財達人秀】雲端支出砍4成 再測利空 台鏈獲利打折？ 營家買點｜李兆華、蔡明翰 2026.12.08 part1",
+   "series": "理財達人秀",
+   "published": "2026-12-09",
+   "show_date": "2026-12-08",
+   "guests": [
+    "李兆華",
+    "蔡明翰"
+   ],
+   "chapters": [],
+   "hashtags": [
+    "CoreWeave",
+    "GPU",
+    "SpaceX"
+   ],
+   "companies": [],
+   "part": 1,
+   "part_label": "",
+   "segment": null,
+   "duration": 1005
+  },
+  {
+   "id": "INEzdjEkBl4",
+   "channel": "理財達人秀",
+   "kind": "full",
+   "title": "【理財達人秀】新創AI支出砍4成 輝達測利空！SpaceX不併 低軌再飛！台積營收不創高？ETF.績優股多空雙賺！｜李兆華、蔡明翰、紀緯明、張林忠2026.12.08【電視完整版】",
+   "topic": "【理財達人秀】新創AI支出砍4成 輝達測利空！SpaceX不併 低軌再飛！台積營收不創高？ETF.績優股多空雙賺！｜李兆華、蔡明翰、紀緯明、張林忠2026.12.08【電視完整版】",
+   "raw_title": "【理財達人秀】新創AI支出砍4成 輝達測利空！SpaceX不併 低軌再飛！台積營收不創高？ETF.績優股多空雙賺！｜李兆華、蔡明翰、紀緯明、張林忠2026.12.08【電視完整版】",
+   "series": "理財達人秀",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "李兆華",
+    "蔡明翰",
+    "紀緯明",
+    "張林忠"
+   ],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "量縮黑翻紅 挖好股!中小搶吸金 誰先突圍?"
+    },
+    {
+     "time": "04:28",
+     "topic": "AI雲端支出砍40%? 下修潮要擔心?"
+    },
+    {
+     "time": "19:02",
+     "topic": "SpaceX併特斯拉破局 低軌衛星照飛?"
+    },
+    {
+     "time": "34:15",
+     "topic": "川普下馬威 Fed鴿式升息? 超跌迎轉折?"
+    }
+   ],
+   "hashtags": [
+    "CoreWeave",
+    "GPU",
+    "SpaceX"
+   ],
+   "companies": [
+    {
+     "name": "特斯拉",
+     "code": "TSLA",
+     "market": "美股"
+    },
+    {
+     "name": "台積電",
+     "code": "2330",
+     "market": "上市"
+    },
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 2911
+  },
+  {
+   "id": "jzq16zXvZVI",
+   "channel": "理財達人秀",
+   "kind": "full",
+   "title": "【理財達人秀】扛特斯拉8成營收 機器人大時代正要來臨？｜李兆華、林漢偉 2026.12.07 精華",
+   "topic": "【理財達人秀】扛特斯拉8成營收 機器人大時代正要來臨？｜李兆華、林漢偉 2026.12.07 精華",
+   "raw_title": "【理財達人秀】扛特斯拉8成營收 機器人大時代正要來臨？｜李兆華、林漢偉 2026.12.07 精華",
+   "series": "理財達人秀",
+   "published": "2026-12-08",
+   "show_date": "2026-12-07",
+   "guests": [
+    "李兆華",
+    "林漢偉"
+   ],
+   "chapters": [],
+   "hashtags": [
+    "台新日本AI機器人",
+    "ETF"
+   ],
+   "companies": [
+    {
+     "name": "特斯拉",
+     "code": "TSLA",
+     "market": "美股"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 532
+  },
+  {
+   "id": "qqEv3J68vqI",
+   "channel": "孫慶龍",
+   "kind": "single",
+   "title": "【臥虎藏龍】決戰2027",
+   "topic": "決戰2027",
+   "raw_title": "【臥虎藏龍】決戰2027",
+   "series": "臥虎藏龍",
+   "published": "2026-12-09",
+   "show_date": "2026-12-09",
+   "guests": [],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 0
+  },
+  {
+   "id": "d6vS6KW4sWc",
+   "channel": "游庭皓",
+   "kind": "single",
+   "title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
+   "topic": "輝達連五跌 台股還有救?升息在即 美股扛得住?",
+   "raw_title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
+   "series": "早晨財經速解讀",
+   "published": "2026-12-09",
+   "show_date": "2026-12-09",
+   "guests": [],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "市場總覽"
+    },
+    {
+     "time": "04:30",
+     "topic": "輝達風暴外溢"
+    },
+    {
+     "time": "07:00",
+     "topic": "台灣走私案"
+    },
+    {
+     "time": "10:30",
+     "topic": "管制趨嚴"
+    },
+    {
+     "time": "13:00",
+     "topic": "成本壓力"
+    },
+    {
+     "time": "15:15",
+     "topic": "AI國產化"
+    },
+    {
+     "time": "19:00",
+     "topic": "推論邏輯線"
+    },
+    {
+     "time": "21:00",
+     "topic": "台灣角色"
+    },
+    {
+     "time": "25:00",
+     "topic": "利率衝擊"
+    },
+    {
+     "time": "30:00",
+     "topic": "總結"
+    }
+   ],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 1944
+  },
+  {
+   "id": "TUBkzGYmYdc",
+   "channel": "錢線百分百",
+   "kind": "skip",
+   "title": "錢線百分百1209台股觀盤重點#shorts",
+   "topic": "錢線百分百1209台股觀盤重點#shorts",
+   "raw_title": "錢線百分百1209台股觀盤重點#shorts",
+   "series": "",
+   "published": "2026-12-09",
+   "show_date": "2026-12-09",
+   "guests": [
+    "shorts"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 41
+  },
+  {
+   "id": "3z9QdtWPu6I",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!》【錢線百分百】20261208-9│非凡財經新聞│",
+   "topic": "雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!",
+   "raw_title": "《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!》【錢線百分百】20261208-9│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-09",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 9,
+   "duration": 861
+  },
+  {
+   "id": "nk1NxLdUocQ",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《年底封關必勝絕招! ETF大洗牌攻略!》【錢線百分百】20261208-10│非凡財經新聞│",
+   "topic": "年底封關必勝絕招! ETF大洗牌攻略!",
+   "raw_title": "《年底封關必勝絕招! ETF大洗牌攻略!》【錢線百分百】20261208-10│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-09",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 10,
+   "duration": 775
+  },
+  {
+   "id": "-1X8H3FrcDE",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-7│非凡財經新聞│",
+   "topic": "主動式ETF\"雙刀流\"絕招! 化動盪為動能!",
+   "raw_title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-7│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 7,
+   "duration": 647
+  },
+  {
+   "id": "44IGxzluwcc",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身》【錢線百分百】20261208-5│非凡財經新聞│",
+   "topic": "大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身",
+   "raw_title": "《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身》【錢線百分百】20261208-5│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 5,
+   "duration": 1200
+  },
+  {
+   "id": "y7w9UWETESM",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《掀!國家隊護盤底牌! 爆量人氣股操作全公開!》【錢線百分百】20261208-6│非凡財經新聞│",
+   "topic": "掀!國家隊護盤底牌! 爆量人氣股操作全公開!",
+   "raw_title": "《掀!國家隊護盤底牌! 爆量人氣股操作全公開!》【錢線百分百】20261208-6│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 6,
+   "duration": 971
+  },
+  {
+   "id": "aX3bBV2j8ms",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-8│非凡財經新聞│",
+   "topic": "主動式ETF\"雙刀流\"絕招! 化動盪為動能!",
+   "raw_title": "《主動式ETF\"雙刀流\"絕招! 化動盪為動能!》【錢線百分百】20261208-8│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 8,
+   "duration": 207
+  },
+  {
+   "id": "1Y3e6kBOrt8",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《國安基金砸重金護盤? 狂押台積.銀彈恐告急?》【錢線百分百】20261208-2│非凡財經新聞│",
+   "topic": "國安基金砸重金護盤? 狂押台積.銀彈恐告急?",
+   "raw_title": "《國安基金砸重金護盤? 狂押台積.銀彈恐告急?》【錢線百分百】20261208-2│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "台積電",
+     "code": "2330",
+     "market": "上市"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": 2,
+   "duration": 965
+  },
+  {
+   "id": "vrAUUpLTyFM",
+   "channel": "錢線百分百",
+   "kind": "part",
+   "title": "【錢線百分百】20261208完整版(下集)《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將! 年底封關必勝絕招! ETF大洗牌攻略!》│非凡財經新聞│",
+   "topic": "雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將! 年底封關必勝絕招! ETF大洗牌攻略!",
+   "raw_title": "【錢線百分百】20261208完整版(下集)《雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將! 年底封關必勝絕招! ETF大洗牌攻略!》│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "◎雲端巨頭瘋狂撒錢 PCB\"超級成長期\"點將!"
+    },
+    {
+     "time": "13:45",
+     "topic": "◎年底封關必勝絕招! ETF大洗牌攻略!"
+    }
+   ],
+   "hashtags": [],
+   "companies": [],
+   "part": 4,
+   "part_label": "下集",
+   "segment": null,
+   "duration": 1601
+  },
+  {
+   "id": "dX_eena_70M",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-4│非凡財經新聞│",
+   "topic": "黃仁勳\"三層防線\"解密 誰?長線波段買點浮現!",
+   "raw_title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-4│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 4,
+   "duration": 210
+  },
+  {
+   "id": "B56DVaYrGnk",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《輝達鏈跌一片誰先復活? 2027獲利接棒密碼!》【錢線百分百】20261208-1│非凡財經新聞│",
+   "topic": "輝達鏈跌一片誰先復活? 2027獲利接棒密碼!",
+   "raw_title": "《輝達鏈跌一片誰先復活? 2027獲利接棒密碼!》【錢線百分百】20261208-1│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股"
+    }
+   ],
+   "part": null,
+   "part_label": "",
+   "segment": 1,
+   "duration": 1211
+  },
+  {
+   "id": "mgoRrsX8jrE",
+   "channel": "錢線百分百",
+   "kind": "clip",
+   "title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-3│非凡財經新聞│",
+   "topic": "黃仁勳\"三層防線\"解密 誰?長線波段買點浮現!",
+   "raw_title": "《黃仁勳\"三層防線\"解密 誰?長線波段買點浮現! 》【錢線百分百】20261208-3│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": 3,
+   "duration": 621
+  },
+  {
+   "id": "n3rOAuHEKUs",
+   "channel": "錢線百分百",
+   "kind": "part",
+   "title": "【錢線百分百】20261208完整版(中集)《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身 掀!國家隊護盤底牌! 爆量人氣股操作全公開!》│非凡財經新聞│",
+   "topic": "大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身 掀!國家隊護盤底牌! 爆量人氣股操作全公開!",
+   "raw_title": "【錢線百分百】20261208完整版(中集)《大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身 掀!國家隊護盤底牌! 爆量人氣股操作全公開!》│非凡財經新聞│",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "◎大跌彎腰撿黃金! \"銅板價老廠\"華麗轉身"
+    },
+    {
+     "time": "19:22",
+     "topic": "◎掀!國家隊護盤底牌! 爆量人氣股操作全公開!"
+    },
+    {
+     "time": "34:57",
+     "topic": "◎主動式ETF\"雙刀流\"絕招! 化動盪為動能!"
+    }
+   ],
+   "hashtags": [],
+   "companies": [],
+   "part": 3,
+   "part_label": "中集",
+   "segment": null,
+   "duration": 2916
+  },
+  {
+   "id": "9w4_rtHaQMA",
+   "channel": "錢線百分百",
+   "kind": "part",
+   "title": "【錢線百分百】20261208完整版(上集)《輝達鏈跌一片誰先復活? 2027獲利接棒密碼! 國安基金砸重金護盤? 狂押台積.銀彈恐告急?》│非凡財經新聞",
+   "topic": "輝達鏈跌一片誰先復活? 2027獲利接棒密碼! 國安基金砸重金護盤? 狂押台積.銀彈恐告急?",
+   "raw_title": "【錢線百分百】20261208完整版(上集)《輝達鏈跌一片誰先復活? 2027獲利接棒密碼! 國安基金砸重金護盤? 狂押台積.銀彈恐告急?》│非凡財經新聞",
+   "series": "錢線百分百",
+   "published": "2026-12-08",
+   "show_date": "2026-12-08",
+   "guests": [
+    "阮蕙慈",
+    "顧奎國",
+    "馮志源",
+    "錢冠州"
+   ],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "◎輝達鏈跌一片誰先復活? 2027獲利接棒密碼!"
+    },
+    {
+     "time": "19:36",
+     "topic": "◎國安基金砸重金護盤? 狂押台積.銀彈恐告急?"
+    },
+    {
+     "time": "35:06",
+     "topic": "◎黃仁勳\"三層防線\"解密 誰?長線波段買點浮現!"
+    }
+   ],
+   "hashtags": [],
+   "companies": [
+    {
+     "name": "台積電",
+     "code": "2330",
+     "market": "上市"
+    },
+    {
+     "name": "輝達",
+     "code": "NVDA",
+     "market": "美股"
+    }
+   ],
+   "part": 2,
+   "part_label": "上集",
+   "segment": null,
+   "duration": 2901
   }
  ]
 }
