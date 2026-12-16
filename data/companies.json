@@ -1,7 +1,7 @@
 [
   {
     "name": "TSMC",
-    "count": 94,
+    "count": 95,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -96,12 +96,13 @@
       "2026-12-07-brief",
       "2026-12-09-brief",
       "2026-12-11-brief",
-      "2026-12-14-brief"
+      "2026-12-14-brief",
+      "2026-12-16-brief"
     ]
   },
   {
     "name": "NVIDIA",
-    "count": 94,
+    "count": 95,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -196,12 +197,13 @@
       "2026-12-07-brief",
       "2026-12-09-brief",
       "2026-12-11-brief",
-      "2026-12-14-brief"
+      "2026-12-14-brief",
+      "2026-12-16-brief"
     ]
   },
   {
     "name": "Samsung",
-    "count": 94,
+    "count": 95,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -296,12 +298,13 @@
       "2026-12-07-brief",
       "2026-12-09-brief",
       "2026-12-11-brief",
-      "2026-12-14-brief"
+      "2026-12-14-brief",
+      "2026-12-16-brief"
     ]
   },
   {
     "name": "SK Hynix",
-    "count": 91,
+    "count": 92,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -393,12 +396,13 @@
       "2026-12-07-brief",
       "2026-12-09-brief",
       "2026-12-11-brief",
-      "2026-12-14-brief"
+      "2026-12-14-brief",
+      "2026-12-16-brief"
     ]
   },
   {
     "name": "Intel",
-    "count": 82,
+    "count": 83,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W40-semi-weekly",
@@ -481,7 +485,8 @@
       "2026-12-07-brief",
       "2026-12-09-brief",
       "2026-12-11-brief",
-      "2026-12-14-brief"
+      "2026-12-14-brief",
+      "2026-12-16-brief"
     ]
   },
   {
@@ -570,7 +575,7 @@
   },
   {
     "name": "AMD",
-    "count": 67,
+    "count": 68,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -638,7 +643,62 @@
       "2026-12-03-brief",
       "2026-12-07-brief",
       "2026-12-09-brief",
-      "2026-12-11-brief"
+      "2026-12-11-brief",
+      "2026-12-16-brief"
+    ]
+  },
+  {
+    "name": "Broadcom",
+    "count": 48,
+    "articles": [
+      "2026-W22-semi-weekly",
+      "2026-W40-semi-weekly",
+      "2026-W41-semi-weekly",
+      "2026-W42-semi-weekly",
+      "2026-W44-semi-weekly",
+      "2026-W47-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-05-28-brief",
+      "2026-06-04-brief",
+      "2026-06-07-brief",
+      "2026-06-09-brief",
+      "2026-06-11-brief",
+      "2026-06-14-brief",
+      "2026-06-16-brief",
+      "2026-06-18-brief",
+      "2026-06-25-brief",
+      "2026-07-02-brief",
+      "2026-07-07-brief",
+      "2026-07-09-brief",
+      "2026-07-12-brief",
+      "2026-07-16-brief",
+      "2026-07-19-brief",
+      "2026-07-28-brief",
+      "2026-07-30-brief",
+      "2026-08-13-brief",
+      "2026-08-16-brief",
+      "2026-08-18-brief",
+      "2026-08-20-brief",
+      "2026-08-23-brief",
+      "2026-08-25-brief",
+      "2026-09-03-brief",
+      "2026-09-06-brief",
+      "2026-09-13-brief",
+      "2026-09-15-brief",
+      "2026-09-16-brief",
+      "2026-09-25-brief",
+      "2026-09-30-brief",
+      "2026-10-02-brief",
+      "2026-10-14-brief",
+      "2026-10-28-brief",
+      "2026-11-11-brief",
+      "2026-11-13-brief",
+      "2026-11-16-brief",
+      "2026-11-20-brief",
+      "2026-11-23-brief",
+      "2026-11-27-brief",
+      "2026-12-16-brief"
     ]
   },
   {
@@ -695,59 +755,6 @@
     ]
   },
   {
-    "name": "Broadcom",
-    "count": 47,
-    "articles": [
-      "2026-W22-semi-weekly",
-      "2026-W40-semi-weekly",
-      "2026-W41-semi-weekly",
-      "2026-W42-semi-weekly",
-      "2026-W44-semi-weekly",
-      "2026-W47-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-W51-semi-weekly",
-      "2026-05-28-brief",
-      "2026-06-04-brief",
-      "2026-06-07-brief",
-      "2026-06-09-brief",
-      "2026-06-11-brief",
-      "2026-06-14-brief",
-      "2026-06-16-brief",
-      "2026-06-18-brief",
-      "2026-06-25-brief",
-      "2026-07-02-brief",
-      "2026-07-07-brief",
-      "2026-07-09-brief",
-      "2026-07-12-brief",
-      "2026-07-16-brief",
-      "2026-07-19-brief",
-      "2026-07-28-brief",
-      "2026-07-30-brief",
-      "2026-08-13-brief",
-      "2026-08-16-brief",
-      "2026-08-18-brief",
-      "2026-08-20-brief",
-      "2026-08-23-brief",
-      "2026-08-25-brief",
-      "2026-09-03-brief",
-      "2026-09-06-brief",
-      "2026-09-13-brief",
-      "2026-09-15-brief",
-      "2026-09-16-brief",
-      "2026-09-25-brief",
-      "2026-09-30-brief",
-      "2026-10-02-brief",
-      "2026-10-14-brief",
-      "2026-10-28-brief",
-      "2026-11-11-brief",
-      "2026-11-13-brief",
-      "2026-11-16-brief",
-      "2026-11-20-brief",
-      "2026-11-23-brief",
-      "2026-11-27-brief"
-    ]
-  },
-  {
     "name": "ASML",
     "count": 39,
     "articles": [
@@ -794,7 +801,7 @@
   },
   {
     "name": "Tesla",
-    "count": 30,
+    "count": 31,
     "articles": [
       "2026-W41-semi-weekly",
       "2026-W44-semi-weekly",
@@ -825,12 +832,13 @@
       "2026-12-07-brief",
       "2026-12-09-brief",
       "2026-12-11-brief",
-      "2026-12-14-brief"
+      "2026-12-14-brief",
+      "2026-12-16-brief"
     ]
   },
   {
     "name": "Meta",
-    "count": 27,
+    "count": 28,
     "articles": [
       "2026-W41-semi-weekly",
       "2026-W44-semi-weekly",
@@ -858,7 +866,8 @@
       "2026-12-04-brief",
       "2026-12-07-brief",
       "2026-12-09-brief",
-      "2026-12-11-brief"
+      "2026-12-11-brief",
+      "2026-12-16-brief"
     ]
   },
   {
@@ -1308,6 +1317,16 @@
     ]
   },
   {
+    "name": "Acer",
+    "count": 4,
+    "articles": [
+      "2026-11-06-brief",
+      "2026-11-13-brief",
+      "2026-12-04-brief",
+      "2026-12-16-brief"
+    ]
+  },
+  {
     "name": "BESI",
     "count": 3,
     "articles": [
@@ -1395,15 +1414,6 @@
       "2026-W49-semi-weekly",
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly"
-    ]
-  },
-  {
-    "name": "Acer",
-    "count": 3,
-    "articles": [
-      "2026-11-06-brief",
-      "2026-11-13-brief",
-      "2026-12-04-brief"
     ]
   },
   {
