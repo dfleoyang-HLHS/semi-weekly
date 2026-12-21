@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:09:05+08:00",
+ "updated_at": "2026-12-21T10:28:31+08:00",
  "days": 14,
  "source": "YouTube Data API",
  "channels": [
@@ -3594,6 +3594,38 @@
   {
    "channel": "孫慶龍",
    "format": "single",
+   "date": "2026-12-20",
+   "full": {
+    "id": "80E3mObZaEA",
+    "channel": "孫慶龍",
+    "kind": "single",
+    "title": "11月以來我砸1022萬持續買進",
+    "topic": "11月以來我砸1022萬持續買進",
+    "raw_title": "11月以來我砸1022萬持續買進",
+    "series": "",
+    "published": "2026-12-20",
+    "show_date": "2026-12-20",
+    "guests": [],
+    "chapters": [],
+    "hashtags": [],
+    "companies": [],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 1054
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "孫慶龍",
+   "title": "11月以來我砸1022萬持續買進",
+   "series": "",
+   "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "孫慶龍",
+   "format": "single",
    "date": "2026-12-18",
    "full": {
     "id": "Lep6wmWS84Q",
@@ -3810,51 +3842,6 @@
    "hashtags": []
   },
   {
-   "channel": "孫慶龍",
-   "format": "single",
-   "date": "2026-12-06",
-   "full": {
-    "id": "wjeUY1iaAfQ",
-    "channel": "孫慶龍",
-    "kind": "single",
-    "title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
-    "topic": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
-    "raw_title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
-    "series": "",
-    "published": "2026-12-06",
-    "show_date": "2026-12-06",
-    "guests": [],
-    "chapters": [],
-    "hashtags": [],
-    "companies": [
-     {
-      "name": "台達電",
-      "code": "2308",
-      "market": "上市"
-     }
-    ],
-    "part": null,
-    "part_label": "",
-    "segment": null,
-    "duration": 1561
-   },
-   "parts": [],
-   "clips": [],
-   "guests": [],
-   "host": "孫慶龍",
-   "title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
-   "series": "",
-   "companies": [
-    {
-     "name": "台達電",
-     "code": "2308",
-     "market": "上市",
-     "count": 1
-    }
-   ],
-   "hashtags": []
-  },
-  {
    "channel": "闕又上",
    "format": "single",
    "date": "2026-12-14",
@@ -3915,6 +3902,75 @@
    "host": "闕又上",
    "title": "20XX年，投資的烏雲會出現？",
    "series": "又上財經#389",
+   "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "游庭皓",
+   "format": "single",
+   "date": "2026-12-21",
+   "full": {
+    "id": "WckxJjzKXDI",
+    "channel": "游庭皓",
+    "kind": "single",
+    "title": "2026/12/21(一)晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?【早晨財經速解讀】",
+    "topic": "晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?",
+    "raw_title": "2026/12/21(一)晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?【早晨財經速解讀】",
+    "series": "早晨財經速解讀",
+    "published": "2026-12-21",
+    "show_date": "2026-12-21",
+    "guests": [],
+    "chapters": [
+     {
+      "time": "00:00",
+      "topic": "市場總覽"
+     },
+     {
+      "time": "04:00",
+      "topic": "市場情緒"
+     },
+     {
+      "time": "08:00",
+      "topic": "2027目標價"
+     },
+     {
+      "time": "13:00",
+      "topic": "投行看法"
+     },
+     {
+      "time": "18:00",
+      "topic": "各自解讀"
+     },
+     {
+      "time": "20:00",
+      "topic": "潛在賣壓"
+     },
+     {
+      "time": "24:40",
+      "topic": "晶片出口管制"
+     },
+     {
+      "time": "29:00",
+      "topic": "晶片爭議"
+     },
+     {
+      "time": "32:00",
+      "topic": "總結"
+     }
+    ],
+    "hashtags": [],
+    "companies": [],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 2019
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "游庭皓",
+   "title": "晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?",
+   "series": "早晨財經速解讀",
    "companies": [],
    "hashtags": []
   },
@@ -8848,31 +8904,6 @@
   }
  ],
  "videos": [
-  {
-   "id": "wjeUY1iaAfQ",
-   "channel": "孫慶龍",
-   "kind": "single",
-   "title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
-   "topic": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
-   "raw_title": "賠錢了怎麼辦？台達電（2308）便宜價到了嗎？",
-   "series": "",
-   "published": "2026-12-06",
-   "show_date": "2026-12-06",
-   "guests": [],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [
-    {
-     "name": "台達電",
-     "code": "2308",
-     "market": "上市"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 1561
-  },
   {
    "id": "QKbaAihYQMQ",
    "channel": "游庭皓",
@@ -16803,6 +16834,102 @@
    "part_label": "",
    "segment": null,
    "duration": 74
+  },
+  {
+   "id": "80E3mObZaEA",
+   "channel": "孫慶龍",
+   "kind": "single",
+   "title": "11月以來我砸1022萬持續買進",
+   "topic": "11月以來我砸1022萬持續買進",
+   "raw_title": "11月以來我砸1022萬持續買進",
+   "series": "",
+   "published": "2026-12-20",
+   "show_date": "2026-12-20",
+   "guests": [],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 1054
+  },
+  {
+   "id": "WckxJjzKXDI",
+   "channel": "游庭皓",
+   "kind": "single",
+   "title": "2026/12/21(一)晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?【早晨財經速解讀】",
+   "topic": "晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?",
+   "raw_title": "2026/12/21(一)晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?【早晨財經速解讀】",
+   "series": "早晨財經速解讀",
+   "published": "2026-12-21",
+   "show_date": "2026-12-21",
+   "guests": [],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "市場總覽"
+    },
+    {
+     "time": "04:00",
+     "topic": "市場情緒"
+    },
+    {
+     "time": "08:00",
+     "topic": "2027目標價"
+    },
+    {
+     "time": "13:00",
+     "topic": "投行看法"
+    },
+    {
+     "time": "18:00",
+     "topic": "各自解讀"
+    },
+    {
+     "time": "20:00",
+     "topic": "潛在賣壓"
+    },
+    {
+     "time": "24:40",
+     "topic": "晶片出口管制"
+    },
+    {
+     "time": "29:00",
+     "topic": "晶片爭議"
+    },
+    {
+     "time": "32:00",
+     "topic": "總結"
+    }
+   ],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 2019
+  },
+  {
+   "id": "vesglWe78dk",
+   "channel": "錢線百分百",
+   "kind": "skip",
+   "title": "錢線百分百1221台股觀盤重點#shorts",
+   "topic": "錢線百分百1221台股觀盤重點#shorts",
+   "raw_title": "錢線百分百1221台股觀盤重點#shorts",
+   "series": "",
+   "published": "2026-12-21",
+   "show_date": "2026-12-21",
+   "guests": [
+    "shorts"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 54
   }
  ]
 }
