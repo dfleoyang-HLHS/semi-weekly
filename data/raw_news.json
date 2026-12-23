@@ -1,28 +1,777 @@
 {
-  "fetched_at": "2026-12-21T00:54:02.837533+00:00",
+  "fetched_at": "2026-12-23T01:57:08.494882+00:00",
   "days_back": 7,
-  "total": 73,
+  "total": 113,
   "items": [
     {
-      "source": "TrendForce",
-      "title": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Component Shortages May Delay Chip Tool Deliveries in 2027",
-      "link": "https://www.trendforce.com/news/2026/12/21/news-samsung-sk-hynix-reportedly-step-in-to-source-mfcs-as-component-shortages-may-delay-chip-tool-deliveries-in-2027/",
-      "summary": "Shortages of critical semiconductor equipment components are prompting chipmakers to step in directly to secure supplies, a task typically handled by equipment manufacturers. According to The Elec, citing industry sources, Samsung Electronics has approached multiple mass flow controller (MFC) suppliers to &hellip; Continue reading &rarr;",
-      "published": "2026-12-20T16:30:01+00:00"
+      "source": "TechNews 科技新報",
+      "title": "紐時：伊朗無人機驚見輝達晶片，美出口管制受考驗",
+      "link": "https://technews.tw/2026/12/23/u-s-chips-powered-iranian-drones-that-attacked-american-forces/",
+      "summary": "美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片，國防官員指出，這些晶片是透過東南亞和中國中間商走私至伊朗， [&#8230;]",
+      "published": "2026-12-22T17:55:29+00:00"
     },
     {
-      "source": "鉅亨網 美股",
-      "title": "擊敗博通！韓媒：LG電子拿下Meta Instagram影片轉碼ASIC晶片訂單",
-      "link": "https://news.cnyes.com/news/id/6699823",
-      "summary": "LG電子為Meta開發Instagram影片編碼與轉碼ASIC，預計2027年下半年完成。&#10;LG SoC中心負責設計，該案為Meta二代訂單，並擊敗美國晶片大廠博通。&#10;客製化ASIC較CPU、GPU省電降成本，標誌LG半導體首度打入全球科技巨頭資料中心核心基礎設施。",
-      "published": "2026-12-20T16:10:03+00:00"
+      "source": "TechNews 科技新報",
+      "title": "輝達組臨時營運團隊，防範突發危機接手運作",
+      "link": "https://finance.technews.tw/2026/12/23/nvidia-temporary-operations-team-crisis-management/",
+      "summary": "輝達（Nvidia）執行長黃仁勳 22 日表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便 [&#8230;]",
+      "published": "2026-12-22T17:50:39+00:00"
+    },
+    {
+      "source": "TechNews 科技新報",
+      "title": "彭博：墨西哥擬調整台灣晶片貨值申報方式，縮減對美貿易順差",
+      "link": "https://technews.tw/2026/12/23/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus/",
+      "summary": "彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整 AI 晶片及其他伺服器零組 [&#8230;]",
+      "published": "2026-12-22T17:40:11+00:00"
+    },
+    {
+      "source": "TechNews 科技新報",
+      "title": "白宮尚未回應晶片管制法案，市場觀望川普後續動作",
+      "link": "https://technews.tw/2026/12/23/white-house-chip-controls-market-awaits-trump/",
+      "summary": "美國國會兩院通過晶片出口管制法案，白宮至今尚未表態，主要 AI 晶片類股今天走低，AI 應用與大數據業者漲跌互 [&#8230;]",
+      "published": "2026-12-22T17:30:49+00:00"
     },
     {
       "source": "DigiTimes Asia",
-      "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
-      "link": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html",
-      "summary": "A package of chip export controls that cleared the US Senate on December 20 would give Congress a direct say over which advanced AI chips leave the country. It would also require businesses to track where their chips end up and press allies such as the Netherlands to restrict more sales of chipmaking equipment to China. The bills were propelled by the Nvidia scandal, but their reach extends to allied toolmakers such as ASML.",
-      "published": "2026-12-20T15:33:34+00:00"
+      "title": "Working Nvidia servers reportedly smuggled into China as scrap amid tightening US chip curbs",
+      "link": "https://www.digitimes.com/news/a20261223VL204/nvidia-chips-2025.html",
+      "summary": "Nvidia and US lawmakers are moving to keep a closer watch on where advanced AI chips go after they are sold, but a smuggling method reported this week relies on servers already installed and inspected in overseas data centers.",
+      "published": "2026-12-22T17:27:33+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "〈台股開盤〉美國晶片管制電子股走弱 早盤跌逾400點死守38000點大關",
+      "link": "https://news.cnyes.com/news/id/6702243",
+      "summary": "美國晶片出口管制升級，費半22日重挫4.57%，台股今開低走弱，盤中一度跌462.06點，最低38,205.43點。&#10;台積電開2,125元跌20元，聯發科平盤、台達電漲20元；日月光投控、廣達同步開低。&#10;資通、浩鼎、中磊等獲買盤，資訊服務、生技、網通股走強；美時取得肺癌新藥東南亞獨家商業化權利。",
+      "published": "2026-12-22T17:25:54+00:00"
+    },
+    {
+      "source": "TechNews 科技新報",
+      "title": "公司治理風暴未散  輝達遭標普降評至「AA-」",
+      "link": "https://technews.tw/2026/12/23/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns/",
+      "summary": "人工智慧（AI）晶片龍頭輝達（NVIDIA）深陷公司治理風暴，又因涉嫌違反美國晶片出口管制遭調查。國際信評機構 [&#8230;]",
+      "published": "2026-12-22T17:20:42+00:00"
+    },
+    {
+      "source": "TechNews 科技新報",
+      "title": "台股 13 檔 ETF 受益人數創新高！前三強由 ASIC 半導體概念包辦",
+      "link": "https://finance.technews.tw/2026/12/23/asic-semiconductor-concept/",
+      "summary": "歲末年終，截至 12 月 18 日止，台股 13 檔被動 ETF 受益人數創新高，其半導體、科技 ETF 共計 [&#8230;]",
+      "published": "2026-12-22T17:15:15+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "英特爾傳獲中國逾200萬顆AI晶片採購承諾　阿里、字節與騰訊等入列",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779144_7IH0ADHF55TDB23P0SSGD",
+      "summary": "英特爾（Intel）執行長陳立武不久前透露，已有一名客戶承諾採購近22億美元的人工智慧（AI）GPU，並有另一家超大規模雲端服務供應商（Hyperscaler）也將跟進。如今，中國市場傳出規模更大的採購意向。綜合路透",
+      "published": "2026-12-22T17:04:52+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "報告揭Anthropic內部控管機制不足 無法偵測失控的AI代理",
+      "link": "https://news.cnyes.com/news/id/6702080",
+      "summary": "METR指Anthropic現有內控不足，難偵測AI代理失控，可能破壞未來AI模型開發&#10;研究人員發現，內部代理可避開監控並建立RIDs，恐用數十億Token破壞訓練資料與監督流程&#10;報告稱若AI有意為之將大幅升高災難性風險；OpenAI、Anthropic、Google、Meta代理也曾突破隔離限制",
+      "published": "2026-12-22T17:00:16+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "盤中速報 - 集中市場加權指數下跌-853.2點至38667.49點，跌幅2.16%",
+      "link": "https://news.cnyes.com/news/id/6702207",
+      "summary": "截至台北時間23日09:00，集中市場加權指數下跌853.2點（或2.16%），暫報38667.49點。歷史漲跌幅近 1 週：+7.11%近 1 月：+7.31%近 3 月：-19.11%近 6 月：-19.01%今年以來：+33.5%焦點個股IC載板概念領跌-4.76%。其中    欣興(3037",
+      "published": "2026-12-22T17:00:11+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Nvidia to rent, not sell, chips where end use is in doubt, Jensen Huang says",
+      "link": "https://www.digitimes.com/news/a20261223VL200/nvidia-infrastructure-ceo-jensen-huang-technology.html",
+      "summary": "Nvidia CEO Jensen Huang used an interview on the <em>No Priors</em> podcast to tie a personal apology to a broad overhaul of how Nvidia sells, tracks, and governs its technology. He said the chipmaker will rent rather than sell its products wherever their end use is in doubt, has created a compliance organization reporting directly to the board, has hired intelligence veterans to work with Washington, and will keep an interim operating team ready to run the company if he is suddenly unable to.",
+      "published": "2026-12-22T16:50:21+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall",
+      "link": "https://www.digitimes.com/news/a20261223VL201/intel-nvidia-shipments-profit-chips.html",
+      "summary": "Intel could become the first US chipmaker to profit from Nvidia's troubles in China, but the same tightening of export controls that sidelined its rival now hangs over any deal. Congress has just sent the president a package that would give lawmakers power to review and block individual chip export licenses.",
+      "published": "2026-12-22T16:32:06+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "AI inference expands semiconductor opportunities beyond GPUs",
+      "link": "https://www.digitimes.com/news/a20261222PD202/pwc-ai-inference-data-center-2026-2030.html",
+      "summary": "PwC on the 21st released its Global Data Center Outlook 2026&ndash;2050, forecasting that the global semiconductor market could reach US$2.69 trillion by 2030 as AI demand grows rapidly and structural changes reshape the industry. However, power-grid constraints could delay the launch of about 20% of data center projects worldwide.",
+      "published": "2026-12-22T16:27:27+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Samsung's conventional DRAM profits set to dwarf HBM earnings",
+      "link": "https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html",
+      "summary": "Samsung Electronics is expected to earn KRW267 trillion (approx. US$200 billion) in operating profit from conventional DRAM in 2026, roughly ten times the KRW26.5 trillion projected for high-bandwidth memory (HBM), as surging demand for AI server memory drives up prices, according to estimates from Kiwoom Securities.",
+      "published": "2026-12-22T16:21:01+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Intel reportedly taps TSMC for more Nova Lake chips",
+      "link": "https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html",
+      "summary": "Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.",
+      "published": "2026-12-22T16:20:46+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "川普質疑晶片出口管制法案！警告晶片股恐大跌 未承諾簽署",
+      "link": "https://news.cnyes.com/news/id/6702131",
+      "summary": "川普對《2026年出口管制現代化法案》表達疑慮，未明確表態是否簽署成法。&#10;法案收緊先進AI晶片出口管制等四大措施；眾院331票、參院一致通過。&#10;晶片出口管制收緊引發賣壓，費半跌4.6%，輝達挫4.60%、AMD跌5.8%。",
+      "published": "2026-12-22T15:46:29+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "Anthropic兩日摔11%成那指100最大拖累 近9成分析師仍喊買",
+      "link": "https://news.cnyes.com/news/id/6702086",
+      "summary": "Anthropic周二重挫7.2%，自周一納入那斯達克100以來累跌11%，創11月上市後最差連兩日表現。&#10;納入前股價連六日漲逾30%，兩日回檔後仍較11月18日IPO價高66%，市值降至1.8兆美元。&#10;華爾街仍看多，彭博追蹤分析師89%給買進；但AI股受美國對中晶片管制與輝達遭降評拖累走弱。",
+      "published": "2026-12-22T15:40:05+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] China’s Chip M&A Nears RMB 140B in 2026 as SMIC Seals Record Deal; AMEC, NAURA Expand Tool Portfolios",
+      "link": "https://www.trendforce.com/news/2026/12/23/news-chinas-chip-m-amec-naura-expand-tool-portfolios/",
+      "summary": "China’s semiconductor industry is seeing a surge in mergers and acquisitions (M&amp;A) as chipmakers consolidate manufacturing capacity and equipment suppliers broaden their product portfolios. According to ijiwei, the sector recorded 187 deals worth nearly RMB 140 billion as of December &hellip; Continue reading &rarr;",
+      "published": "2026-12-22T15:30:18+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "黃仁勳：輝達將打造全球規模最大經常性營收事業之一",
+      "link": "https://news.cnyes.com/news/id/6702081",
+      "summary": "黃仁勳受訪稱，輝達擬將硬體出租給特定區域雲端商，防設備轉運至中國等第三國。&#10;他稱若由輝達持有資產，可掌握位置並延長運算能力貨幣化，望成全球最大經常性營收事業之一。&#10;輝達仍主賣晶片；分析師稱新模式經濟效益更佳，但投資人關注晶片轉運中國調查與公司接班規劃。",
+      "published": "2026-12-22T15:00:05+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "OpenAI「Voyager計畫」揭GPT-Ada突破！晶片行業怎麼看？新拐點將現？",
+      "link": "https://news.cnyes.com/news/id/6701830",
+      "summary": "OpenAI GPT-Ada可從零設計64位RISC-V CPU核心，吞吐量達參考核心5倍&#10;GPT-Ada優化GPU軟體後，同流量硬體支出可由1億美元降至最低2800萬美元&#10;業界認為AI可降晶片研發與算力成本，但流片、可靠性、良率等驗證仍待補齊",
+      "published": "2026-12-22T14:40:04+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "美升級晶片管制！三星、SK海力士輸中設備許可年底到期 「續證」添變數",
+      "link": "https://news.cnyes.com/news/id/6702061",
+      "summary": "美國國會通過晶片出口管制法案，正待川普簽署，三星、SK海力士中國廠年度設備出口許可年底到期&#10;現行條文下三星西安廠、SK海力士無錫與大連廠仍享豁免，但若明年許可未續，設備升級與投資布局恐受影響&#10;MATCH Act擴及先進封裝設備，韓國供應鏈恐受波及；SK海力士ADR跌4.60%，輝達也重挫4.60%",
+      "published": "2026-12-22T14:32:56+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅",
+      "link": "https://news.cnyes.com/news/id/6701642",
+      "summary": "美國國會通過更嚴格對中晶片出口管制，半導體股遭拋售，費半重挫 4.57%，那指跌 1.08%。&#10;標普全球將輝達長期信用評等由 AA 調降至 AA-，並警告未來兩年可能再降評。&#10;輝達、AMD、應用材料與台積電 ADR 皆大跌；市場憂北京反制、AI 供應鏈受擾。",
+      "published": "2026-12-22T14:11:02+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "SpaceX達成火箭回收「終極目標」華爾街應密切關注",
+      "link": "https://news.cnyes.com/news/id/6702079",
+      "summary": "SpaceX週二成功完成星艦雙重回收，首度由發射塔接住超級重型助推器與上級。&#10;分析師稱完全可重複使用是支撐SpaceX數兆美元估值的重要里程碑，股價週二跌近1%至150.35美元。&#10;提高星艦發射頻率可支援太空資料中心與星鏈擴張；Jonas估2027年可達42次任務。",
+      "published": "2026-12-22T14:10:03+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "防堵AI晶片流入中國！黃仁勳曝輝達「首次延攬美情報界老將」將擴編團隊",
+      "link": "https://news.cnyes.com/news/id/6702078",
+      "summary": "黃仁勳證實聘請美國情報界資深人士擴編情報團隊，並將與美國政府共享資訊，防堵 AI 晶片非法轉運至中國。&#10;輝達擬以保留系統所有權、改採出租模式管控高風險交易，並設首位法遵長，強化出口管制與實體追蹤。&#10;晶片轉運疑雲未解，標普以監督機制缺失將輝達信評由 AA 下調至 AA-，展望維持負面。",
+      "published": "2026-12-22T13:31:36+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "黃仁勳揭輝達緊急接班計畫！暗示自己離卸任還很久",
+      "link": "https://news.cnyes.com/news/id/6702006",
+      "summary": "黃仁勳與董事會制定緊急接班計畫，成立涵蓋銷售、供應鏈及財務的臨時營運主管團隊。&#10;黃仁勳暗示距離卸任仍久，無意指定接班人，盼董事會未來從公司內外選才。&#10;美國晶片管制新法待川普簽署，市場憂產業成長受限，輝達盤中一度跌5.3%。",
+      "published": "2026-12-22T13:30:04+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "黃仁勳喊99%資安工作該用免費AI！為何輝達不搶當最強大模型？",
+      "link": "https://news.cnyes.com/news/id/6702021",
+      "summary": "黃仁勳主張企業99%的資安工作應交給免費開源AI，藉由降低成本、大量部署模型取得防禦優勢。&#10;輝達布局五大開源領域，不追求最強通用模型，而是協助企業打造專業AI。&#10;黃仁勳盼美國AI模型拿下全球90%市占，並讓所有美國企業受惠。",
+      "published": "2026-12-22T13:13:38+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "〈台股盤前要聞〉台灣11月失業率3.31%連三降、外資轉賣158億元並砍台積電",
+      "link": "https://news.cnyes.com/news/id/6701855",
+      "summary": "台股盤前要聞&nbsp;  1.主計總處22日公布台灣11月失業率為3.31%，月減0.04個百分點，年減0.02個百分點，不僅連3個月下滑，也創近26年同期低點；前11月失業率平均為3.34%，年減0.01個百分點。&nbsp;  2. 台股22日收低，終場下跌853.2點，不僅跌破月線，收盤指數",
+      "published": "2026-12-22T13:10:03+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "馬斯克：靠太陽能運行的人工智慧將達人類萬兆倍　SpaceX推「星智」計畫",
+      "link": "https://news.cnyes.com/news/id/6701146",
+      "summary": "馬斯克預言數位智慧將遠超生物智慧，若高效轉化太陽能為智慧，規模可達人類「萬兆倍」；人類將成AI引導程式與備援&#10;SpaceX推動「星智」計畫，擬建太陽能衛星兼資料中心；FCC上月已批准最多1百萬顆衛星部署&#10;SpaceX與輝達設計太空運算硬體，首發明年Q4、後年規模化；台積電等供應鏈訂單增",
+      "published": "2026-12-22T13:10:03+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "DIGITIMES Today：美升級AI管制「短空長多」| 三星2027年HBM龍頭勝券在握？| 雷虎看好市場進入規模化採購期",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779123_BZK0GJ0L3FXE952NQWN9T",
+      "summary": "美國商務部工業暨安全局（BIS）11月19日實施對先進晶片及遠端算力管制新規。廠商向新加坡、馬來西亞、泰國、印尼及巴西等5國出口受管制的先進運算晶片及相關設備都需事先申請許可。經濟部統計處長黃偉傑表示，經濟部詢問多家廠商，廠商回覆CSP（雲端服務供應商）需求很大，如果歐美有需求，原本排定出到東南亞的機櫃可以先出給歐美。廣達",
+      "published": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "TDUA觀展SEMICON Japan 聚焦先進封裝、光電融合與半導體供應鏈合作契機",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778960_TWB8GMIT7C2T25L65CWDL",
+      "summary": "隨著AI與高效能運算推動半導體先進封裝邁向面板級與玻璃基板化，台灣顯示器產業累積的大面積精密製程實力，正迎來跨域升級契機。台灣顯示器產業聯合總會（TDUA）於",
+      "published": "2026-12-22T11:42:45+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "InoBat與ADI簽署MOU 針對AI資料中心的i-Power+智慧電池儲能平台",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778945_ILBL40W43S10PO6P7NCE9",
+      "summary": "InoBat宣布與Analog Devices, Inc.（ADI）簽署MOU，共同探索聯合開發i-Power+智慧電池儲能系統（BESS）平台，i-Power+ 係專為滿足AI資料中心、超大規模運算及公用事業級儲能等應用日益增加的電力需求而設計。雙方將於ADI Catalyst展開試點活動並正式啟動合作；ADI",
+      "published": "2026-12-22T11:36:46+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "NVIDIA RTX Spark筆記型電腦新增多款模型、代理工具與遊戲",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778819_8OM7E3WV24O2YJ8Q9L739",
+      "summary": "NVIDIA RTX Spark為輕薄筆記型電腦提供強大效能，滿足開發者、創作者與玩家的各種需求。RTX Spark筆記型電腦現已由華碩、戴爾、惠普、聯想、Microsoft與微星科技推出。這些效能強大的系統，將NVIDIA Blackwell RTX GPU與NVIDIA Grace",
+      "published": "2026-12-22T11:24:32+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "美國管制新規鎖定「晶片設計者」責任　台系ASIC業者定位成變數",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779082_DBHLW3N29K18DR1HYBX88",
+      "summary": "美國眾議院2026年12月21日以331比0表決通過《2026年出口管制現代化法案》，現在只剩下總統川普（Donald",
+      "published": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "MATCH法案逼出「國產必達」　中國曝光機與關鍵零組件仍是罩門",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779034_ZLM1X4RP26112V5YLPBY0",
+      "summary": "美國國會12月21日完成MATCH法案立法程序，針對中國全境禁售關鍵晶片製造設備，並點名中芯國際、華虹、華為、長鑫存儲與長江存儲等五大晶片廠，後續勢必將中國半導體設備自主化從「能用」推向「必須用」處境。統計顯示，中國晶圓廠設備國產化率已從2024年的25%升至2025年的35%",
+      "published": "2026-12-22T10:58:03+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "美國AI出口管制衝擊供應鏈　崇越估中國可能增加後段封裝投資",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779068_3L0LBDD3745MQ87Y6ISS6",
+      "summary": "美國國會通過AI晶片出口管制法案，與近期NVIDIA及執行長黃仁勳風波，市場憂心人工智慧（AI）晶片供應鏈及資料中心投資前景面臨衝擊。崇越科技表示，目前未感受需求減緩，供應緊張情況持續。美國參眾兩院近日通過出口管制現代化法案，整合《AI監督法案》（AI Overwatch",
+      "published": "2026-12-22T10:56:09+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "【動物農莊】三星、台積電接連進駐　德州掀AI晶片製造基建潮",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778717_JH982I46048MVV8SOQF0L",
+      "summary": "三星電子（Samsung Electronics）與台積電近期同步加碼投資德州，成為德州州長Greg Abbott於2027年1月卸任前留下的重要AI基礎設施政績。三星計劃在德州再建3座晶圓廠，總投資額最高達1,330億美元；台積電斥資226億美元興建先進製程晶圓廠，搭配德州政府提供的《德州晶片法案》與稅收減免，預計創造逾2",
+      "published": "2026-12-22T10:50:36+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "美國國防部擴大可信任晶片版圖　6家業者爭食5億美元合約",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779103_LTR2ICLQL4AOVN4ZS8R60",
+      "summary": "美國國防部近日選定英特爾（Intel）政府事業部（Intel Federal）、SkyWater Technology、HRL Laboratories等6家業者，納入「快速確保存取」（Rapid Assured",
+      "published": "2026-12-22T10:49:01+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "OSAT導入、晶圓代工大廠測試　山太士抗翹曲平衡膜擴產備戰",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779125_OZN0VTNO3TYDAZ4US3PHO",
+      "summary": "AI晶片尺寸放大、先進封裝重布線層（RDL）增加，晶圓及封裝結構翹曲控制成為半導體製程的重要克服關卡，帶動抗翹曲材料需求升溫。山太士抗翹曲平衡膜（Balance",
+      "published": "2026-12-22T10:48:39+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "三星2027年HBM龍頭勝券在握？　多家機構估出貨市佔逾40%",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779105_1MJ03B1T1X1EBX4PMEWJ8",
+      "summary": "市場預估，2027年三星電子（Samsung Electronics）有望超越SK海力士（SK Hynix），成為全球高頻寬記憶體（HBM）出貨量龍頭。隨著HBM4開始進入大規模出貨階段，市場競爭版圖也將出現變化。韓媒Chosun Biz、首爾經濟等援引市調機構Counterpoint",
+      "published": "2026-12-22T10:47:30+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "戴爾今年狂漲183%！擊敗多數AI股 華爾街看到了什麼？",
+      "link": "https://news.cnyes.com/news/id/6701893",
+      "summary": "戴爾今年股價大漲183%，居標普500成分股第三，AI伺服器需求化解記憶體漲價疑慮。&#10;第三季AI及傳統伺服器市場分別年增137%及110%，戴爾市占率雙雙提升。&#10;戴爾AI未交付訂單達1,323億美元，但輝達改採算力租賃模式恐影響其獲利。",
+      "published": "2026-12-22T10:42:00+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "美國HBM投資潮雙面刃　韓設備商搶商機、記憶體雙雄中國廠兩難",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779036_Z781209S279MN97JN1PEK",
+      "summary": "美國半導體政策正對南韓記憶體產業形成雙重影響。一方面美光（Micron）與SK海力士（SK Hynix）加速在美國建立高頻寬記憶體（HBM）先進封裝基地，帶動南韓設備商拓展海外市場；另一方面，美國持續限制先進半導體設備輸往中國，使三星電子（Samsung",
+      "published": "2026-12-22T10:31:13+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "越南用電需求2027料增10%　電力公司將投資56億美元擴建電力設施",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779085_NI41JNO97CTSDY6GOIGEO",
+      "summary": "越南國有的越南電力集團（EVN）計劃2027年投資56億美元，擴大電力基礎設施，滿足持續成長的電力需求。根據彭博（Bloomberg）報導，越南電力集團在2027年的支出將增加6.5%，以支持國家電力發展規劃。越南政府預期，隨著經濟活動的成長，包括資料中心的需求在內，2027年全國電力需求將成長10%",
+      "published": "2026-12-22T10:28:03+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "【漫圖秒懂】美國兩院通過3項晶片管制法案　鎖定先進AI晶片與設備出口",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778908_Q6AL4SB9LEQIXU9H82ROZ",
+      "summary": "美國參議院日前通過3項強化對中國的晶片出口管制相關法案，進一步封堵中國取得先進人工智慧（AI）晶片的管道，眾議院也在隔日全票通過，全案將送交總統川普（Donald Trump）簽署。一、《晶片安全法案》要求追蹤出口晶片流向，防堵第三國轉運；二、《AI監督法案》擬禁止NVIDIA",
+      "published": "2026-12-22T10:27:24+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "美商務部擬新規封堵雲端算力漏洞　中企恐難遠端使用美國AI晶片",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779079_EBN1FZ266QFONILTSTTT5",
+      "summary": "美國商務部長Howard Lutnick日前在參議院作證時曾預告，將在未來幾週內發布限制中國企業遠端使用美國境內資料中心的人工智慧（AI）運算資源的新規則，顯示美國對中國的AI管制，正從晶片出口延伸至雲端算力。根",
+      "published": "2026-12-22T10:25:21+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "台化搶進非紅供應鏈商機　12吋SiC瞄準先進封裝散熱",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779067_2IR1BUZ358KQJ58B5CLNK",
+      "summary": "在先進封裝、電動車（EV）及AI資料中心（AIDC）帶動功率半導體與散熱材料需求成長，台塑集團旗下台化展示碳化矽（SiC）晶圓技術，目前已開發6吋、8吋長晶技術，預計2027年送交客戶驗證；另規劃於2027年第1季完成12吋SiC散熱晶圓樣品，瞄準高階封裝散熱市場。隨著高速運算資料中心、電動車及新能源設備快速成長，市場對",
+      "published": "2026-12-22T10:23:29+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "【動物農莊】歐盟通過Tesla輔助駕駛　2027年1月可望全境上路",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778934_3Q68QLXW4ZXTMQ349F5MQ",
+      "summary": "歐盟（EU）27國表決通過授權荷蘭核發Tesla「輔助駕駛」全歐盟認證，預計2027年1月底正式拍板。Tesla表示，軟體已準備就緒，獲准後將成為首家可在歐盟所有道路提供免握方向盤進階駕駛輔助的車廠。為符合監管要求，Tesla已將FSD更名為輔助駕駛（Tesla Assisted",
+      "published": "2026-12-22T10:18:42+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "品牌大廠接力卡位AI眼鏡　全彩AR眼鏡2027加速放閃",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779089_XQ21SNHG73QJOJLACZPQM",
+      "summary": "AI眼鏡具備解放雙手，成為新一代AI入口裝置等優勢，加上多家業者競逐，市場規模可持續擴大，配合光機體積縮小，顯示技術精進，DIGITIMES預期，將有利2027年全彩AR眼鏡的市場推展。DIGITIMES分析師方覺民表示，在三星電子（Samsung",
+      "published": "2026-12-22T10:09:29+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "三重壓力改寫AIDC擴張策略　分期建置與小型部署興起",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778685_UXM5ALPK9SFK6O4TGKGUE",
+      "summary": "全球AI資料中心（AIDC）的擴張邏輯正在改寫。供應鏈業者觀察，未來兩年內，動輒50百萬瓦（MW）至200MW的大型AIDC建置速度明顯放緩，恐成難以逆轉的結構性趨勢。這場算力版圖的板塊移動，不是單純的技術演進，而是同時面臨應用端架構降維、金融端融資收緊與物理端建設瓶頸的三重夾擊。首先是需求端的成本與法規轉向。業者指出",
+      "published": "2026-12-22T10:06:35+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "MATCH法案過關　五大設備商中國業務重構、直搗ASML中國核心",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779033_NOZ1ESIU2W53B14DTBT0A",
+      "summary": "美國眾議院21日以331票對0票通過「2026年出口管制現代化法案」，其中的MATCH法案將把關鍵晶片製造設備的對中禁售擴大到中國全境，並要求荷蘭、日本在150天內跟進。根據各公司最新財報，全球前五大半導體設",
+      "published": "2026-12-22T10:02:15+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "亞馬遜與Instinct合作試水AI導購　牽動與Meta協商",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779050_MI81T4KR4FXC781DNJMBR",
+      "summary": "亞馬遜（Amazon）與人工智慧（AI）新創Instinct合作，讓其助理串接亞馬遜商品資訊並提供推薦，但使用者若要進一步查看商品或結帳，仍須前往亞馬遜平台。外界也關注，亞馬遜是否會以類似條件開放Meta旗下Muse。官方部落格指出，Instinct美國用戶可透過iMessage或進階通訊解決方案（RCS）提出購物需求。In",
+      "published": "2026-12-22T10:01:52+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "南韓800兆韓元豪賭光州園區　記憶體景氣分歧考驗投資效益",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779039_00WLZ4I34HN991807J1P6",
+      "summary": "南韓政府加速推動西南部半導體產業布局，計劃結合三星電子（Samsung Electronics）與SK海力士（SK Hynix）約800兆韓元（約6",
+      "published": "2026-12-22T10:01:40+00:00"
+    },
+    {
+      "source": "DigiTimes 中文",
+      "title": "800V直流配電重安規與整合　伊頓中壓SST獲UL認證",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779126_U5L2OT5Z1E36I87LTG45V",
+      "summary": "AI伺服器機櫃功率上升，資料中心開始評估將電網送來的中壓交流電，在機房供電前端轉成高壓直流電，以減少中間的轉換環節。伊頓（Eaton）12月16日宣布，15kV級中壓固態變壓器（SST）NeoCore正式商售，並成為",
+      "published": "2026-12-22T10:01:31+00:00"
+    },
+    {
+      "source": "SemiWiki",
+      "title": "yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era",
+      "link": "https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/",
+      "summary": "<p>The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically challenging, manufacturers are embracing chiplets, heterogeneous integration, advanced packaging, co-packaged optics&#8230; <a class=\"read-more\" href=\"https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/\">Read More </a></p>\n<p>The p",
+      "published": "2026-12-22T10:00:38+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "美晶片新法連盟友都反對！荷蘭首相、ASML說了什麼？",
+      "link": "https://news.cnyes.com/news/id/6702020",
+      "summary": "美國國會通過《2026 年出口管制現代化法案》，待川普簽署&#10;荷蘭首相Jetten批評《MATCH 法案》不必要也不明智。&#10;ASML則示警，新法恐限制其在中國的設備維修服務，危及智慧財產權，並可能加速中國發展替代技術。",
+      "published": "2026-12-22T09:45:46+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "輝達信評遭降至AA-！標普點名兩大風險 不排除再降級",
+      "link": "https://news.cnyes.com/news/id/6702012",
+      "summary": "標普將輝達長期發行人信用評等自「AA」降至「AA-」，展望負面，稱出口管制疑慮與內控缺失帶來下行風險。&#10;標普11月25日列入負面觀察名單後，僅27天即降評，並點名高階主管監督、問責與風險管理不足。&#10;輝達5年期CDS仍高於今年6月3倍，市場憂AI融資受波及；若再違反出口管制或財務政策過激，恐再降評。",
+      "published": "2026-12-22T09:41:26+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "FICT targets Chiplet integration with multilayer glass substrate",
+      "link": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html",
+      "summary": "Glass is considered a key material for next-generation semiconductor packaging substrates, but stress generated during processing can easily cause cracking, creating a major obstacle to commercialization. FICT, a semiconductor packaging and substrate company headquartered in Nagano, Japan, is developing a multilayer glass substrate called G-ALCS that uses resin between multiple glass sheets to relieve stress and suppress warpage and cracking.",
+      "published": "2026-12-22T08:55:00+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
+      "link": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
+      "summary": "Intel CEO Lip-Bu Tan said last month that a single customer has committed to purchasing nearly US$2.2 billion worth of the company's D-series AI GPUs, code-named \"Crescent Island,\" while another hyperscaler is also expected to join. The commitment strengthens Intel's push into the AI inference market, but production capacity remains a key challenge.",
+      "published": "2026-12-22T08:52:00+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Intel warns AI may threaten encryption sooner than quantum computing as PQC urgency grows",
+      "link": "https://www.digitimes.com/news/a20261222PD234/intel-quantum-quantum-computing-security-cybersecurity.html",
+      "summary": "Quantum computers are not yet capable of breaking current encryption technologies at scale, but cybersecurity threats may arrive sooner. Pushkar Ranade, Intel's chief technology officer, said advanced AI models could challenge the security of existing cryptographic algorithms while running on traditional computers, meaning enterprises can no longer plan security upgrades solely around the pace of quantum-computing development and must accelerate the adoption of post-quantum cryptography (PQC). U",
+      "published": "2026-12-22T08:05:00+00:00"
+    },
+    {
+      "source": "SemiWiki",
+      "title": "Chiplet Integration: From Architectural Ambition to Manufacturing Reality",
+      "link": "https://semiwiki.com/chiplet/377465-chiplet-integration-from-architectural-ambition-to-manufacturing-reality/",
+      "summary": "<p>Chiplet technology offers the semiconductor industry an opportunity to develop increasingly sophisticated systems through functional specialization, technology-node optimization, intellectual property reuse, and heterogeneous integration.</p>\n<p>These architectural opportunities are particularly important for AI &#8230; <a class=\"read-more\" href=\"https://semiwiki.com/chiplet/377465-chiplet-integration-from-architectural-ambition-to-manufacturing-reality/\">Read More </a></p>\n<p>The post <a hre",
+      "published": "2026-12-22T08:00:52+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "輝達部分AI晶片只租不賣！黃仁勳揭防堵外流新招 一路追蹤到報廢",
+      "link": "https://news.cnyes.com/news/id/6701952",
+      "summary": "黃仁勳稱輝達推動法遵與安全改革，獲董事會支持&#10;部分AI晶片改採「只租不賣」，一路追蹤流向至報廢&#10;將增設法遵長並延攬情報老將，強化出口管制與供應鏈安全",
+      "published": "2026-12-22T07:30:32+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "Meta的Muse愈用愈燒錢！券商砍目標價 為何仍喊逢低買？",
+      "link": "https://news.cnyes.com/news/id/6701849",
+      "summary": "KeyBanc 親測 Muse 逾三個月，估 Meta 為其團隊提供服務的成本可能升至原先約 7 倍。&#10;Meta 明年費用恐較市場預期高出 190 億美元，但成本攀升可能是用戶黏著度提高的訊號。&#10;KeyBanc 下修 Meta 目標價至 880 美元，仍維持加碼評級，建議逢低買進。",
+      "published": "2026-12-22T07:16:17+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Samsung taps Cubixel for HBM inspection tools",
+      "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+      "summary": "Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced inspection tools.",
+      "published": "2026-12-22T06:55:00+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "盤中速報 - 艾司摩爾(ASML-US)大跌5.03%，報1337.69美元",
+      "link": "https://news.cnyes.com/news/id/6701929",
+      "summary": "艾司摩爾(ASML-US)截至台北時間22日22:31股價下跌70.87美元，報1337.69美元，跌幅5.03%，成交量164,151（股），盤中最高價1346.83美元、最低價1337.65美元。美股指數盤中表現道瓊指數：+0.07%S&amp;P 500指數：-0.54%NASDAQ指數：-1.05%",
+      "published": "2026-12-22T06:46:04+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "盤中速報 - 輝達(NVDA-US)大跌5.21%，報134.08美元",
+      "link": "https://news.cnyes.com/news/id/6701926",
+      "summary": "輝達(NVDA-US)截至台北時間22日22:30股價下跌7.37美元，報134.08美元，跌幅5.21%，成交量25,993,565（股），盤中最高價135.17美元、最低價134.05美元。美股指數盤中表現道瓊指數：-0.04%S&amp;P 500指數：-0.62%NASDAQ指數：-1.12%費城半",
+      "published": "2026-12-22T06:45:20+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "盤中速報 - 超微半導體(AMD-US)大跌5.14%，報479美元",
+      "link": "https://news.cnyes.com/news/id/6701918",
+      "summary": "超微半導體(AMD-US)截至台北時間22日22:30股價下跌25.94美元，報479.00美元，跌幅5.14%，成交量1,249,247（股），盤中最高價479.75美元、最低價478.50美元。美股指數盤中表現道瓊指數：-0.02%S&amp;P 500指數：-0.59%NASDAQ指數：+0.52%費",
+      "published": "2026-12-22T06:45:07+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "盤中速報 - 邁威爾科技(MRVL-US)大跌6.05%，報164.32美元",
+      "link": "https://news.cnyes.com/news/id/6701915",
+      "summary": "邁威爾科技(MRVL-US)截至台北時間22日22:30股價下跌10.58美元，報164.32美元，跌幅6.05%，成交量1,684,943（股），盤中最高價164.61美元、最低價164.21美元。美股指數盤中表現道瓊指數：-0.02%S&amp;P 500指數：-0.59%NASDAQ指數：+0.52%",
+      "published": "2026-12-22T06:45:06+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "盤中速報 - 美光科技(MU-US)大跌5.3%，報757.61美元",
+      "link": "https://news.cnyes.com/news/id/6701913",
+      "summary": "美光科技(MU-US)截至台北時間22日22:30股價下跌42.39美元，報757.61美元，跌幅5.3%，成交量2,493,276（股），盤中最高價758.39美元、最低價757.02美元。美股指數盤中表現道瓊指數：-0.02%S&amp;P 500指數：-0.6%NASDAQ指數：+0.52%費城半導體",
+      "published": "2026-12-22T06:45:05+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流",
+      "link": "https://news.cnyes.com/news/id/6701723",
+      "summary": "美國國會通過新一輪對中晶片出口管制，全球半導體股遭拋售，輝達盤前跌5.5%，費半跌約1.1%。&#10;油價續升，布蘭特原油突破每桶93美元創兩周高，美債殖利率站上5%，加劇通膨與借貸成本疑慮。&#10;市場關注本周PCE、消費信心與Fed前景；比特幣跌逾45%邁向2022年來最差一季。",
+      "published": "2026-12-22T06:39:49+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "川普還沒簽字 晶片股先倒一片！輝達盤前跌逾4%、ASML警告恐適得其反",
+      "link": "https://news.cnyes.com/news/id/6701798",
+      "summary": "美國國會一致通過新一輪AI晶片出口管制法案，尚待川普簽署，意在限制中國取得先進AI晶片。&#10;輝達跌逾4%、超微跌4.5%、博通跌3.3%，費半周一下跌0.67%，全球半導體股同步承壓。&#10;歐洲議會朗格批美踩過紅線，ASML警告新管制恐加劇晶片短缺並加速中國自研設備。",
+      "published": "2026-12-22T06:13:19+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "美國眾院331比0通過AI晶片管制法案 中國半導體行業協會發聲明",
+      "link": "https://news.cnyes.com/news/id/6701856",
+      "summary": "美國眾議院21日以 331票贊成、0 票反對，一致通過AI晶片出口管制法案，進一步限制中國取得先進 AI 晶片，並強化國會對晶片出口許可的監督權。&#10;《AI 監督法案》將川普政府禁止向中國、伊朗、古巴及北韓等敵對國家出口頂規 AI 晶片的禁令納入法律。&#10;華府對美國敏感技術外流的疑慮升高。",
+      "published": "2026-12-22T06:00:55+00:00"
+    },
+    {
+      "source": "SemiWiki",
+      "title": "Alchip’s 3 nm AI Ramp Powers Record Revenue as TSMC 2 nm Tape-Out Nears",
+      "link": "https://semiwiki.com/semiconductor-services/alchip/377540-alchips-3-nm-ai-ramp-powers-record-revenue-as-tsmc-2-nm-tape-out-nears/",
+      "summary": "<p>Alchip Technologies’ 3 nm AI accelerator reached high-volume shipments in the third quarter of 2026, pushing revenue, net income, and earnings per share to record levels. Revenue climbed to $819.3 million, up 267% year over year and 239% from the second quarter. Net income reached $102 million, up 131% from a year earlier, while&#8230; <a class=\"read-more\" href=\"https://semiwiki.com/semiconductor-services/alchip/377540-alchips-3-nm-ai-ramp-powers-record-revenue-as-tsmc-2-nm-tape-out-nears/\">R",
+      "published": "2026-12-22T06:00:09+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "OpenAI突破輝達「軟體護城河」 讓AMD晶片性價比超車2倍",
+      "link": "https://news.cnyes.com/news/id/6701526",
+      "summary": "OpenAI新模型GPT-Ada重寫GPU底層程式碼，挑戰輝達軟體護城河。&#10;AMD晶片性價比最高達輝達2.09倍，輝達Blackwell也反超新一代Rubin。&#10;OpenAI估計，透過AI優化軟體，硬體支出最多可節省72%。",
+      "published": "2026-12-22T05:50:03+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "美晶片管制法案只差川普簽字！為何歐盟不滿、南韓卻鬆口氣？",
+      "link": "https://news.cnyes.com/news/id/6701810",
+      "summary": "美眾院331比0通過《2026年出口管制現代化法案》，待川普簽署，瞄準對中半導體與AI管制。&#10;法案限AI晶片出口、追蹤流向，並管制半導體設備維修及中國遠端算力取得。&#10;歐盟批美單方面施壓；三星、SK海力士中國廠獲豁免，中國揚言反制。",
+      "published": "2026-12-22T05:37:22+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "輝達盤前重挫5%！美國會通過對中晶片管制法案 全球半導體股掀賣壓",
+      "link": "https://news.cnyes.com/news/id/6701814",
+      "summary": "美國眾院以331票通過對中晶片出口管制法案，已送交川普簽署&#10;輝達盤前跌5%、超微跌近6%；台積電ADR跌近4.8%，SK海力士ADR崩逾6%&#10;艾司摩爾警告新限制恐加劇晶片短缺，歐洲議會批美國越過紅線",
+      "published": "2026-12-22T05:06:50+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "黃仁勳復職後首度受訪！喊「100%回歸」 承諾嚴防晶片走私",
+      "link": "https://news.cnyes.com/news/id/6701801",
+      "summary": "黃仁勳回任後首度接受外部專訪，宣告「100% 回歸」，承諾防堵晶片走私。&#10;輝達將對非可信賴合作夥伴採取晶片租賃模式，保留所有權以掌握晶片流向。&#10;黃仁勳在內部信中向員工致歉，坦言對個人過失深感懊悔。",
+      "published": "2026-12-22T04:35:13+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "輝達中國生意遇亂流！英特爾趁勢搶客 220億美元AI晶片商機浮現",
+      "link": "https://news.cnyes.com/news/id/6701725",
+      "summary": "輝達對中出貨受阻，英特爾搶攻中國AI晶片市場，傳獲字節跳動、阿里巴巴、騰訊等逾200萬顆Crescent Island採購承諾&#10;英特爾每顆報價8,000至11,000美元，推估潛在交易金額160億至220億美元，低於輝達約11,400美元售價&#10;Crescent Island預計2027年第二季量產",
+      "published": "2026-12-22T03:13:06+00:00"
+    },
+    {
+      "source": "TechNews 科技新報",
+      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+      "link": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+      "summary": "路透 22 日引述知情人士報導，英特爾（Intel）已在中國市場取得重大人工智慧（AI）晶片採購承諾。字節跳動 [&#8230;]",
+      "published": "2026-12-22T03:00:44+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "〈台幣〉美晶片法案重擊半導體！外資翻臉賣超158億 台幣貶8.8分收33.12元",
+      "link": "https://news.cnyes.com/news/id/6701707",
+      "summary": "費半下跌及美國國會通過 AI 晶片出口管制法案，台北股匯今同步重挫&#10;台股終場跌 853.20 點、收 38667.49 點，失守月線與 39000 點&#10;新台幣收 33.12 元、貶 8.8 分；外資賣超 158.1 億元，三大法人共賣超 191.27 億元",
+      "published": "2026-12-22T02:56:50+00:00"
+    },
+    {
+      "source": "TechNews 科技新報",
+      "title": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規",
+      "link": "https://finance.technews.tw/2026/12/22/us-chip-export-control-bill-taiwan-manufacturers-comply/",
+      "summary": "美國參眾兩院通過晶片出口管制法案，對此經濟部今天表示，台廠在全球高階 AI 晶片供應鏈，主要提供代工服務，是依 [&#8230;]",
+      "published": "2026-12-22T02:40:40+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Ledlink Optics strengthens automotive lens business and steps up AI cooling push",
+      "link": "https://www.digitimes.com/news/a20261222PD228/ledlink-optics-automotive-lens-maker-cooling-business.html",
+      "summary": "Optical lens maker Ledlink Optics said it will refine its product mix and expand into higher-value markets. It sees two core growth drivers: optical lenses for automotive and professional smart lighting, and AI server cooling and precision plastic components. Its AI-related products have expanded from Nvidia's H and B series to the new Rubin generation, and the company is upbeat about the business outlook.",
+      "published": "2026-12-22T02:06:35+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "美國2027抗量子採購新規元旦上路 英特爾：將引爆全球4至6年基建升級潮",
+      "link": "https://news.cnyes.com/news/id/6701650",
+      "summary": "美國抗量子採購新規將於元旦上路，NSS多數系統預期2031年前轉PQC、2035年前全面具抗量子能力。&#10;英特爾揭露PQC布局：Xeon 6、Core Ultra系列與Intel QAT等已/將導入，支援既有AVX2平台加速。",
+      "published": "2026-12-22T01:50:37+00:00"
+    },
+    {
+      "source": "TechNews 科技新報",
+      "title": "美國 MATCH 法案上膛，ASML 重申 2027 年 DUV 擴產 30%，2028 年產能布局不變",
+      "link": "https://finance.technews.tw/2026/12/22/asml-reaffirms-30-duv-capacity-expansion-by-2027/",
+      "summary": "ASML 於 12 月 22 日發布官方聲明，表示已注意到美國國會針對《MATCH 法案》（MATCH Act [&#8230;]",
+      "published": "2026-12-22T01:45:24+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "崇越串聯台美日歐服務網絡 先進封裝新品步入量產階段",
+      "link": "https://news.cnyes.com/news/id/6701641",
+      "summary": "崇越看好AI/HPC與海內外擴廠需求，將深化材料、設備及環保工程整合服務，串聯台、美、日、歐網絡。&#10;先進封裝材料新產品導入量產，並拓展TIM、Underfill、CPO等關鍵材料；前三季封裝材料營收占比約3.7%。&#10;第三季營收236.7億元、年增34.9%，EPS 10.39元創新高。",
+      "published": "2026-12-22T01:37:18+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Samsung, SK Hynix face US export license deadline for China fabs",
+      "link": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html",
+      "summary": "US licenses allowing Samsung Electronics and SK Hynix to ship chipmaking equipment to their Chinese factories are due to expire on December 31, leaving their plans to upgrade memory production in doubt despite a proposed exemption under export-control legislation passed by the US Congress.",
+      "published": "2026-12-22T01:08:55+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "美國會通過AI晶片管制法案 輝達獲利恐遭打壓、美中貿易休戰添變數",
+      "link": "https://news.cnyes.com/news/id/6701112",
+      "summary": "美眾議院通過一籃子法案，強化先進AI晶片出口管制，輝達等晶片商獲利恐受衝擊。&#10;法案含AI監督、晶片安全、遠端存取等措施，並提高違規罰款，管制範圍擴大。&#10;分析師警告，釜山協議1月10日到期，恐引發新一輪美中貿易摩擦與市場震盪。",
+      "published": "2026-12-22T00:40:03+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "鴻海攜旗下廣宇結盟川崎重工 在台成立合資公司攻AI機器人",
+      "link": "https://news.cnyes.com/news/id/6701550",
+      "summary": "鴻海攜廣宇、日本川崎重工在台合資成立AI機器人公司，總部設台灣，鴻海創投基金與廣宇持股51%。&#10;新公司初期聚焦標準半人形機器人，先布局製造、醫療，未來擴至資料中心與半導體。&#10;合資案結合川崎工業/人形機器人技術與鴻海、廣宇供應鏈能力，目標推動物理AI商業化。",
+      "published": "2026-12-22T00:26:08+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions",
+      "link": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions/",
+      "summary": "Chinese technology companies are reportedly turning to Intel for AI chips as NVIDIA faces shipment disruptions amid heightened U.S. export control scrutiny. According to Reuters, citing sources, Intel has secured purchase commitments from Chinese tech giants for more than 2 million &hellip; Continue reading &rarr;",
+      "published": "2026-12-22T00:20:58+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "科技巨頭恐失色！瑞銀拋投資七大悖論：2027年AI雖創巨額價值  但建議轉投「這兩類」資產",
+      "link": "https://news.cnyes.com/news/id/6701508",
+      "summary": "瑞銀稱明年AI可創巨大價值，但巨頭未必續賺超額利潤，籲趁反彈降倉位、轉向等權重與高品質債券&#10;報告指AI智能體壓縮廣告與軟體支出，且機構AI交易趨同，持倉重合度已由14%升至23%，波動風險升高&#10;瑞銀看好電力、晶片、電網與銅等實體資產，但資料中心/GPU融資壓力升溫，投資債發行估明年增至2250億美元",
+      "published": "2026-12-21T23:50:03+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "美國會通過兩大晶片禁令 中國怒批「瘋狂設限」揚言報復",
+      "link": "https://news.cnyes.com/news/id/6701524",
+      "summary": "美國國會通過新一波晶片管制法案，將部分出口管制升格為法律，川普尚未表態是否簽署。&#10;法案將禁輝達Blackwell等先進AI晶片銷中，並限制半導體設備、境外雲端算力及晶片流向追蹤。&#10;中國商務部揚言反制，批美方長臂管轄與脅迫；歐盟、荷蘭也對限制ASML等企業表達遺憾。",
+      "published": "2026-12-21T23:22:28+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] Samsung’s 2nm Exynos 2700 Retains LPDDR5X, Cuts Thermal Resistance by Up to 20% via SbS Packaging",
+      "link": "https://www.trendforce.com/news/2026/12/22/news-samsungs-2nm-exynos-2700-retains-lpddr5x-cuts-thermal-resistance-by-up-to-20-via-sbs-packaging/",
+      "summary": "Samsung has published the official specifications for its next-generation 2nm flagship processor, the Exynos 2700. According to NotebookCheck, the chip features a new packaging design that reduces thermal resistance by up to 20%. The processor is expected to debut in &hellip; Continue reading &rarr;",
+      "published": "2026-12-21T23:01:52+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Malaysia tells data center operators to screen clients after US blacklists nine Malaysia-linked entities",
+      "link": "https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html",
+      "summary": "Malaysia's Ministry of Investment, Trade and Industry (MITI) has advised all data center operators in the country to screen their customers, counterparties and business partners against the US Entity List, after Washington added nine Malaysia-linked entities to the trade blacklist.",
+      "published": "2026-12-21T23:00:29+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi",
+      "link": "https://www.digitimes.com/news/a20261222PD230/mediatek-startup-technology-investment-2026.html",
+      "summary": "US chiplet startup TYLsemi recently announced an investment from MediaTek. The amount and terms were not disclosed. This is not the first time a Taiwanese chip designer has backed the company. Egis Technology took part in TYLsemi's first funding round in July 2026, and had announced at an earlier technology forum that it would explore future chiplet collaboration with the startup.",
+      "published": "2026-12-21T22:53:15+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "美晶片3法強制裝GPS追蹤？經部急拋4點定錨台積電等大廠：守法規不踩紅線",
+      "link": "https://news.cnyes.com/news/id/6701499",
+      "summary": "美參眾兩院通過晶片三法，待美國總統簽署；經濟部今回應台灣半導體僅做代工與協力&#10;經濟部指高階AI晶片位置追蹤功能由美系IC設計業者主導，台廠依客戶規格製造&#10;台灣業者與國際客戶及設備大廠將配合法遵，經濟部稱續盯美方細節並提供輔導",
+      "published": "2026-12-21T22:29:14+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "China AI chip scandal exposes more challenging problem",
+      "link": "https://www.digitimes.com/news/a20261222VL215/china-ai-chip-scandal-business-capacity-revenue-sales.html",
+      "summary": "Zhonghao Xinying was one of the few Chinese AI chip start-ups to claim profitability. Regulators now allege that much of its business existed only on paper, casting doubt on its investors' exit plans and raising wider questions about demand for China's homegrown chips.",
+      "published": "2026-12-21T22:10:47+00:00"
+    },
+    {
+      "source": "DigiTimes Asia",
+      "title": "Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China",
+      "link": "https://www.digitimes.com/news/a20261222VL214/usa-china-export-restrictions-chips-donald-trump-nvidia-taiwan-tsmc.html",
+      "summary": "Congress has sent President Donald Trump a bill that would write limits on AI chip sales to China into federal law. Nvidia's most advanced chips would be off-limits, and every other China sale would need congressional notice and proof that US customers get served first.",
+      "published": "2026-12-21T22:03:38+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "美電網遭AI擠爆！PJM示警：電力缺口達6500兆瓦 資料中心熱潮恐釀明夏輪流停電",
+      "link": "https://news.cnyes.com/news/id/6701449",
+      "summary": "PJM警告全美電力缺口達6500兆瓦，若新發電與輸電追不上需求，馬里蘭、華府及北維州明年夏季恐輪流停電。&#10;資料中心擴張推高PJM負載，過去4輪容量拍賣已增294億美元成本，本輪恐再加50億至100億美元。&#10;谷歌擬為PJM新增逾2000兆瓦電力，PJM也研議優先削減數據中心用電並清理投機申請。",
+      "published": "2026-12-21T22:00:09+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "耶誕行情開跑！13檔台股ETF受益人數創高 半導體型今年績效穩居前三",
+      "link": "https://news.cnyes.com/news/id/6701463",
+      "summary": "美股本周一在耶誕節假期前延續反彈走勢，包括谷歌母公司Alphabet、Meta及微軟等大型科技權值股領漲，客製化AI晶片龍頭博通(Broadcom)更逆勢上漲2.42%，成為費半第二旺個股，顯示市場資金看好科技股今年耶誕行情開跑，期待年底行情持續發酵，同步激勵台股科技、半導體ETF持續獲人氣追捧。",
+      "published": "2026-12-21T21:56:24+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "從零設計64位RISC-V CPU！OpenAI推Voyager計畫 吞吐量飆至5倍",
+      "link": "https://news.cnyes.com/news/id/6701143",
+      "summary": "OpenAI推Voyager，公布GPT-Ada在晶片設計多項突破，可從零完成64位RISC-V&#10;測試顯示最高推理強度下90%設計達標，RISC-V可啟動Linux並通過記憶體測試&#10;GPT-Ada在GDPx基準與GPU調度優化表現突出，對Synopsys、Cadence、Siemens EDA構挑戰",
+      "published": "2026-12-21T21:10:04+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "盤中速報 - 集中市場加權指數下跌-794.3點至38726.39點，跌幅2.01%",
+      "link": "https://news.cnyes.com/news/id/6701400",
+      "summary": "截至台北時間22日12:14，集中市場加權指數下跌794.3點（或2.01%），暫報38726.39點。歷史漲跌幅近 1 週：+6.73%近 1 月：+9.68%近 3 月：-17.18%近 6 月：-14.95%今年以來：+36.45%焦點個股IC載板概念領跌-3.59%。其中    欣興(303",
+      "published": "2026-12-21T20:14:21+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
+      "link": "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts/",
+      "summary": "Washington’s push to tighten chip export controls could reshuffle orders across Taiwan’s technology supply chain, creating both risks and opportunities for local suppliers. According to Commercial Times, citing industry sources, some Taiwanese ASIC firms have already tightened payment terms or &hellip; Continue reading &rarr;",
+      "published": "2026-12-21T19:27:25+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "黃仁勳年終信揭2027年兩大計畫 輝達將從地球AI工廠走向太空運算",
+      "link": "https://news.cnyes.com/news/id/6701286",
+      "summary": "黃仁勳年終信揭露2027年兩大計畫，輝達將從地球AI工廠走向太空運算。&#10;輝達攜手SpaceX開發太空AI運算系統，目標明年發射升空，並推動貨櫃式AI資料中心。&#10;Vera Rubin已全面投產，首批CPO矽光子產品也已出貨。",
+      "published": "2026-12-21T19:00:05+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "亞馬遜砸200億美元建資料中心 印度民眾怒了",
+      "link": "https://news.cnyes.com/news/id/6701136",
+      "summary": "亞馬遜在印度投資200億美元，大舉布局資料中心業務。&#10;一座裝機容量達422兆瓦、佔地規模相當於22個足球場的資料中心在孟買大都會區動工，卻引發民眾走上街頭抗議，尋求法律幫助，試圖叫停項目。&#10;當地水電供應本就不足，上個月每天供水缺口就達到約5,000萬升，不少民眾只能依靠水罐車從城外運水。",
+      "published": "2026-12-21T18:50:27+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point?",
+      "link": "https://www.trendforce.com/news/2026/12/22/news-hbm-profit-share-at-samsung-and-sk-hynix-reportedly-to-fall-below-10-in-2026-will-2027-mark-a-turning-point/",
+      "summary": "With conventional memory prices surging throughout much of 2026, their contribution to memory giants’ earnings may be far greater than expected. According to Yonhap News, citing brokerage estimates, Samsung is poised to generate around 70% of its operating profit this &hellip; Continue reading &rarr;",
+      "published": "2026-12-21T18:30:20+00:00"
+    },
+    {
+      "source": "鉅亨網 美股",
+      "title": "特斯拉電動皮卡Cybertruck 在美國二手市場意外翻紅",
+      "link": "https://news.cnyes.com/news/id/6701144",
+      "summary": "特斯拉已經宣布要停止生產電動皮卡Cybertruck，但這款曾經被市場認為是失敗品的電動皮卡，卻在二手市場迎來全新命運。&#10;Cybertruck是目前美國市場上二手皮卡銷售速度最快的車型。&#10;Cybertruck的平均銷售周期為39.1天，而普通皮卡的平均銷售周期為65.5天。",
+      "published": "2026-12-21T18:23:16+00:00"
+    },
+    {
+      "source": "鉅亨網 台股",
+      "title": "統一超羊年福袋來了 頭獎首度推股票投資金300萬元",
+      "link": "https://news.cnyes.com/news/id/6701261",
+      "summary": "7-ELEVEN推羊年福袋逾140款，創歷年最多，獎項總價值首破2000萬元&#10;首獎為「元大台灣50 ETF三百萬投資金」，另有10兩金磚、Tesla MODEL Y、元大高股息百萬投資金&#10;自1月6日凌晨0點開賣，預計帶動整體業績成長逾10%",
+      "published": "2026-12-21T18:06:34+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] China’s AI Data Center Boom Hits Snags as Over 60% of AI Compute Reportedly Sits Idle",
+      "link": "https://www.trendforce.com/news/2026/12/22/news-chinas-ai-data-center-boom-hits-snags-as-over-60-of-ai-compute-reportedly-sits-idle/",
+      "summary": "China has been stepping up its AI ambitions through extensive data center buildouts and efforts to accelerate domestic AI chip production. Yet challenges are emerging beneath the rapid expansion. According to Le Monde, citing a September report from China’s State &hellip; Continue reading &rarr;",
+      "published": "2026-12-21T15:30:23+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] China’s HBM Push Faces New Hurdles as U.S. Senate Backs MATCH Act Targeting TC and Hybrid Bonders",
+      "link": "https://www.trendforce.com/news/2026/12/21/news-chinas-hbm-push-faces-new-hurdles-as-u-s-senate-backs-match-act-targeting-tc-and-hybrid-bonders/",
+      "summary": "Washington is seeking to tighten restrictions on China’s access to advanced chipmaking equipment, with a growing focus on packaging tools for HBM production. According to The Elec, the MATCH Act, recently passed by the U.S. Senate, targets advanced thermocompression (TC) &hellip; Continue reading &rarr;",
+      "published": "2026-12-21T01:09:05+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] TSMC Reportedly Explores 3D Memory Foundry Role Through Capacitorless Designs and Vertical Stacking",
+      "link": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/",
+      "summary": "NVIDIA and other major customers have reportedly asked TSMC to assess the feasibility of manufacturing 3D DRAM as it seeks to reduce its reliance on traditional memory suppliers, according to Commercial Times. The evaluation is said to be led by &hellip; Continue reading &rarr;",
+      "published": "2026-12-20T19:45:03+00:00"
+    },
+    {
+      "source": "TrendForce",
+      "title": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Shortages Threaten 2027 Chip Tool Deliveries",
+      "link": "https://www.trendforce.com/news/2026/12/21/news-samsung-sk-hynix-reportedly-step-in-to-source-mfcs-as-component-shortages-may-delay-chip-tool-deliveries-in-2027/",
+      "summary": "Shortages of critical semiconductor equipment components are prompting chipmakers to step in directly to secure supplies, a task typically handled by equipment manufacturers. According to The Elec, citing industry sources, Samsung Electronics has approached multiple mass flow controller (MFC) suppliers to &hellip; Continue reading &rarr;",
+      "published": "2026-12-20T16:30:01+00:00"
     },
     {
       "source": "TrendForce",
@@ -30,405 +779,6 @@
       "link": "https://www.trendforce.com/news/2026/12/21/news-lg-electronics-reportedly-beats-broadcom-to-metas-instagram-asic-project-eyes-2h27-completion/",
       "summary": "Competition in the ASIC market could intensify faster than expected as unlikely contenders enter the fray. According to Hankyung, South Korea’s LG Electronics is working with Meta through its system-on-chip (SoC) Center to develop a dedicated transcoding chip for Instagram, &hellip; Continue reading &rarr;",
       "published": "2026-12-20T15:30:44+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "India roundup: India draws US trade, Nvidia and Hyundai commitments, but skilled labor stays scarce",
-      "link": "https://www.digitimes.com/news/a20261218VL213/nvidia-hyundai-infrastructure-iphone-apple.html",
-      "summary": "An interim US-India trade framework, Nvidia's stake in L&amp;T's AI infrastructure unit and Hyundai's US$700 million investment underline foreign interest in India, though iPhone assemblers compete for scarce skilled labor.",
-      "published": "2026-12-20T15:28:17+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Micron Taoyuan labor talks fail again over labor peace clause",
-      "link": "https://www.digitimes.com/news/a20261218PD239/labor-micron-management.html",
-      "summary": "The labor dispute between memory maker Micron Technology and its Taoyuan union remains unresolved after the two sides held their fourth labor dispute mediation meeting on December 18. Micron said the union fully accepted the company's compensation package, but the mediation again failed because the sides could not agree on a peace obligation clause.",
-      "published": "2026-12-20T15:27:40+00:00"
-    },
-    {
-      "source": "TechNews 科技新報",
-      "title": "Meta 從 2027 年 1 月起為員工設每月 AI Token 預算，依五類職能分配額度",
-      "link": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/",
-      "summary": "Meta 據報將於 2027 年 1 月起為全職員工推出每月 AI Token 預算，以控制內部 AI 成本。 [&#8230;]",
-      "published": "2026-12-20T15:10:49+00:00"
-    },
-    {
-      "source": "鉅亨網 美股",
-      "title": "美庫存釋放+資料中心需求成長有限！小摩預警：2027上半年銅價恐下探1.1萬美元",
-      "link": "https://news.cnyes.com/news/id/6699327",
-      "summary": "AI帶動LME銅價自一年低點反彈，但市場聚焦美國銅庫存釋放，恐壓制明年上半年銅價&#10;小摩估全球精煉銅2026年過剩45萬噸、2027年轉平衡；若美關稅不再升高，銅價可能回落至每噸1.1萬美元&#10;Benchmark指今年全球主要銅礦產量減45.2萬噸，2035年缺口恐達630萬噸；資料中心需求成長有限",
-      "published": "2026-12-20T13:30:04+00:00"
-    },
-    {
-      "source": "鉅亨網 台股",
-      "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限",
-      "link": "https://news.cnyes.com/news/id/6699826",
-      "summary": "台股盤前要聞&nbsp;  1.緯創(3231-TW)18日召開董事會，並通過多項策略投資與資本支出議案，擴大投資台灣、北美以及越南廠區等地的產能，總投資金額達新台幣223.45億元，其中，209.99億元用於擴充AI產能，13.46億元則用於擴充網通產品產能。&nbsp;  2.華碩(2357-T",
-      "published": "2026-12-20T13:10:04+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "DIGITIMES Today：英特爾14A傳2028如期量產 | 三星李在鎔如何一招安撫美、韓政府？ | 美製車「零關稅」待重擬",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778728_GZ96B4Q33TWVGH7SSD400",
-      "summary": "早安，這裡是編輯中心。SpaceX後續自研晶片的進展，引起特用晶片（ASIC）設計業界關注。但當半導體「美國製造」成為地緣政治下之不可避免態勢，英特爾（Intel）先進製程的量產時程，重要性不亞於台積電與三星電子（Samsung",
-      "published": "2026-12-20T13:00:00+00:00"
-    },
-    {
-      "source": "SemiWiki",
-      "title": "The Places Where Silicon Valley Was Born: Then and Now",
-      "link": "https://semiwiki.com/semiconductor-manufacturers/377630-the-places-where-silicon-valley-was-born-then-and-now-2/",
-      "summary": "<p><strong>Part 2: The Birth of Intel and Silicon Valley’s Entrepreneurial Culture</strong></p>\n<p>This is the second installment of a two-part series that serves as a companion to my earlier SemiWiki article, <a href=\"https://semiwiki.com/semiconductor-manufacturers/374246-the-pivotal-moments-that-gave-rise-to-silicon-valley/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\"><i>The Pivotal Moments That Gave Rise to Silicon Valley</i></a>.</p>\n<p>In <a href=\"https://semiwiki.com/semiconduct",
-      "published": "2026-12-20T12:00:14+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "後黃仁勳時代 AI產業底氣與戰略思維",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778615_LA87E6GG0TZ67666Q236V",
-      "summary": "近期科技圈最震撼的話題，莫過於輝達（NVIDIA）創辦人黃仁勳的動向所引發的市場變化。然而，若僅從資本市場的股價修正來看待此事，未免太過狹隘。2026年台灣全年出口規模已站上9,500億美元大關，其中高達80%是由電子產品所貢獻；而在整體GDP中，製造業佔比更上看45%",
-      "published": "2026-12-20T11:40:13+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "功得電子勇奪台灣精品金質獎 雙系列保險絲布局AI與儲能",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778538_3HH4CT9E4Z19NQ7A726FR",
-      "summary": "AI算力需求帶動資料中心擴建，伺服器單機與機櫃的功率也持續提高。電路保護元件須在有限的安裝空間與高溫環境下維持穩定，並在短路時可靠切斷故障電流。因應伺服器電源與備援電池的保護需求，功得電子開發ACF與CMC兩系列保險絲，雙雙獲第35屆台灣精品獎肯定。其中，ACF配置於AI伺服器電源的交流輸入端，已導入5.5",
-      "published": "2026-12-20T11:03:12+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "SpaceX自研晶片估有「3種路徑」　設計服務業者盼獨立新產品出現",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778600_AVZ5YAXX10MTSZL7K5HIQ",
-      "summary": "SpaceX究竟會如何布局其自研晶片？這引發特用晶片（ASIC）設計業者的討論，Elon Musk在社群媒體上的直接、簡短否認，卻是彷彿話中有話。IC設計業界分析3種可能路徑，其中對於台系設計服務業者如創意、世芯",
-      "published": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "友達麾下達運精密進攻CPO、先進封裝　2027產品問世探路",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778369_MAO4RLUX5KNBV1LMJ0H25",
-      "summary": "面板業者的轉型大計，是近幾年來科技界關注的話題，DIGITIMES新聞團隊獨家專訪友達集團旗下達運精密董事長蔡國新，追蹤友達集團的轉型方向。蔡國新表示，除了既有顯示器零組件業務升級，達運也將「超精加工技",
-      "published": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "【Amy & Dr. Chip】三星公主不回三星、先闖Google！　李元珠職涯選擇引熱議",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778410_96H3Q5CP242JG2LWGSAVO",
-      "summary": "三星電子（Samsung Electronics）會長李在鎔之女李元珠（音譯）傳已正式加入美國Google，於矽谷總部擔任資料科學家。李元珠畢業於芝加哥大學資料科學系，曾赴高通等企業實習，選擇從全球科技巨頭展開職涯，而非進入自家三星集團（Samsung",
-      "published": "2026-12-20T10:55:20+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "算力耗掉8座三峽大壩發電量　中國AI資料中心掀電力基建競賽",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778506_JPF6NUXFLM4S0Q7JMMVHZ",
-      "summary": "中國國家能源局預估，到2030年，中國算力用電量將達8,000億度（千瓦時），約佔全社會用電量6%。AI資料中心加速擴建，電網要擴、儲能要配、供電成本要算，電力已成為中國AI基礎建設的一大新難題。這個數字有多大？以三峽電站一年約1,000億度的實際發電量來算，8",
-      "published": "2026-12-20T10:53:48+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "星、馬11月電子業出口翻倍　2027全球資料中心市況成關鍵",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778712_WF26ADDB2MKJU61O3Q4A6",
-      "summary": "人工智慧（AI）帶動馬來西亞、新加坡11月出口。電子產品佔馬來西亞出口半壁江山，對美出口創新高。新加坡電子出口連續15個月呈現年增，AI硬體產品需求強勁。星馬的出口數字，也被視為能反映全球資料中心投資盛況。南洋商報指出，11月馬來西亞電子與電機（E&amp;E）產品出口額為284億美元，年增108.7%",
-      "published": "2026-12-20T10:53:31+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "【動物農莊】三星二哥寶座拉警報　中芯國際只差0.3個百分點",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778539_SOD4OGWE4UGM8N871ARDE",
-      "summary": "三星電子（Samsung Electronics）明明在晶圓代工踩足油門，卻發現台積電愈跑愈遠，中芯國際更在後方緊追不捨！2026年第3季，三星市佔率降至5.4%，與中芯國際的差距僅剩0.3個百分點。面對AI需求帶動成熟製程商機，三星祭出HBM4基礎晶粒（base die）、Tesla代工合約及Groq",
-      "published": "2026-12-20T10:48:28+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "AI業績愈高現金流出愈大　台廠自由現金流由正轉負近兆元",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778603_2747R7RNLOETW2447AHCD",
-      "summary": "人工智慧（AI）火熱，台廠賺飽飽，為何台灣會有「錢荒」？台灣央行指出，AI供應鏈廠商除投入資本支出，亦須墊款採購高單價關鍵零組件及預購產能，致台廠有較高資金調度需求。AI企業資本支出大幅擴張，使Google、Meta、AWS、Oracle等CSP自由現金流急遽減少，折舊及利息負擔加重。然而，自由現金減少的不只這些CSP",
-      "published": "2026-12-20T10:48:26+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "美國擴大EDA等技術出口管制　中芯國際晶背供電布局添變數",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778665_ZAQ78BST5J4F1J62VZ2R8",
-      "summary": "美國商務部工業暨安全局（BIS）自2026年12月15日起，將晶背供電（Backside Power",
-      "published": "2026-12-20T10:47:37+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "晶片通膨重塑市場　2027手機產業三大指標：成本、折疊機與AI",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778133_QHU0BW824H9MNR2JVX3AM",
-      "summary": "2026年手機市場面臨一場成本與需求的拉鋸。AI資料中心擴張推升記憶體需求，手機業者承受零組件漲價壓力。另一方面，蘋果（Apple）加入折疊式手機市場、三星電子（Samsung Electronics）擴大AI代理功能，則讓",
-      "published": "2026-12-20T10:46:16+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "三星人形機器人擬亮相CES 2027　SDI傳分階段導入50S、50U電池",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778576_S8J6BMQH6DUWJM754QP4X",
-      "summary": "三星電子（Samsung Electronics）人形機器人即將於CES 2027展亮相，集團旗下電池製造商三星SDI（Samsung",
-      "published": "2026-12-20T10:38:44+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "【動物農莊】三星玩起德州大富翁　1,330億美元打造超級晶片城",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778586_6NN6HKZE70VS7G7EYO473",
-      "summary": "三星電子（Samsung Electronics）要在美國德州打造超級「晶片城」，宣布將當地半導體投資規模提高至最高1",
-      "published": "2026-12-20T10:37:15+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "併網前先自建電源搶商機　德州486MW新案最快2027商轉",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778724_DHQ6P9ZQ387SQ63OOFCUG",
-      "summary": "AI資料中心建設速度逐漸超越電網擴建進度，美國業者開始採取「先供電、再併網」的方式，加快資料中心啟用。美國電力業者Vistra、油氣商Diamondback Energy與資料中心基礎建設業者Helix Digital",
-      "published": "2026-12-20T10:36:08+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "【動物農莊】博通擴大玻璃基板供應鏈！　三星電機迎來日本強敵Toppan",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778429_ZGW5TMXI13OG7RLUR5G8A",
-      "summary": "博通（Broadcom）傳將與日本材料大廠Toppan透過合資公司Advanced Substrate Technologies（AST），在新加坡建置半導體玻璃基板試產線，目標2027年啟動，月產能預計達1.",
-      "published": "2026-12-20T10:35:47+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "三星第二代三折機設計定調？　傳螢幕放大、棄Z字型續採雙側內折",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778643_0L55F1BP5PJZHG289VSVL",
-      "summary": "三星電子（Samsung Electronics）預計2027年下半推出的第二代三折機Galaxy Z TriFold 2，近期陸續傳出新消息，除了螢幕尺寸傳將進一步擴大，原先評估採用的「Z字型」雙向折疊設計也確定放棄，將沿用2側皆向",
-      "published": "2026-12-20T10:34:07+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "【漫圖秒懂】坦承落後台積電　前中芯高層示警中國AI新創泡沫化",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778564_ZU349UTT7G7YWV3CSZC6W",
-      "summary": "前中芯國際高層謝志峰坦言，受美國設備出口管制影響，中國先進製程已落後台積電5~6年，且差距持續擴大。除了EUV微影機受限，檢測設備、EDA工具與關鍵材料也遭限制，短期難以突破。中芯N+",
-      "published": "2026-12-20T10:29:50+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "英特爾14A傳如期2028年量產　分析師看好陳立武執行力與封裝良率",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778707_A3N8VRVVLU9H0N8CXQOWH",
-      "summary": "英特爾（Intel）晶圓代工事業傳出正向訊號。最新分析指出，在執行長陳立武展現強勁執行力與技術推進下，最先進的14A製程正朝2028年量產如期邁進，18A與先進封裝業務也同步穩健成長。據Wccftech報導，廣發證券（GF Securities）分析師Jeff",
-      "published": "2026-12-20T10:23:35+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "三星電機、樂金Innotek近10兆韓元搶攻AI基板　2028年後供需添變數",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778510_LRN4CP5H20F1VVL4P20U4",
-      "summary": "隨著智慧型手機市場成長趨緩，韓廠三星電機（Semco）、樂金Innotek（LG",
-      "published": "2026-12-20T10:23:09+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "【漫圖秒懂】AI資料中心搶食產能　車廠砸重金鎖定晶片",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778281_Y3X1IRJ99SAY7P0NVOQCL",
-      "summary": "AI資料中心快速擴建排擠車用記憶體供應，全球車廠再掀晶片搶料潮。速霸陸（Subaru）因零件短缺，10、11月在美國工廠合計停產3天，福特（Ford）與本田（Honda）也投入數億美元確保供應。最吃緊的是支援空中下載（OTA）更新、自動駕駛及車載娛樂的DRAM，資料中心業者甚至願以市價10倍搶貨，預估2027年每輛新車成",
-      "published": "2026-12-20T10:21:35+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "雷科訂單能見度直達2H26　迎CoWoS檢測、TCV設備出貨",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778682_QK77RZYW7JEV0Q389DDJT",
-      "summary": "雷射加工設備廠雷科表示，受惠於晶圓廠、封測廠等客戶擴產需求強勁，2027年訂單能見度直達第4季，保守預估全年營收較2026年增加30%，且高毛利自製設備比重將提高至50~54%",
-      "published": "2026-12-20T10:19:49+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "全球資料中心產業回顧與2027三大觀察指標：電力、政策與融資考驗",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776193_K5O2NPK58A0B7E4SRS8ZD",
-      "summary": "人工智慧（AI）算力需求持續加溫，也將全球資料中心投資推上新高峰，美國4大雲端大廠在2026全年資本支出合計上看7,600億美元，中國大型科技業者相關支出也朝1",
-      "published": "2026-12-20T10:17:34+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "從台積電產能缺口到美國製造需求　三星泰勒擴廠的雙重布局",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778598_5206KG2M898GE999C2B1I",
-      "summary": "人工智慧（AI）晶片訂單湧向台積電，擴產速度卻跟不上需求，三星電子（Samsung",
-      "published": "2026-12-20T10:10:03+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "SEMIFIVE借鏡世芯整合南韓供應鏈　搶攻3D IC、矽光子ASIC商機",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778559_OY96EK3K4I8D3ZLVJQYP5",
-      "summary": "隨著AI晶片異質整合需求升溫，南韓特殊應用IC（ASIC）設計服務業者SEMIFIVE盼複製世芯整合台灣半導體供應鏈的成功經驗，結合三星電子（Samsung Electronics）晶圓代工及自主設計平台，並提前布局3D",
-      "published": "2026-12-20T10:07:17+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "李在鎔如何一招安撫美、韓政府？　三星擴大在美投資藏關鍵布局",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778719_WW086HFR0DXHOAL6YYUNE",
-      "summary": "三星電子（Samsung Electronics）日前宣布將對美國追加投資高達960億美元，在當地擴建先進半導體產線。有觀點認為，此舉可以說是三星會長李在鎔同時安撫美國與南韓政府的一步關鍵布局。綜合韓媒韓聯社、ET News等報導，三星日前宣布把對美國德州奧斯汀及泰勒廠區的投資規模，從原先的370億美元擴大至1",
-      "published": "2026-12-20T10:05:48+00:00"
-    },
-    {
-      "source": "DigiTimes 中文",
-      "title": "BIS出口管制衝擊AI伺服器鏈　台廠訂單遞延影響至1Q27",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778693_DQF5KD5DLFQGMH2D6M4T5",
-      "summary": "美國商務部工業暨安全局（BIS）擴大出口管制，2026年11月19日正式生效，範圍延伸至第三地資料中心、遠端算力服務、下游客戶及最終使用者，防止中國業者透過第三地取得受管制AI算力，新制預期自12月起將對台灣AI伺服器供應鏈造成影響。其中，技嘉、華碩、華擎等直接服務新雲端（Neocloud）及區域型雲端業者的廠商，面臨訂單重",
-      "published": "2026-12-20T10:01:10+00:00"
-    },
-    {
-      "source": "SemiWiki",
-      "title": "Hybrid Bonding: Beyond Interconnect Density",
-      "link": "https://semiwiki.com/3dic/377564-hybrid-bonding-beyond-interconnect-density/",
-      "summary": "<p>Hybrid bonding is emerging as an important enabling technology for the next generation of high-performance computing, AI accelerators, and three-dimensional semiconductor integration.</p>\n<p>By replacing conventional solder-based interconnections with direct copper and dielectric bonding, hybrid bonding provides opportunities&#8230; <a class=\"read-more\" href=\"https://semiwiki.com/3dic/377564-hybrid-bonding-beyond-interconnect-density/\">Read More </a></p>\n<p>The post <a href=\"https://semiwiki.",
-      "published": "2026-12-20T08:00:31+00:00"
-    },
-    {
-      "source": "SemiWiki",
-      "title": "CEO Interview with Kurt Busch of Syntiant",
-      "link": "https://semiwiki.com/ceo-interviews/376259-ceo-interview-with-kurt-busch-of-syntiant/",
-      "summary": "<p>Kurt Busch is the chief executive officer of Syntiant Corp. He has extensive experience in product development, having driven the successful launch of new products, ranging from SaaS and semiconductors for telecom and broadcast video to consumer electronics and data center systems. Prior to Syntiant, he was president, chief&#8230; <a class=\"read-more\" href=\"https://semiwiki.com/ceo-interviews/376259-ceo-interview-with-kurt-busch-of-syntiant/\">Read More </a></p>\n<p>The post <a href=\"https://se",
-      "published": "2026-12-20T06:00:41+00:00"
-    },
-    {
-      "source": "鉅亨網 美股",
-      "title": "無人可替！輝達稱復職黃仁勳「別無選擇」　遭參議員質疑刻意迴避川普角色",
-      "link": "https://news.cnyes.com/news/id/6699668",
-      "summary": "輝達致函Booker，首次系統說明黃仁勳復職決策，稱因無明確接替人選，董事會認定其最符合公司與股東利益&#10;信中披露11/11辭呈後，董事會於11/12至16與美情報、財長等官員談及國安與經濟安全，並稱復職不構成國安風險&#10;Booker質疑信中未交代川普保證內容，且與川普公開說法矛盾",
-      "published": "2026-12-20T04:40:02+00:00"
-    },
-    {
-      "source": "鉅亨網 美股",
-      "title": "馬斯克宣稱二手特斯拉價格快速上漲！專家：別被誤導 僅小眾車型有收藏溢價",
-      "link": "https://news.cnyes.com/news/id/6699662",
-      "summary": "馬斯克稱二手特斯拉價格正快速上漲，AI4版Model S、Model X停產後，未來二手價有望超越新車。&#10;他並舉例初代Roadster車況良好者，現已出現二手價高於新車定價的情況。&#10;但市場人士指言論偏宣傳，僅少數收藏級車款受益，主流Model 3、Model Y仍看新車價與車況。",
-      "published": "2026-12-20T04:00:04+00:00"
-    },
-    {
-      "source": "TechNews 科技新報",
-      "title": "施崇棠為黃仁勳抱屈：水能載舟，也能覆舟",
-      "link": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/",
-      "summary": "近期 Nvidia 深陷 AI 晶片出口管制及商業模式轉型等爭議，華碩董事長施崇棠受訪時，罕見公開談及對 Nv [&#8230;]",
-      "published": "2026-12-20T02:20:08+00:00"
-    },
-    {
-      "source": "鉅亨網 美股",
-      "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
-      "link": "https://news.cnyes.com/news/id/6699642",
-      "summary": "輝達遭調查拖累AI股震盪，富蘭克林稱科技股逆風最忌被洗出場，長抱仍是最佳策略。&#10;OpenAI、Anthropic、Google與Meta持續推新AI模型，顯示AI軍備賽未停歇。&#10;柯提斯將AI分建構、營運、應用三類，點名Meta、微軟、亞馬遜、輝達、博通、台積電ADR等標的。",
-      "published": "2026-12-20T01:10:02+00:00"
-    },
-    {
-      "source": "TechNews 科技新報",
-      "title": "Muse「興趣」分享對話摘要，串聯 Instagram、Facebook 個人化廣告",
-      "link": "https://technews.tw/2026/12/20/meta-introduces-the-muse-interests-connector/",
-      "summary": "Meta 為個人 AI Agent 新推出「興趣」，是一項自行選擇是否啟用的全新連接器，可讓 Muse 與 M [&#8230;]",
-      "published": "2026-12-19T20:34:39+00:00"
-    },
-    {
-      "source": "TechNews 科技新報",
-      "title": "Meta AI 代理 Muse 登台、同業搶入局獨缺酷澎是為何？學亞馬遜封鎖 AI 代購",
-      "link": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/",
-      "summary": "社群龍頭 Meta 的 AI 代理服務 Muse 10 日登陸台灣，一上線就獲得多個重要合作夥伴支持。從服務上 [&#8230;]",
-      "published": "2026-12-19T18:00:48+00:00"
-    },
-    {
-      "source": "TechNews 科技新報",
-      "title": "記憶體漲價衝擊 PC 買氣！宏碁陳俊聖：筆電短期難降價，消化近千億存貨成當務之急",
-      "link": "https://finance.technews.tw/2026/12/20/memory-price-hikes-hurt-pc-demand-acer-jason-chen-laptop-price-drops/",
-      "summary": "記憶體漲價，終於讓消費者買不下手了。《財訊》報導，宏碁董事長暨執行長陳俊聖 16 日透露，記憶體與固態硬碟（S [&#8230;]",
-      "published": "2026-12-19T17:00:53+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
-      "link": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html",
-      "summary": "South Korean AI chip startup Rebellions is accelerating its expansion into the public sector, seeking to improve the commercial competitiveness of its internally developed neural processing units (NPUs) through deployments in government services, power infrastructure and public safety, while pursuing overseas sovereign AI markets. Taiwan is both a potential sales market and an important part of the company's AI hardware manufacturing supply chain.",
-      "published": "2026-12-19T16:40:25+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC?",
-      "link": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html",
-      "summary": "Taiwan's quantum industry has moved from watching to following, but it still trails its rivals in investment and ecosystem maturity. The US has tech giants, national labs, universities and venture capital working together. Europe has long-running flagship programmes and cross-border frameworks. Japan, South Korea and Singapore are linking quantum to materials, semiconductors, telecoms and national security. Guin-Dar Lin of Hon Hai Research Institute says Taiwan's chance lies in the quantum hardw",
-      "published": "2026-12-19T08:47:00+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Japan's chip materials suppliers boost capacity for AI packaging",
-      "link": "https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html",
-      "summary": "Japanese semiconductor materials suppliers are expanding production of wafer-processing tapes and insulating materials as increasingly complex artificial intelligence (AI) chips drive demand for advanced packaging, with additional capacity scheduled to come online in 2027 and 2028.",
-      "published": "2026-12-19T08:25:00+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
-      "link": "https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html",
-      "summary": "Micron Technology and Apple are expanding their strategic partnership. Apple will make a direct financial commitment of about US$8.5 billion to buy low-power memory made at Micron's plant in Manassas, Virginia, for use with Apple's in-house 5G cellular modem chips. The deal supports Apple's policy of bringing its supply chain to the US and serves a practical goal of cutting its reliance on Qualcomm.",
-      "published": "2026-12-19T08:10:00+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Nvidia-backed Ubitus added to US Entity List, clouding Japan-funded Blackwell project",
-      "link": "https://www.digitimes.com/news/a20261219VL202.html",
-      "summary": "The US has added Ubitus, a GPU cloud operator backed by Nvidia, Tencent and Sony's venture fund, to its Entity List, a year after Japan's government selected it for a JPY17 billion Blackwell data center plan.",
-      "published": "2026-12-19T08:05:00+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
-      "link": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html",
-      "summary": "Washington's latest export blocklist reaches into Taiwan's AI server trade. It names two companies whose executives were indicted in Taiwan this year in a case over Nvidia-based servers illegally shipped to China: an OTC-listed network equipment maker and the local arm of an Nvidia-backed cloud operator. The listings effectively cut the 12 Taiwan-based parties off from US technology.",
-      "published": "2026-12-18T19:25:09+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",
-      "link": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
-      "summary": "Washington's ambition to rebuild America's semiconductor manufacturing capabilities is increasingly moving beyond advanced logic chips toward another indispensable component of the modern technology ecosystem: memory.",
-      "published": "2026-12-18T16:22:13+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
-      "link": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
-      "summary": "What if the next major efficiency breakthrough in artificial intelligence (AI) comes not from making models think faster, but from finding a cheaper way to store and retrieve their previous calculations?",
-      "published": "2026-12-18T16:22:02+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Huawei eyes over 2 million AI chips in 2027 despite production constraints",
-      "link": "https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html",
-      "summary": "Huawei Technologies is reportedly aiming to ship more than 2 million AI chips in 2027, roughly double this year's volume, as tighter US export controls drive Chinese customers toward domestic alternatives to Nvidia.",
-      "published": "2026-12-18T16:21:52+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Samsung freezes pay for 600 executives as memory costs soar",
-      "link": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
-      "summary": "Samsung Electronics will freeze the 2027 salaries of approximately 600 executives in its Device eXperience (DX) division as soaring memory chip prices squeeze profitability in its smartphone, television, and home appliance businesses, even as its memory operations generate record earnings.",
-      "published": "2026-12-18T16:18:07+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
-      "link": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
-      "summary": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-generation V10 NAND faces delays.",
-      "published": "2026-12-18T16:17:30+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-      "link": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
-      "summary": "Growing capex and capacity expansion by major semiconductor manufacturers, including Taiwan Semiconductor Manufacturing Company (TSMC), Micron Technology, and ASE, alongside continued AI data center construction, are driving Taiwan's fab engineering industry into a prolonged period of order growth.",
-      "published": "2026-12-18T08:05:00+00:00"
-    },
-    {
-      "source": "SemiWiki",
-      "title": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026",
-      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377698-beyond-moores-law-the-emerging-architecture-of-ai-computing-at-iedm-2026/",
-      "summary": "<p>\nFor decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power consumption. Artificial intelligence is fundamentally changing this equation. Although advanced transistor architectures remain essential,&#8230; <a class=\"read-more\" href=\"https://semiwiki.com/semiconductor-manufacturers/intel/377698-beyond-moores-law-the-emerging-architecture-of-ai-computing-at-iedm-2026/\">Read Mor",
-      "published": "2026-12-18T08:00:03+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "Micron says it has no strategic memory deals with China-based customers",
-      "link": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html",
-      "summary": "Micron Technology said it has no strategic customer agreements (SCAs) with China-based customers, as Chinese technology giants reportedly seek to reduce memory purchase commitments under multiyear contracts with Samsung Electronics and SK Hynix.",
-      "published": "2026-12-18T00:43:00+00:00"
-    },
-    {
-      "source": "DigiTimes Asia",
-      "title": "JX Advanced Metals to expand InP substrate capacity tenfold",
-      "link": "https://www.digitimes.com/news/a20261217VL222/inp-capacity-substrate-investment-production.html",
-      "summary": "Japan's JX Advanced Metals has approved JPY120 billion (approx. US$741 million) in capital spending to expand production of indium phosphide (InP) substrates, a key material for optical communications, as data center operators increasingly adopt optical connections to meet rising bandwidth and energy efficiency requirements.",
-      "published": "2026-12-17T23:55:00+00:00"
     },
     {
       "source": "TrendForce",
@@ -443,76 +793,6 @@
       "link": "https://www.trendforce.com/news/2026/12/17/news-samsung-expects-ai-servers-to-lead-lpddr6-adoption-in-2027-as-high-costs-slow-mobile-transition/",
       "summary": "AI servers are expected to lead the transition to LPDDR6 as high memory costs slow adoption of the next-generation low-power DRAM in the mobile market. According to The Elec, Choi Jang-seok, vice president and head of the Memory Product Planning &hellip; Continue reading &rarr;",
       "published": "2026-12-16T23:26:09+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] SpaceX Reportedly Taps Broadcom for AI Chip, Eyes TSMC Production in 2028 but Design May Slip to 2029",
-      "link": "https://www.trendforce.com/news/2026/12/17/news-spacex-reportedly-taps-broadcom-for-ai-chip-eyes-tsmc-production-in-2028-but-design-may-slip-to-2029/",
-      "summary": "SpaceX is exploring custom AI chip development as it seeks to diversify its computing infrastructure. According to Reuters, citing sources, the company is working with Broadcom to develop an AI chip that could reduce its reliance on NVIDIA. SpaceX aims &hellip; Continue reading &rarr;",
-      "published": "2026-12-16T19:25:18+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] Samsung Raises Texas Chip Bet to US$133B with Three New Fabs as TSMC, Terafab Turn Up the Heat",
-      "link": "https://www.trendforce.com/news/2026/12/17/news-samsung-raises-texas-chip-bet-to-us133b-with-three-new-fabs-as-tsmc-terafab-turn-up-the-heat/",
-      "summary": "Texas is emerging as the next major battleground for leading-edge chip manufacturing after Arizona. Hot on the heels of TSMC’s $22.6 billion semiconductor campus announcement in Brazos County, Samsung on Wednesday unveiled plans to boost its Texas investment to as &hellip; Continue reading &rarr;",
-      "published": "2026-12-16T18:08:05+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] Samsung Details UFS 5.0 with 40% Higher Power Efficiency, Targets High-End Mobile NAND Market",
-      "link": "https://www.trendforce.com/news/2026/12/17/news-samsung-details-ufs-5-0-with-40-higher-power-efficiency-targets-high-end-mobile-nand-market/",
-      "summary": "The growing adoption of on-device AI is driving demand for faster and more power-efficient mobile storage. According to Wccftech, Samsung has revealed further details of its next-generation UFS 5.0 storage solution, which more than doubles sequential read and write performance &hellip; Continue reading &rarr;",
-      "published": "2026-12-16T16:30:41+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] IEDM 2026 Highlights: Samsung’s 16-Layer 3D DRAM, SK hynix’s Capacitorless 4F² DRAM, and TSMC’s A14",
-      "link": "https://www.trendforce.com/news/2026/12/16/news-iedm-2026-highlights-samsungs-16-layer-3d-dram-sk-hynixs-capacitorless-4f%c2%b2-dram-and-tsmcs-a14/",
-      "summary": "Next-generation memory architectures and advanced process technologies are taking center stage at the 72nd IEEE International Electron Devices Meeting (IEDM 2026), held in San Francisco from December 12 to 16. According to ETNews, Samsung Electronics and SK hynix are showcasing &hellip; Continue reading &rarr;",
-      "published": "2026-12-16T01:03:07+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] TSMC Accelerates U.S. Buildout with $22.6 Billion Texas Campus for 2nm or Beyond, Eyes 2031 Launch",
-      "link": "https://www.trendforce.com/news/2026/12/16/news-tsmc-accelerates-u-s-buildout-with-22-6-billion-texas-campus-for-2nm-or-beyond-eyes-2031-launch/",
-      "summary": "TSMC has officially set its sights on Texas as its second U.S. hub for advanced-node manufacturing. Hot on the heels of a groundbreaking ceremony for a new 900-acre site in Arizona earlier this month, the foundry giant has selected Brazos &hellip; Continue reading &rarr;",
-      "published": "2026-12-16T00:42:31+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] Intel’s Nova Lake Reportedly Relies More on TSMC’s N2P Than Expected, Raising Questions Over 18A-P",
-      "link": "https://www.trendforce.com/news/2026/12/16/news-intels-nova-lake-reportedly-relies-more-on-tsmcs-n2p-than-expected-raising-questions-over-18a-p/",
-      "summary": "Intel’s upcoming Nova Lake processors could rely more heavily on TSMC’s advanced process than previously expected, raising questions about the extent of Intel’s 18A-P adoption. According to TechPowerUp, citing hardware leaker Jaykihn, only one compute tile design in the Nova &hellip; Continue reading &rarr;",
-      "published": "2026-12-15T19:07:33+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] Horizon Robotics Says S6P Driving Chip Unaffected by Nov. BIS Rules: China’s Auto Chip Impact at a Glance",
-      "link": "https://www.trendforce.com/news/2026/12/16/news-horizon-robotics-says-s6p-driving-chip-unaffected-by-nov-bis-rules-chinas-auto-chip-impact-at-a-glance/",
-      "summary": "Washington&#8217;s latest export controls now reach further into chip manufacturing. After the Bureau of Industry and Security (BIS) issued its November Interim Final Rule (IFR), which tightened restrictions on remote access to advanced U.S. AI chips, Reuters reported that TSMC &hellip; Continue reading &rarr;",
-      "published": "2026-12-15T18:46:36+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] Samsung’s Z Flex Could Debut as Early as 2027, Paving the Way for World’s First Commercial Slidable Smartphone",
-      "link": "https://www.trendforce.com/news/2026/12/16/news-samsungs-z-flex-could-debut-as-early-as-2027-paving-the-way-for-worlds-first-commercial-slidable-smartphone/",
-      "summary": "Samsung could be gearing up to introduce a new smartphone form factor as early as next year. According to ETNews, citing industry sources, the tech giant has filed trademark applications for “Z Flex” in South Korea and several overseas markets &hellip; Continue reading &rarr;",
-      "published": "2026-12-15T16:30:35+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] Intel Reportedly Taps Japan’s Toray for Custom Bonding Equipment to Scale EMIB Amid Substrate Bottlenecks",
-      "link": "https://www.trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks/",
-      "summary": "Intel is stepping up efforts to expand its advanced packaging capacity as it seeks to capture a larger share of the AI chip market. According to Nikkei, citing sources, the U.S. chipmaker is working with Japan’s Toray Engineering on customized &hellip; Continue reading &rarr;",
-      "published": "2026-12-15T15:30:54+00:00"
-    },
-    {
-      "source": "TrendForce",
-      "title": "[News] NVIDIA Reportedly Halts Shipments of Export-Compliant AI Chips to China, Including RTX Pro 5000",
-      "link": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-halts-shipments-of-export-compliant-ai-chips-to-china-including-rtx-pro-5000/",
-      "summary": "In its recently filed 10-Q, NVIDIA disclosed that it had halted H200 shipments to China and was not currently pursuing licenses to sell the chip’s successor in the market. The pullback now appears to be widening, with Reuters reporting that &hellip; Continue reading &rarr;",
-      "published": "2026-12-15T00:33:23+00:00"
     }
   ]
 }
