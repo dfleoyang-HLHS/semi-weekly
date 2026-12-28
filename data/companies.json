@@ -1,7 +1,7 @@
 [
   {
     "name": "TSMC",
-    "count": 101,
+    "count": 102,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -17,6 +17,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-28-brief",
       "2026-05-31-brief",
       "2026-06-02-brief",
@@ -108,7 +109,7 @@
   },
   {
     "name": "NVIDIA",
-    "count": 101,
+    "count": 102,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -124,6 +125,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-28-brief",
       "2026-05-31-brief",
       "2026-06-02-brief",
@@ -215,7 +217,7 @@
   },
   {
     "name": "Samsung",
-    "count": 101,
+    "count": 102,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -231,6 +233,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-28-brief",
       "2026-05-31-brief",
       "2026-06-02-brief",
@@ -322,7 +325,7 @@
   },
   {
     "name": "SK Hynix",
-    "count": 98,
+    "count": 99,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -338,6 +341,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-28-brief",
       "2026-05-31-brief",
       "2026-06-02-brief",
@@ -426,7 +430,7 @@
   },
   {
     "name": "Intel",
-    "count": 88,
+    "count": 89,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W40-semi-weekly",
@@ -441,6 +445,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-28-brief",
       "2026-05-31-brief",
       "2026-06-02-brief",
@@ -520,7 +525,7 @@
   },
   {
     "name": "Micron",
-    "count": 84,
+    "count": 85,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W40-semi-weekly",
@@ -534,6 +539,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-31-brief",
       "2026-06-02-brief",
       "2026-06-07-brief",
@@ -610,7 +616,7 @@
   },
   {
     "name": "AMD",
-    "count": 72,
+    "count": 73,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -624,6 +630,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-06-02-brief",
       "2026-06-04-brief",
       "2026-06-07-brief",
@@ -688,7 +695,7 @@
   },
   {
     "name": "Broadcom",
-    "count": 53,
+    "count": 54,
     "articles": [
       "2026-W22-semi-weekly",
       "2026-W40-semi-weekly",
@@ -699,6 +706,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-28-brief",
       "2026-06-04-brief",
       "2026-06-07-brief",
@@ -800,7 +808,7 @@
   },
   {
     "name": "ASML",
-    "count": 42,
+    "count": 43,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
@@ -811,6 +819,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-05-31-brief",
       "2026-06-09-brief",
       "2026-06-16-brief",
@@ -848,7 +857,7 @@
   },
   {
     "name": "Tesla",
-    "count": 37,
+    "count": 38,
     "articles": [
       "2026-W41-semi-weekly",
       "2026-W44-semi-weekly",
@@ -859,6 +868,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-10-02-brief",
       "2026-10-07-brief",
       "2026-10-09-brief",
@@ -891,7 +901,7 @@
   },
   {
     "name": "Meta",
-    "count": 34,
+    "count": 35,
     "articles": [
       "2026-W41-semi-weekly",
       "2026-W44-semi-weekly",
@@ -900,6 +910,7 @@
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-10-02-brief",
       "2026-10-07-brief",
       "2026-10-09-brief",
@@ -961,13 +972,14 @@
   },
   {
     "name": "SMIC",
-    "count": 18,
+    "count": 19,
     "articles": [
       "2026-W47-semi-weekly",
       "2026-W48-semi-weekly",
       "2026-W49-semi-weekly",
       "2026-W51-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-06-18-brief",
       "2026-06-23-brief",
       "2026-07-21-brief",
@@ -981,6 +993,26 @@
       "2026-11-18-brief",
       "2026-12-14-brief",
       "2026-12-21-brief"
+    ]
+  },
+  {
+    "name": "Marvell",
+    "count": 14,
+    "articles": [
+      "2026-W42-semi-weekly",
+      "2026-W45-semi-weekly",
+      "2026-W46-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W53-semi-weekly",
+      "2026-10-07-brief",
+      "2026-10-30-brief",
+      "2026-11-02-brief",
+      "2026-11-04-brief",
+      "2026-11-11-brief",
+      "2026-11-25-brief",
+      "2026-11-30-brief",
+      "2026-12-03-brief",
+      "2026-12-04-brief"
     ]
   },
   {
@@ -1003,25 +1035,6 @@
     ]
   },
   {
-    "name": "Marvell",
-    "count": 13,
-    "articles": [
-      "2026-W42-semi-weekly",
-      "2026-W45-semi-weekly",
-      "2026-W46-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-10-07-brief",
-      "2026-10-30-brief",
-      "2026-11-02-brief",
-      "2026-11-04-brief",
-      "2026-11-11-brief",
-      "2026-11-25-brief",
-      "2026-11-30-brief",
-      "2026-12-03-brief",
-      "2026-12-04-brief"
-    ]
-  },
-  {
     "name": "Amkor",
     "count": 12,
     "articles": [
@@ -1037,6 +1050,23 @@
       "2026-09-13-brief",
       "2026-09-20-brief",
       "2026-09-23-brief"
+    ]
+  },
+  {
+    "name": "KYEC",
+    "count": 11,
+    "articles": [
+      "2026-W21-cowos-weekly",
+      "2026-W22-semi-weekly",
+      "2026-W44-semi-weekly",
+      "2026-W45-semi-weekly",
+      "2026-W46-semi-weekly",
+      "2026-W53-semi-weekly",
+      "2026-06-11-brief",
+      "2026-07-12-brief",
+      "2026-07-14-brief",
+      "2026-09-20-brief",
+      "2026-11-09-brief"
     ]
   },
   {
@@ -1057,19 +1087,20 @@
     ]
   },
   {
-    "name": "KYEC",
-    "count": 10,
+    "name": "SpaceX",
+    "count": 11,
     "articles": [
-      "2026-W21-cowos-weekly",
-      "2026-W22-semi-weekly",
+      "2026-W42-semi-weekly",
       "2026-W44-semi-weekly",
       "2026-W45-semi-weekly",
       "2026-W46-semi-weekly",
-      "2026-06-11-brief",
-      "2026-07-12-brief",
-      "2026-07-14-brief",
-      "2026-09-20-brief",
-      "2026-11-09-brief"
+      "2026-W47-semi-weekly",
+      "2026-W48-semi-weekly",
+      "2026-W49-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly"
     ]
   },
   {
@@ -1089,19 +1120,48 @@
     ]
   },
   {
-    "name": "SpaceX",
-    "count": 10,
+    "name": "Huawei",
+    "count": 9,
+    "articles": [
+      "2026-W40-semi-weekly",
+      "2026-W41-semi-weekly",
+      "2026-W42-semi-weekly",
+      "2026-W44-semi-weekly",
+      "2026-W48-semi-weekly",
+      "2026-W49-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "CXMT",
+    "count": 9,
     "articles": [
       "2026-W42-semi-weekly",
       "2026-W44-semi-weekly",
       "2026-W45-semi-weekly",
       "2026-W46-semi-weekly",
-      "2026-W47-semi-weekly",
-      "2026-W48-semi-weekly",
       "2026-W49-semi-weekly",
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly",
-      "2026-W52-semi-weekly"
+      "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Winbond",
+    "count": 9,
+    "articles": [
+      "2026-W46-semi-weekly",
+      "2026-W47-semi-weekly",
+      "2026-W48-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W53-semi-weekly",
+      "2026-11-04-brief",
+      "2026-11-11-brief",
+      "2026-11-16-brief",
+      "2026-11-23-brief"
     ]
   },
   {
@@ -1119,50 +1179,8 @@
     ]
   },
   {
-    "name": "Huawei",
-    "count": 8,
-    "articles": [
-      "2026-W40-semi-weekly",
-      "2026-W41-semi-weekly",
-      "2026-W42-semi-weekly",
-      "2026-W44-semi-weekly",
-      "2026-W48-semi-weekly",
-      "2026-W49-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-W52-semi-weekly"
-    ]
-  },
-  {
-    "name": "CXMT",
-    "count": 8,
-    "articles": [
-      "2026-W42-semi-weekly",
-      "2026-W44-semi-weekly",
-      "2026-W45-semi-weekly",
-      "2026-W46-semi-weekly",
-      "2026-W49-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-W51-semi-weekly",
-      "2026-W52-semi-weekly"
-    ]
-  },
-  {
-    "name": "Winbond",
-    "count": 8,
-    "articles": [
-      "2026-W46-semi-weekly",
-      "2026-W47-semi-weekly",
-      "2026-W48-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-11-04-brief",
-      "2026-11-11-brief",
-      "2026-11-16-brief",
-      "2026-11-23-brief"
-    ]
-  },
-  {
     "name": "Foxconn",
-    "count": 7,
+    "count": 8,
     "articles": [
       "2026-W41-semi-weekly",
       "2026-W42-semi-weekly",
@@ -1170,12 +1188,13 @@
       "2026-W45-semi-weekly",
       "2026-W46-semi-weekly",
       "2026-W47-semi-weekly",
-      "2026-W50-semi-weekly"
+      "2026-W50-semi-weekly",
+      "2026-W53-semi-weekly"
     ]
   },
   {
     "name": "Samsung Electro-Mechanics",
-    "count": 7,
+    "count": 8,
     "articles": [
       "2026-W44-semi-weekly",
       "2026-W45-semi-weekly",
@@ -1183,19 +1202,34 @@
       "2026-W48-semi-weekly",
       "2026-W49-semi-weekly",
       "2026-W50-semi-weekly",
-      "2026-W52-semi-weekly"
+      "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly"
     ]
   },
   {
     "name": "Ibiden",
-    "count": 6,
+    "count": 7,
     "articles": [
       "2026-W21-cowos-weekly",
       "2026-W22-semi-weekly",
       "2026-W45-semi-weekly",
       "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly",
       "2026-06-16-brief",
       "2026-07-14-brief"
+    ]
+  },
+  {
+    "name": "Infineon",
+    "count": 7,
+    "articles": [
+      "2026-W42-semi-weekly",
+      "2026-W44-semi-weekly",
+      "2026-W45-semi-weekly",
+      "2026-W46-semi-weekly",
+      "2026-W48-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W53-semi-weekly"
     ]
   },
   {
@@ -1235,6 +1269,30 @@
     ]
   },
   {
+    "name": "OpenAI",
+    "count": 6,
+    "articles": [
+      "2026-W42-semi-weekly",
+      "2026-W45-semi-weekly",
+      "2026-W46-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Oracle",
+    "count": 6,
+    "articles": [
+      "2026-W42-semi-weekly",
+      "2026-W45-semi-weekly",
+      "2026-W46-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-W52-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
     "name": "Rapidus",
     "count": 6,
     "articles": [
@@ -1244,18 +1302,6 @@
       "2026-W48-semi-weekly",
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly"
-    ]
-  },
-  {
-    "name": "Infineon",
-    "count": 6,
-    "articles": [
-      "2026-W42-semi-weekly",
-      "2026-W44-semi-weekly",
-      "2026-W45-semi-weekly",
-      "2026-W46-semi-weekly",
-      "2026-W48-semi-weekly",
-      "2026-W50-semi-weekly"
     ]
   },
   {
@@ -1283,6 +1329,41 @@
     ]
   },
   {
+    "name": "UMC",
+    "count": 6,
+    "articles": [
+      "2026-W44-semi-weekly",
+      "2026-W53-semi-weekly",
+      "2026-10-21-brief",
+      "2026-11-13-brief",
+      "2026-11-20-brief",
+      "2026-12-07-brief"
+    ]
+  },
+  {
+    "name": "Kioxia",
+    "count": 6,
+    "articles": [
+      "2026-W45-semi-weekly",
+      "2026-W48-semi-weekly",
+      "2026-W49-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Applied Materials",
+    "count": 5,
+    "articles": [
+      "2026-W22-semi-weekly",
+      "2026-W41-semi-weekly",
+      "2026-W47-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
     "name": "Terafab",
     "count": 5,
     "articles": [
@@ -1291,28 +1372,6 @@
       "2026-W44-semi-weekly",
       "2026-W45-semi-weekly",
       "2026-W46-semi-weekly"
-    ]
-  },
-  {
-    "name": "OpenAI",
-    "count": 5,
-    "articles": [
-      "2026-W42-semi-weekly",
-      "2026-W45-semi-weekly",
-      "2026-W46-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-W52-semi-weekly"
-    ]
-  },
-  {
-    "name": "Oracle",
-    "count": 5,
-    "articles": [
-      "2026-W42-semi-weekly",
-      "2026-W45-semi-weekly",
-      "2026-W46-semi-weekly",
-      "2026-W51-semi-weekly",
-      "2026-W52-semi-weekly"
     ]
   },
   {
@@ -1327,34 +1386,12 @@
     ]
   },
   {
-    "name": "UMC",
-    "count": 5,
-    "articles": [
-      "2026-W44-semi-weekly",
-      "2026-10-21-brief",
-      "2026-11-13-brief",
-      "2026-11-20-brief",
-      "2026-12-07-brief"
-    ]
-  },
-  {
     "name": "Nscale",
     "count": 5,
     "articles": [
       "2026-W45-semi-weekly",
       "2026-W46-semi-weekly",
       "2026-W47-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-W51-semi-weekly"
-    ]
-  },
-  {
-    "name": "Kioxia",
-    "count": 5,
-    "articles": [
-      "2026-W45-semi-weekly",
-      "2026-W48-semi-weekly",
-      "2026-W49-semi-weekly",
       "2026-W50-semi-weekly",
       "2026-W51-semi-weekly"
     ]
@@ -1367,16 +1404,6 @@
       "2026-W41-semi-weekly",
       "2026-W44-semi-weekly",
       "2026-09-30-brief"
-    ]
-  },
-  {
-    "name": "Applied Materials",
-    "count": 4,
-    "articles": [
-      "2026-W22-semi-weekly",
-      "2026-W41-semi-weekly",
-      "2026-W47-semi-weekly",
-      "2026-W51-semi-weekly"
     ]
   },
   {
@@ -1397,6 +1424,46 @@
       "2026-W45-semi-weekly",
       "2026-W46-semi-weekly",
       "2026-W52-semi-weekly"
+    ]
+  },
+  {
+    "name": "DeepSeek",
+    "count": 4,
+    "articles": [
+      "2026-W42-semi-weekly",
+      "2026-W47-semi-weekly",
+      "2026-W49-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Lam Research",
+    "count": 4,
+    "articles": [
+      "2026-W44-semi-weekly",
+      "2026-W45-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Lumentum",
+    "count": 4,
+    "articles": [
+      "2026-W45-semi-weekly",
+      "2026-W46-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "YMTC",
+    "count": 4,
+    "articles": [
+      "2026-W49-semi-weekly",
+      "2026-W50-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-W53-semi-weekly"
     ]
   },
   {
@@ -1446,39 +1513,21 @@
     ]
   },
   {
-    "name": "DeepSeek",
-    "count": 3,
-    "articles": [
-      "2026-W42-semi-weekly",
-      "2026-W47-semi-weekly",
-      "2026-W49-semi-weekly"
-    ]
-  },
-  {
-    "name": "Lam Research",
-    "count": 3,
-    "articles": [
-      "2026-W44-semi-weekly",
-      "2026-W45-semi-weekly",
-      "2026-W51-semi-weekly"
-    ]
-  },
-  {
-    "name": "Lumentum",
-    "count": 3,
-    "articles": [
-      "2026-W45-semi-weekly",
-      "2026-W46-semi-weekly",
-      "2026-W50-semi-weekly"
-    ]
-  },
-  {
     "name": "Arm",
     "count": 3,
     "articles": [
       "2026-W45-semi-weekly",
       "2026-W46-semi-weekly",
       "2026-W47-semi-weekly"
+    ]
+  },
+  {
+    "name": "Tokyo Electron",
+    "count": 3,
+    "articles": [
+      "2026-W45-semi-weekly",
+      "2026-W51-semi-weekly",
+      "2026-W53-semi-weekly"
     ]
   },
   {
@@ -1491,12 +1540,12 @@
     ]
   },
   {
-    "name": "YMTC",
+    "name": "Gigabyte",
     "count": 3,
     "articles": [
       "2026-W49-semi-weekly",
-      "2026-W50-semi-weekly",
-      "2026-W51-semi-weekly"
+      "2026-W51-semi-weekly",
+      "2026-W53-semi-weekly"
     ]
   },
   {
@@ -1570,14 +1619,6 @@
     "articles": [
       "2026-W45-semi-weekly",
       "2026-W49-semi-weekly"
-    ]
-  },
-  {
-    "name": "Tokyo Electron",
-    "count": 2,
-    "articles": [
-      "2026-W45-semi-weekly",
-      "2026-W51-semi-weekly"
     ]
   },
   {
@@ -1669,11 +1710,11 @@
     ]
   },
   {
-    "name": "Gigabyte",
+    "name": "Accton",
     "count": 2,
     "articles": [
       "2026-W49-semi-weekly",
-      "2026-W51-semi-weekly"
+      "2026-W53-semi-weekly"
     ]
   },
   {
@@ -1988,13 +2029,6 @@
     ]
   },
   {
-    "name": "Accton",
-    "count": 1,
-    "articles": [
-      "2026-W49-semi-weekly"
-    ]
-  },
-  {
     "name": "Alpha Networks",
     "count": 1,
     "articles": [
@@ -2244,6 +2278,48 @@
     "count": 1,
     "articles": [
       "2026-W52-semi-weekly"
+    ]
+  },
+  {
+    "name": "KLA",
+    "count": 1,
+    "articles": [
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Kinsus",
+    "count": 1,
+    "articles": [
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "GlobalWafers",
+    "count": 1,
+    "articles": [
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Kawasaki Heavy Industries",
+    "count": 1,
+    "articles": [
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Noetra",
+    "count": 1,
+    "articles": [
+      "2026-W53-semi-weekly"
+    ]
+  },
+  {
+    "name": "Panmnesia",
+    "count": 1,
+    "articles": [
+      "2026-W53-semi-weekly"
     ]
   }
 ]
