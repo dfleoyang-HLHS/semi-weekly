@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:44:02+08:00",
+ "updated_at": "2026-12-28T11:06:38+08:00",
  "days": 14,
  "source": "YouTube Data API",
  "channels": [
@@ -3173,6 +3173,38 @@
   {
    "channel": "孫慶龍",
    "format": "single",
+   "date": "2026-12-27",
+   "full": {
+    "id": "l8huiBKlbVE",
+    "channel": "孫慶龍",
+    "kind": "single",
+    "title": "Ai會泡沫嗎？我砸1022萬買給你看",
+    "topic": "Ai會泡沫嗎？我砸1022萬買給你看",
+    "raw_title": "Ai會泡沫嗎？我砸1022萬買給你看",
+    "series": "",
+    "published": "2026-12-27",
+    "show_date": "2026-12-27",
+    "guests": [],
+    "chapters": [],
+    "hashtags": [],
+    "companies": [],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 1044
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "孫慶龍",
+   "title": "Ai會泡沫嗎？我砸1022萬買給你看",
+   "series": "",
+   "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "孫慶龍",
+   "format": "single",
    "date": "2026-12-23",
    "full": {
     "id": "HRnEmhuZv3Y",
@@ -3344,51 +3376,6 @@
    "hashtags": []
   },
   {
-   "channel": "孫慶龍",
-   "format": "single",
-   "date": "2026-12-13",
-   "full": {
-    "id": "9PEhnZ0TeXo",
-    "channel": "孫慶龍",
-    "kind": "single",
-    "title": "不是看好鴻海（2317）現在怎麼不說話？",
-    "topic": "不是看好鴻海（2317）現在怎麼不說話？",
-    "raw_title": "不是看好鴻海（2317）現在怎麼不說話？",
-    "series": "",
-    "published": "2026-12-13",
-    "show_date": "2026-12-13",
-    "guests": [],
-    "chapters": [],
-    "hashtags": [],
-    "companies": [
-     {
-      "name": "鴻海",
-      "code": "2317",
-      "market": "上市"
-     }
-    ],
-    "part": null,
-    "part_label": "",
-    "segment": null,
-    "duration": 957
-   },
-   "parts": [],
-   "clips": [],
-   "guests": [],
-   "host": "孫慶龍",
-   "title": "不是看好鴻海（2317）現在怎麼不說話？",
-   "series": "",
-   "companies": [
-    {
-     "name": "鴻海",
-     "code": "2317",
-     "market": "上市",
-     "count": 1
-    }
-   ],
-   "hashtags": []
-  },
-  {
    "channel": "闕又上",
    "format": "single",
    "date": "2026-12-21",
@@ -3449,6 +3436,83 @@
    "host": "闕又上",
    "title": "投資盯價位，還有控部位",
    "series": "又上財經#390",
+   "companies": [],
+   "hashtags": []
+  },
+  {
+   "channel": "游庭皓",
+   "format": "single",
+   "date": "2026-12-28",
+   "full": {
+    "id": "tCPh30kLqTk",
+    "channel": "游庭皓",
+    "kind": "single",
+    "title": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】",
+    "topic": "2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?",
+    "raw_title": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】",
+    "series": "早晨財經速解讀",
+    "published": "2026-12-28",
+    "show_date": "2026-12-28",
+    "guests": [],
+    "chapters": [
+     {
+      "time": "00:00",
+      "topic": "市場總覽"
+     },
+     {
+      "time": "04:00",
+      "topic": "各類資產"
+     },
+     {
+      "time": "06:00",
+      "topic": "2026極化"
+     },
+     {
+      "time": "10:30",
+      "topic": "獲利預期"
+     },
+     {
+      "time": "12:30",
+      "topic": "內部輪動"
+     },
+     {
+      "time": "16:30",
+      "topic": "順序不同"
+     },
+     {
+      "time": "19:40",
+      "topic": "AI擔憂"
+     },
+     {
+      "time": "22:00",
+      "topic": "晶片法案"
+     },
+     {
+      "time": "27:20",
+      "topic": "地緣衝突"
+     },
+     {
+      "time": "29:30",
+      "topic": "美股追蹤"
+     },
+     {
+      "time": "32:20",
+      "topic": "總結"
+     }
+    ],
+    "hashtags": [],
+    "companies": [],
+    "part": null,
+    "part_label": "",
+    "segment": null,
+    "duration": 2011
+   },
+   "parts": [],
+   "clips": [],
+   "guests": [],
+   "host": "游庭皓",
+   "title": "2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?",
+   "series": "早晨財經速解讀",
    "companies": [],
    "hashtags": []
   },
@@ -7834,31 +7898,6 @@
   }
  ],
  "videos": [
-  {
-   "id": "9PEhnZ0TeXo",
-   "channel": "孫慶龍",
-   "kind": "single",
-   "title": "不是看好鴻海（2317）現在怎麼不說話？",
-   "topic": "不是看好鴻海（2317）現在怎麼不說話？",
-   "raw_title": "不是看好鴻海（2317）現在怎麼不說話？",
-   "series": "",
-   "published": "2026-12-13",
-   "show_date": "2026-12-13",
-   "guests": [],
-   "chapters": [],
-   "hashtags": [],
-   "companies": [
-    {
-     "name": "鴻海",
-     "code": "2317",
-     "market": "上市"
-    }
-   ],
-   "part": null,
-   "part_label": "",
-   "segment": null,
-   "duration": 957
-  },
   {
    "id": "QcTQ2cbxCUI",
    "channel": "闕又上",
@@ -14772,6 +14811,110 @@
    "part_label": "全集",
    "segment": null,
    "duration": 2967
+  },
+  {
+   "id": "l8huiBKlbVE",
+   "channel": "孫慶龍",
+   "kind": "single",
+   "title": "Ai會泡沫嗎？我砸1022萬買給你看",
+   "topic": "Ai會泡沫嗎？我砸1022萬買給你看",
+   "raw_title": "Ai會泡沫嗎？我砸1022萬買給你看",
+   "series": "",
+   "published": "2026-12-27",
+   "show_date": "2026-12-27",
+   "guests": [],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 1044
+  },
+  {
+   "id": "tCPh30kLqTk",
+   "channel": "游庭皓",
+   "kind": "single",
+   "title": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】",
+   "topic": "2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?",
+   "raw_title": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】",
+   "series": "早晨財經速解讀",
+   "published": "2026-12-28",
+   "show_date": "2026-12-28",
+   "guests": [],
+   "chapters": [
+    {
+     "time": "00:00",
+     "topic": "市場總覽"
+    },
+    {
+     "time": "04:00",
+     "topic": "各類資產"
+    },
+    {
+     "time": "06:00",
+     "topic": "2026極化"
+    },
+    {
+     "time": "10:30",
+     "topic": "獲利預期"
+    },
+    {
+     "time": "12:30",
+     "topic": "內部輪動"
+    },
+    {
+     "time": "16:30",
+     "topic": "順序不同"
+    },
+    {
+     "time": "19:40",
+     "topic": "AI擔憂"
+    },
+    {
+     "time": "22:00",
+     "topic": "晶片法案"
+    },
+    {
+     "time": "27:20",
+     "topic": "地緣衝突"
+    },
+    {
+     "time": "29:30",
+     "topic": "美股追蹤"
+    },
+    {
+     "time": "32:20",
+     "topic": "總結"
+    }
+   ],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 2011
+  },
+  {
+   "id": "7Ni5JTLs4xg",
+   "channel": "錢線百分百",
+   "kind": "skip",
+   "title": "錢線百分百1228台股觀盤重點#shorts",
+   "topic": "錢線百分百1228台股觀盤重點#shorts",
+   "raw_title": "錢線百分百1228台股觀盤重點#shorts",
+   "series": "",
+   "published": "2026-12-28",
+   "show_date": "2026-12-28",
+   "guests": [
+    "shorts"
+   ],
+   "chapters": [],
+   "hashtags": [],
+   "companies": [],
+   "part": null,
+   "part_label": "",
+   "segment": null,
+   "duration": 40
   }
  ]
 }
