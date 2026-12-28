@@ -1,0 +1,2764 @@
+{
+  "title": "美國晶片管制入法 · 記憶體長約拉長但現貨轉弱",
+  "summary": "美國《出口管制現代化法案》參眾兩院通過,MATCH 法案將對中國全面禁售關鍵晶片設備並要求荷蘭、日本跟進,川普不簽也不否決,法案 1 月 2 日生效;中國研議以稀土反制。標普將 NVIDIA 信評降至 AA-,但 SpaceX 傳明年採購約 2,500 億美元 NVIDIA 晶片。三星、SK 海力士傳將長約延至 7 年,DDR5 現貨價卻首度跌破合約價;台灣晶圓代工稼動率突破 9 成。",
+  "highlights": [
+    "《出口管制現代化法案》參院無異議、眾院 331 比 0 通過,1 月 2 日生效",
+    "MATCH 法案點名中芯、華虹、華為、長鑫、長江存儲,要求荷蘭、日本 150 天內跟進",
+    "五大設備商 23% 至 36.4% 營收受 MATCH 法案牽動,ASML 約 345 台中國 DUV 恐無法維修",
+    "標普 12/22 將 NVIDIA 信評由 AA 降至 AA-,費半當天跌 4.57%",
+    "SpaceX 傳明年採購約 2,500 億美元 NVIDIA 晶片,約占 NVIDIA 營收 36%",
+    "三星、SK 海力士傳將記憶體長約由 5 年延至 7 年,供應鎖定至 2033 年",
+    "DDR5 16Gb 現貨均價 50.83 美元,較 10 月高點跌 17.3%,首度跌破合約價",
+    "台灣晶圓代工稼動率突破 9 成、台積電達 97%,台積電、聯電等漲價接單",
+    "SK 海力士完成 HBM4E 開發並量產 8 層版本,2027 年出資 100 億美元成立 AI 基金",
+    "三星傳 2027 年建 1.4 奈米試產線,並與博通合作面板級封裝"
+  ],
+  "nodes": [
+    {
+      "id": "Ajinomoto",
+      "tier": "up",
+      "label": "Ajinomoto",
+      "sub": "ABF 樹脂膜材料",
+      "region": "JP",
+      "mentions": 1
+    },
+    {
+      "id": "Ibiden",
+      "tier": "up",
+      "label": "Ibiden",
+      "sub": "產能幾乎訂滿至 2035",
+      "region": "JP",
+      "mentions": 6,
+      "news": {
+        "id": 12274,
+        "title": "Nvidia supplier Ibiden's substrate capacity nearly fully booked through 2035",
+        "url": "https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Shinko",
+      "tier": "up",
+      "label": "Shinko",
+      "sub": "加入 AI 光互連量產鏈",
+      "region": "JP",
+      "mentions": 0,
+      "news": {
+        "id": 6341,
+        "title": "日本AI光互連一條龍量產鏈雛形現 NTT等5業者拚年產10萬件",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000772191_9H72CNDG8XZ7OE2D0QZLL",
+        "date": "2026-10-26"
+      }
+    },
+    {
+      "id": "ASML",
+      "tier": "up",
+      "label": "ASML",
+      "sub": "345 台 DUV 恐無法維修",
+      "region": "EU",
+      "mentions": 55,
+      "news": {
+        "id": 12370,
+        "title": "ASML遭美升級晶片管制波及！傳將遊說國會鬆綁 憂中國加速仿製曝光機",
+        "url": "https://news.cnyes.com/news/id/6703372",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "BESI",
+      "tier": "up",
+      "label": "BESI",
+      "sub": "傳獲 SK 海力士混合鍵合單",
+      "region": "EU",
+      "mentions": 0,
+      "news": {
+        "id": 9200,
+        "title": "SK Hynix reportedly plans to buy HBM bonding tools from Besi",
+        "url": "https://www.digitimes.com/news/a20261120VL212/sk-hynix-hbm-equipment-dutch-production.html",
+        "date": "2026-11-20"
+      }
+    },
+    {
+      "id": "AMAT",
+      "tier": "up",
+      "label": "Applied Materials",
+      "sub": "MATCH 法案衝擊中國營收",
+      "region": "US",
+      "mentions": 7,
+      "news": {
+        "id": 12284,
+        "title": "MATCH Act puts ASML's China business in firing line, with TEL and Lam Research close behind",
+        "url": "https://www.digitimes.com/news/a20261223PD214/applied-materials-asml-lam-research-tokyo-electron-equipment-sales.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Unimicron",
+      "tier": "up",
+      "label": "欣興 南電 景碩",
+      "sub": "景碩 ABF 明年擴產 25%",
+      "region": "TW",
+      "mentions": 9,
+      "news": {
+        "id": 12275,
+        "title": "Kinsus adds NT$14.65 billion in capex, targets 25% ABF substrate capacity expansion in 2027",
+        "url": "https://www.digitimes.com/news/a20261223PD222/kinsus-capex-abf-substrate-capacity-2027.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "TEL",
+      "tier": "up",
+      "label": "TEL / SCREEN",
+      "sub": "MATCH 恐限對中出貨",
+      "region": "JP",
+      "mentions": 6,
+      "news": {
+        "id": 12284,
+        "title": "MATCH Act puts ASML's China business in firing line, with TEL and Lam Research close behind",
+        "url": "https://www.digitimes.com/news/a20261223PD214/applied-materials-asml-lam-research-tokyo-electron-equipment-sales.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "LamResearch",
+      "tier": "up",
+      "label": "Lam Research",
+      "sub": "中國營收受 MATCH 衝擊",
+      "region": "US",
+      "mentions": 3,
+      "news": {
+        "id": 12284,
+        "title": "MATCH Act puts ASML's China business in firing line, with TEL and Lam Research close behind",
+        "url": "https://www.digitimes.com/news/a20261223PD214/applied-materials-asml-lam-research-tokyo-electron-equipment-sales.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "TSMC",
+      "tier": "mid",
+      "label": "TSMC 台積電",
+      "sub": "稼動率達 97%",
+      "region": "TW",
+      "mentions": 275,
+      "news": {
+        "id": 12387,
+        "title": "台晶圓代工稼動率衝逾9成 台積、聯電、世界先進與力積電漲價接單",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779242_S8T3AHJ63NC9873PEE36W",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "ASE",
+      "tier": "mid",
+      "label": "ASE 日月光",
+      "sub": "11 月營收年增 61.56%",
+      "region": "TW",
+      "mentions": 21,
+      "news": {
+        "id": 11044,
+        "title": "營收速報 - 日月光投控(3711)11月營收950.30億元年增率高達61.56％",
+        "url": "https://news.cnyes.com/news/id/6686496",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "Amkor",
+      "tier": "mid",
+      "label": "Amkor 艾姆科",
+      "sub": "NVIDIA 擴產夥伴",
+      "region": "US",
+      "mentions": 2,
+      "news": {
+        "id": 6741,
+        "title": "FCBGA市場2030年衝273億美元、ABF材料2027年供不應求",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000772859_E4193MDR4JOEFRLNSLB0W",
+        "date": "2026-10-29"
+      }
+    },
+    {
+      "id": "KYEC",
+      "tier": "mid",
+      "label": "京元電 力成",
+      "sub": "2027 資本支出減逾 2 成",
+      "region": "TW",
+      "mentions": 24,
+      "news": {
+        "id": 12243,
+        "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
+        "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "SKHynix",
+      "tier": "mid",
+      "label": "SK Hynix",
+      "sub": "HBM4E 8 層量產",
+      "region": "KR",
+      "mentions": 112,
+      "news": {
+        "id": 12462,
+        "title": "[News] SK hynix Hits HBM4E Mass Production Milestone, Betting on 8-High over 12-High as NVIDIA Demand Reportedly Shifts",
+        "url": "https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "Samsung",
+      "tier": "mid",
+      "label": "Samsung 三星",
+      "sub": "1.4nm 試產線 2027",
+      "region": "KR",
+      "mentions": 326,
+      "news": {
+        "id": 12313,
+        "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+        "url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "id": "Micron",
+      "tier": "mid",
+      "label": "Micron 美光",
+      "sub": "認購環球晶可轉債",
+      "region": "US",
+      "mentions": 140,
+      "news": {
+        "id": 12436,
+        "title": "美光為何願以每股至少 900 元認購環球晶可轉債？徐秀蘭解析 10 年長約布局",
+        "url": "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds/",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "JCET",
+      "tier": "mid",
+      "label": "長電 / 通富微電 / 中芯",
+      "sub": "MATCH 點名中芯",
+      "region": "CN",
+      "mentions": 20,
+      "news": {
+        "id": 12286,
+        "title": "MATCH Act targets the chip tools China can't yet replace",
+        "url": "https://www.digitimes.com/news/a20261223PD208/equipment-chipmakers-smic-2025-2026.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "NVIDIA",
+      "tier": "down",
+      "label": "NVIDIA 輝達",
+      "sub": "遭標普降評至 AA-",
+      "region": "US",
+      "mentions": 669,
+      "news": {
+        "id": 12283,
+        "title": "NVIDIA信用評級遭降級 標普直指高層監督、內控失靈",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779154_O9N2LZ374X9R1858CW1X6",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "AMD",
+      "tier": "down",
+      "label": "AMD 超微",
+      "sub": "攜韓廠探索 CXL 池化",
+      "region": "US",
+      "mentions": 78,
+      "news": {
+        "id": 12348,
+        "title": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release",
+        "url": "https://www.digitimes.com/news/a20261224VL205/cxl-switch-amd-production-data-center.html",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "id": "Broadcom",
+      "tier": "down",
+      "label": "Broadcom 博通",
+      "sub": "傳攜三星開發面板封裝",
+      "region": "US",
+      "mentions": 47,
+      "news": {
+        "id": 12271,
+        "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+        "url": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Intel",
+      "tier": "down",
+      "label": "Intel 英特爾",
+      "sub": "AI GPU 獲 22 億單",
+      "region": "US",
+      "mentions": 88,
+      "news": {
+        "id": 12402,
+        "title": "【漫圖秒懂】英特爾AI GPU獲採購承諾大單 關鍵在2027年產能！",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779095_1E51AXEL80W8ZC6QFF8O6",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Apple",
+      "tier": "down",
+      "label": "Apple 蘋果",
+      "sub": "85 億美元採購美光記憶體",
+      "region": "US",
+      "mentions": 59,
+      "news": {
+        "id": 11922,
+        "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
+        "url": "https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "Google",
+      "tier": "down",
+      "label": "Google TPU",
+      "sub": "TPU 一年推四款",
+      "region": "US",
+      "mentions": 52,
+      "news": {
+        "id": 11879,
+        "title": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
+        "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "Meta",
+      "tier": "down",
+      "label": "Meta",
+      "sub": "荷蘭禁售智慧眼鏡",
+      "region": "US",
+      "mentions": 88,
+      "news": {
+        "id": 12407,
+        "title": "Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售",
+        "url": "https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "MTK",
+      "tier": "down",
+      "label": "聯發科 創意 世芯",
+      "sub": "投資小晶片 TYLsemi",
+      "region": "TW",
+      "mentions": 26,
+      "news": {
+        "id": 11834,
+        "title": "聯發科投資小晶片公司 TYLsemi，鎖定 AI 資料中心客製化晶片",
+        "url": "https://finance.technews.tw/2026/12/18/mediatek-invests-in-tylsemis-chiplet-technology/",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "id": "Dell",
+      "tier": "down",
+      "label": "Dell 戴爾",
+      "sub": "揭馬斯克凌晨催貨",
+      "region": "US",
+      "mentions": 9,
+      "news": {
+        "id": 11177,
+        "title": "Dell CEO reveals Musk's 3 am calls over AI server delays, sees space data centers as 2030s prospect",
+        "url": "https://www.digitimes.com/news/a20261209PD226/dell-data-center-infrastructure.html",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "id": "HPE",
+      "tier": "down",
+      "label": "HPE 慧與",
+      "sub": "Vultr 12 億 Helios 機櫃單",
+      "region": "US",
+      "mentions": 1,
+      "news": {
+        "id": 3764,
+        "title": "HPE拿下Vultr機櫃大單　網通財測同步上修",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000770113_TQO23OBJ00P90W4G2PNSF",
+        "date": "2026-09-30"
+      }
+    },
+    {
+      "id": "SMCI",
+      "tier": "down",
+      "label": "美超微 SMCI",
+      "sub": "切割遭起訴前高層",
+      "region": "US",
+      "mentions": 12,
+      "news": {
+        "id": 11061,
+        "title": "美司法部揭露輝達 AI 晶片走私案，美超微急發聲明切割遭起訴兩名前高層",
+        "url": "https://finance.technews.tw/2026/12/09/supermicro-issues-urgent-statement-distancing-itself-from-two-indicted-former-executives/",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "Lenovo",
+      "tier": "down",
+      "label": "Lenovo 聯想",
+      "sub": "Vera Rubin NVL72 出貨",
+      "region": "CN",
+      "mentions": 3,
+      "news": {
+        "id": 6201,
+        "title": "Lenovo mounts AI comeback with Nvidia Vera Rubin NVL72 deliveries and US plant expansion",
+        "url": "https://www.digitimes.com/news/a20261023PD225/lenovo-nvidia-infrastructure-rubin-manufacturing.html",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "Foxconn",
+      "tier": "down",
+      "label": "鴻海 廣達 緯創",
+      "sub": "攜川崎重工推機器人",
+      "region": "TW",
+      "mentions": 32,
+      "news": {
+        "id": 12350,
+        "title": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia",
+        "url": "https://www.digitimes.com/news/a20261224PD210/foxconn-subsidiary-nvidia-automation-robot.html",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "id": "CoreWeave",
+      "tier": "down",
+      "label": "CoreWeave",
+      "sub": "完成近 95 億美元融資",
+      "region": "US",
+      "mentions": 13,
+      "news": {
+        "id": 11233,
+        "title": "才獲美銀力挺 輝達報告為CoreWeave潑冷水",
+        "url": "https://news.cnyes.com/news/id/6690959",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "id": "Netlist",
+      "tier": "up",
+      "label": "Netlist",
+      "sub": "獲美光 6 億美元和解",
+      "region": "US",
+      "mentions": 0,
+      "news": {
+        "id": 4680,
+        "title": "美光支付6億美元和解訴訟 取得Netlist HBM技術5年授權",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000770751_3OU8ML974GGH0L2OEVINK",
+        "date": "2026-10-07"
+      }
+    },
+    {
+      "id": "Winpac",
+      "tier": "mid",
+      "label": "Winpac",
+      "sub": "韓系記憶體封測",
+      "region": "KR",
+      "mentions": 0,
+      "news": {
+        "id": 3788,
+        "title": "曾因三星訂單中斷合作　南韓Winpac睽違4年重拿SK海力士訂單",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000769977_G3WL78PC6DJMGL8KWQMYJ",
+        "date": "2026-09-30"
+      }
+    },
+    {
+      "id": "AWS",
+      "tier": "down",
+      "label": "Amazon AWS",
+      "sub": "Trainium3 鏈出貨正常",
+      "region": "US",
+      "mentions": 22,
+      "news": {
+        "id": 12382,
+        "title": "AWS掃到多事之秋？ 台系ASIC伺服器組裝、散熱、滑軌鏈「出貨正常」",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779207_QT33QPGSL0SMDD8SO9PZL",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Huawei",
+      "tier": "down",
+      "label": "華為 昇騰",
+      "sub": "中國 AI 業者加速採用",
+      "region": "CN",
+      "mentions": 51,
+      "news": {
+        "id": 12453,
+        "title": "DeepSeek 等中國 AI 加速轉向華為晶片，減輕輝達依賴",
+        "url": "https://technews.tw/2026/12/28/chinas-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance/",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "Vultr",
+      "tier": "down",
+      "label": "Vultr",
+      "sub": "AMD Helios 機櫃採購",
+      "region": "US",
+      "mentions": 0,
+      "news": {
+        "id": 3764,
+        "title": "HPE拿下Vultr機櫃大單　網通財測同步上修",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000770113_TQO23OBJ00P90W4G2PNSF",
+        "date": "2026-09-30"
+      }
+    },
+    {
+      "id": "Terafab",
+      "tier": "mid",
+      "label": "Terafab",
+      "sub": "目標 2028 年底投產",
+      "region": "US",
+      "mentions": 14,
+      "news": {
+        "id": 11069,
+        "title": "台積電點名設備商供貨不足 SpaceX自建晶片廠可望受惠",
+        "url": "https://news.cnyes.com/news/id/6689825",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "Qualcomm",
+      "tier": "down",
+      "label": "Qualcomm 高通",
+      "sub": "旗艦 AP 漲逾 20%",
+      "region": "US",
+      "mentions": 22,
+      "news": {
+        "id": 11248,
+        "title": "高通、聯發科旗艦AP漲逾20% 三星Exynos迎調價與獲利契機",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777848_7CC9132J3Z9V8K9IDEGYW",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "Anthropic",
+      "tier": "down",
+      "label": "Anthropic",
+      "sub": "傳籌 170 億美元購晶片",
+      "region": "US",
+      "mentions": 55,
+      "news": {
+        "id": 11680,
+        "title": "NVIDIA 5,000億美元融資計畫首案浮現 Anthropic傳籌資170億美元買晶片",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778479_3NL3EONP83VHZ18YSP9ED",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "id": "Tesla",
+      "tier": "down",
+      "label": "Tesla 特斯拉",
+      "sub": "Cybercab 首交私人",
+      "region": "US",
+      "mentions": 114,
+      "news": {
+        "id": 12375,
+        "title": "無方向盤、月費299美元 首輛Cybercab自己開回家！特斯拉賣給第一個一般買家",
+        "url": "https://news.cnyes.com/news/id/6703395",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "GF",
+      "tier": "mid",
+      "label": "GlobalFoundries 格芯",
+      "sub": "獲 210 億美元融資擴產",
+      "region": "US",
+      "mentions": 1,
+      "news": {
+        "id": 11746,
+        "title": "美國晶圓製造再擴張！繼台積電、三星之後，格羅方德獲 210 億美元融資進行擴產",
+        "url": "https://finance.technews.tw/2026/12/18/globalfoundries-secures-21-billion-in-financing-for-capacity-expansion/",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "id": "OpenAI",
+      "tier": "down",
+      "label": "OpenAI",
+      "sub": "算力承諾 7,500 億美元",
+      "region": "US",
+      "mentions": 47,
+      "news": {
+        "id": 12386,
+        "title": "甲骨文稱建廠資金已到位 OpenAI履約能力成回收關鍵",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779182_MDY22U81748QT537WA5AH",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "SpaceX",
+      "tier": "down",
+      "label": "SpaceX",
+      "sub": "傳明年購 2,500 億晶片",
+      "region": "US",
+      "mentions": 76,
+      "news": {
+        "id": 12380,
+        "title": "SpaceX雙喜臨門！傳砸2500億美元買輝達晶片 Stifel上調目標價至225美元",
+        "url": "https://news.cnyes.com/news/id/6703354",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Oracle",
+      "tier": "down",
+      "label": "Oracle 甲骨文",
+      "sub": "稱建廠資金到位至 FY30",
+      "region": "US",
+      "mentions": 24,
+      "news": {
+        "id": 12386,
+        "title": "甲骨文稱建廠資金已到位 OpenAI履約能力成回收關鍵",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779182_MDY22U81748QT537WA5AH",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Marvell",
+      "tier": "down",
+      "label": "Marvell 邁威爾",
+      "sub": "FTC 二次補件要求",
+      "region": "US",
+      "mentions": 31,
+      "news": {
+        "id": 12369,
+        "title": "反壟斷時鐘怎麼算？邁威爾併Lumentum遭FTC要求補件 股東投票過了也未必能交割",
+        "url": "https://news.cnyes.com/news/id/6703414",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Microsoft",
+      "tier": "down",
+      "label": "Microsoft 微軟",
+      "sub": "Maia 擴至數 GW 部署",
+      "region": "US",
+      "mentions": 35,
+      "news": {
+        "id": 10562,
+        "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
+        "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "id": "Figure",
+      "tier": "down",
+      "label": "Figure",
+      "sub": "傳獲 NVIDIA 加碼 10 億",
+      "region": "US",
+      "mentions": 3,
+      "news": {
+        "id": 4733,
+        "title": "黃仁勳焦慮AI需求降溫！傳輝達再砸10億美元加碼人形機器人企業Figure",
+        "url": "https://news.cnyes.com/news/id/6624658",
+        "date": "2026-10-08"
+      }
+    },
+    {
+      "id": "Vicor",
+      "tier": "up",
+      "label": "Vicor",
+      "sub": "垂直供電 337 提告",
+      "region": "US",
+      "mentions": 0,
+      "news": {
+        "id": 4884,
+        "title": "DIGITIMES Today：Vicor 再告台廠 鴻海、廣達、台達電入列 | 華為供應東協資料中心設備 |友達轉型邁入新階段",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000771083_K5G1O9RQ7T2SFK4PE9G7V",
+        "date": "2026-10-11"
+      }
+    },
+    {
+      "id": "Delta",
+      "tier": "up",
+      "label": "台達電",
+      "sub": "攜羅姆推日本 800VDC",
+      "region": "TW",
+      "mentions": 9,
+      "news": {
+        "id": 9334,
+        "title": "AI機櫃功耗破100kW 台達電攜羅姆布局日本800VDC",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000775522_FKG6CMSG1AZC4Q3TL8V30",
+        "date": "2026-11-22"
+      }
+    },
+    {
+      "id": "Luxshare",
+      "tier": "down",
+      "label": "立訊精密",
+      "sub": "稱涉案產品未量產",
+      "region": "CN",
+      "mentions": 0,
+      "news": {
+        "id": 4920,
+        "title": "立訊遭美啟動337調查 稱涉及產品未量產不構成營運影響",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000771080_L48L66KJ9T3T4BLXCMNKV",
+        "date": "2026-10-12"
+      }
+    },
+    {
+      "id": "CXMT",
+      "tier": "mid",
+      "label": "長鑫存儲",
+      "sub": "MATCH 點名五大晶片廠",
+      "region": "CN",
+      "mentions": 16,
+      "news": {
+        "id": 12286,
+        "title": "MATCH Act targets the chip tools China can't yet replace",
+        "url": "https://www.digitimes.com/news/a20261223PD208/equipment-chipmakers-smic-2025-2026.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "DeepSeek",
+      "tier": "down",
+      "label": "DeepSeek",
+      "sub": "加速轉向華為晶片",
+      "region": "CN",
+      "mentions": 11,
+      "news": {
+        "id": 12453,
+        "title": "DeepSeek 等中國 AI 加速轉向華為晶片，減輕輝達依賴",
+        "url": "https://technews.tw/2026/12/28/chinas-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance/",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "Rapidus",
+      "tier": "mid",
+      "label": "Rapidus",
+      "sub": "8 顆 HBM 小晶片原型",
+      "region": "JP",
+      "mentions": 10,
+      "news": {
+        "id": 11120,
+        "title": "Rapidus unveils chiplet prototype with eight HBM stacks",
+        "url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "Semco",
+      "tier": "up",
+      "label": "三星電機 Semco",
+      "sub": "玻璃基板過博通初測",
+      "region": "KR",
+      "mentions": 7,
+      "news": {
+        "id": 12306,
+        "title": "[News] Samsung Electro-Mechanics Glass Substrate Reportedly Passes Broadcom Initial Tests, Packaged by TSMC",
+        "url": "https://www.trendforce.com/news/2026/12/24/news-samsung-electro-mechanics-glass-substrate-reportedly-passes-broadcoms-initial-tests-packaged-by-tsmc/",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "id": "Hanmi",
+      "tier": "up",
+      "label": "韓美半導體",
+      "sub": "獲 Semco 245 億韓元單",
+      "region": "KR",
+      "mentions": 0,
+      "news": {
+        "id": 4781,
+        "title": "三星與韓美半導體破冰？ 罕見簽245億韓元大單牽動HBM設備合作",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000770786_1758HK4E77IAWR7V7FNUJ",
+        "date": "2026-10-07"
+      }
+    },
+    {
+      "id": "Infineon",
+      "tier": "up",
+      "label": "Infineon 英飛凌",
+      "sub": "加碼碳化矽布局",
+      "region": "EU",
+      "mentions": 7,
+      "news": {
+        "id": 12248,
+        "title": "英飛凌加碼碳化矽布局，台廠加速拓展應用版圖",
+        "url": "https://technews.tw/2026/12/23/infineon-silicon-carbide-taiwan-suppliers-opportunities/",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Fujifilm",
+      "tier": "up",
+      "label": "Fujifilm 富士軟片",
+      "sub": "180 億日圓投資光阻",
+      "region": "JP",
+      "mentions": 5,
+      "news": {
+        "id": 10674,
+        "title": "Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging",
+        "url": "https://www.digitimes.com/news/a20261204VL233/fujifilm-photoresist-packaging-arf-development.html",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "id": "NTT",
+      "tier": "mid",
+      "label": "NTT",
+      "sub": "光互連年產 10 萬件",
+      "region": "JP",
+      "mentions": 0,
+      "news": {
+        "id": 6341,
+        "title": "日本AI光互連一條龍量產鏈雛形現 NTT等5業者拚年產10萬件",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000772191_9H72CNDG8XZ7OE2D0QZLL",
+        "date": "2026-10-26"
+      }
+    },
+    {
+      "id": "Nokia",
+      "tier": "down",
+      "label": "Nokia 諾基亞",
+      "sub": "AI 雲端訂單年增 118%",
+      "region": "EU",
+      "mentions": 0,
+      "news": {
+        "id": 6165,
+        "title": "諾基亞AI和雲端訂單額年增118% 光纖網路、IP網路業務走強",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000772373_XT1459C16J0NRV4S7PEHL",
+        "date": "2026-10-22"
+      }
+    },
+    {
+      "id": "Modal",
+      "tier": "down",
+      "label": "Modal",
+      "sub": "導入 NVIDIA Vera CPU",
+      "region": "US",
+      "mentions": 0,
+      "news": {
+        "id": 6365,
+        "title": "【漫圖秒懂】NVIDIA首奪AI雲端新創Modal訂單 直搗英特爾、超微核心地盤",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000772211_TON123JE246XLO0GG3C5D",
+        "date": "2026-10-26"
+      }
+    },
+    {
+      "id": "Nscale",
+      "tier": "down",
+      "label": "Nscale",
+      "sub": "延後 IPO",
+      "region": "EU",
+      "mentions": 24,
+      "news": {
+        "id": 11771,
+        "title": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升",
+        "url": "https://news.cnyes.com/news/id/6696705",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "id": "Lumentum",
+      "tier": "up",
+      "label": "Lumentum",
+      "sub": "每股換 4.5 股邁威爾",
+      "region": "US",
+      "mentions": 13,
+      "news": {
+        "id": 12369,
+        "title": "反壟斷時鐘怎麼算？邁威爾併Lumentum遭FTC要求補件 股東投票過了也未必能交割",
+        "url": "https://news.cnyes.com/news/id/6703414",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Naver",
+      "tier": "down",
+      "label": "Naver",
+      "sub": "Brookfield 90 億美元協議",
+      "region": "KR",
+      "mentions": 0,
+      "news": {
+        "id": 7374,
+        "title": "Naver's Nvidia-backed AI factory faces crucial test after US$9 billion deal",
+        "url": "https://www.digitimes.com/news/a20261105VL226/naver-infrastructure-gpu-launch-business.html",
+        "date": "2026-11-05"
+      }
+    },
+    {
+      "id": "Faraday",
+      "tier": "down",
+      "label": "智原 Faraday",
+      "sub": "2nm ASIC 下單三星",
+      "region": "TW",
+      "mentions": 2,
+      "news": {
+        "id": 6664,
+        "title": "三星2奈米拿下台廠智原訂單 拓展AI與HPC市場",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000772887_52P9Z89Y7Z6MG18OFECN7",
+        "date": "2026-10-29"
+      }
+    },
+    {
+      "id": "Arm",
+      "tier": "up",
+      "label": "Arm",
+      "sub": "執行長傳列 NVIDIA 接班",
+      "region": "EU",
+      "mentions": 12,
+      "news": {
+        "id": 8396,
+        "title": "誰接黃仁勳？輝達傳找上老戰友 安謀執行長哈斯入列",
+        "url": "https://news.cnyes.com/news/id/6662267",
+        "date": "2026-11-13"
+      }
+    },
+    {
+      "id": "Cerebras",
+      "tier": "down",
+      "label": "Cerebras",
+      "sub": "攜 NVIDIA 分工推論",
+      "region": "US",
+      "mentions": 7,
+      "news": {
+        "id": 10673,
+        "title": "Nvidia teams with Cerebras again to defend AI inference market",
+        "url": "https://www.digitimes.com/news/a20261204PD228/nvidia-cerebras-ai-inference-market-partnership.html",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "id": "Winbond",
+      "tier": "mid",
+      "label": "華邦電 Winbond",
+      "sub": "資訊系統遭駭",
+      "region": "TW",
+      "mentions": 12,
+      "news": {
+        "id": 12456,
+        "title": "華邦電資訊系統遭駭，資料是否外洩在調查評估中",
+        "url": "https://infosecu.technews.tw/2026/12/28/winbond-systems-hacked-data-breach-investigation/",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "JNTC",
+      "tier": "up",
+      "label": "JNTC",
+      "sub": "傳供 NVIDIA 玻璃基板",
+      "region": "KR",
+      "mentions": 0,
+      "news": {
+        "id": 7455,
+        "title": "Nvidia reportedly buys glass substrate samples from Korea's JNTC",
+        "url": "https://www.digitimes.com/news/a20261106VL216/jntc-nvidia-glass-substrate-supplier-manufacturing.html",
+        "date": "2026-11-06"
+      }
+    },
+    {
+      "id": "FuriosaAI",
+      "tier": "down",
+      "label": "FuriosaAI",
+      "sub": "攜 AMD 建首爾叢集",
+      "region": "KR",
+      "mentions": 0,
+      "news": {
+        "id": 7378,
+        "title": "AMD teams up with FuriosaAI, MangoBoost to build Seoul AI cluster",
+        "url": "https://www.digitimes.com/news/a20261105VL229/amd-south-korea-ai-chips-development-software.html",
+        "date": "2026-11-05"
+      }
+    },
+    {
+      "id": "Hoya",
+      "tier": "up",
+      "label": "Hoya 豪雅",
+      "sub": "傳 EUV 光罩基板吃緊",
+      "region": "JP",
+      "mentions": 0,
+      "news": {
+        "id": 8426,
+        "title": "Hoya reportedly unable to meet Samsung's full 2027 EUV mask blank request",
+        "url": "https://www.digitimes.com/news/a20261112VL210/hoya-euv-photomask-samsung-2027.html",
+        "date": "2026-11-14"
+      }
+    },
+    {
+      "id": "DEEPX",
+      "tier": "down",
+      "label": "DEEPX",
+      "sub": "三星 2nm 完成投片",
+      "region": "KR",
+      "mentions": 0,
+      "news": {
+        "id": 8266,
+        "title": "DEEPX tapes out AI chip on Samsung's 2nm process",
+        "url": "https://www.digitimes.com/news/a20261113VL232/ai-chip-samsung-2nm-production-processor.html",
+        "date": "2026-11-13"
+      }
+    },
+    {
+      "id": "Kioxia",
+      "tier": "mid",
+      "label": "Kioxia 鎧俠",
+      "sub": "研發太空自修復 SSD",
+      "region": "JP",
+      "mentions": 5,
+      "news": {
+        "id": 12344,
+        "title": "太空資料中心蓄勢待發 鎧俠研發自我修復SSD搶攻商機",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779288_Q7K3LXKS74SQDF93LM9WB",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "id": "YMTC",
+      "tier": "mid",
+      "label": "長江存儲 YMTC",
+      "sub": "MATCH 法案點名",
+      "region": "CN",
+      "mentions": 22,
+      "news": {
+        "id": 12286,
+        "title": "MATCH Act targets the chip tools China can't yet replace",
+        "url": "https://www.digitimes.com/news/a20261223PD208/equipment-chipmakers-smic-2025-2026.html",
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "Gigabyte",
+      "tier": "down",
+      "label": "技嘉 Gigabyte",
+      "sub": "不計東南亞仍拚高成長",
+      "region": "TW",
+      "mentions": 10,
+      "news": {
+        "id": 12304,
+        "title": "〈技嘉尾牙〉歐美與地端AI雙引擎撐腰 董座葉培城喊不計東南亞明年照樣高成長",
+        "url": "https://news.cnyes.com/news/id/6704118",
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "id": "Weimob",
+      "tier": "down",
+      "label": "微盟 Weimob",
+      "sub": "擬購 5,000 張 RTX PRO",
+      "region": "CN",
+      "mentions": 0,
+      "news": {
+        "id": 9935,
+        "title": "China's Weimob to form Nvidia RTX PRO 5500 cluster as chip export restrictions loom",
+        "url": "https://www.digitimes.com/news/a20261127VL210/nvidia-rtx-chips-software-production.html",
+        "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "Compal",
+      "tier": "down",
+      "label": "仁寶 Compal",
+      "sub": "澄清未停出貨",
+      "region": "TW",
+      "mentions": 10,
+      "news": {
+        "id": 10636,
+        "title": "輝達AI伺服器暫停出貨風波延燒 仁寶澄清：並非事實、伺服器業務一切正常",
+        "url": "https://news.cnyes.com/news/id/6681922",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "id": "ASUS",
+      "tier": "down",
+      "label": "華碩 ASUS",
+      "sub": "庫存創新高",
+      "region": "TW",
+      "mentions": 14,
+      "news": {
+        "id": 11912,
+        "title": "華碩2027年AI伺服器高成長不變 施崇棠坦言庫存創新高",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778824_SYJ9W1WT13S5VQ5QTGDW9",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "MiniMax",
+      "tier": "down",
+      "label": "MiniMax",
+      "sub": "M4 部署昇騰 950DT",
+      "region": "CN",
+      "mentions": 8,
+      "news": {
+        "id": 10455,
+        "title": "逆市狂漲逾45%！MiniMax發布M4模型：能充分利用阿里平頭哥、華為昇騰超節點",
+        "url": "https://news.cnyes.com/news/id/6680012",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "id": "MooreThreads",
+      "tier": "down",
+      "label": "摩爾線程",
+      "sub": "2 萬卡叢集完成部署",
+      "region": "CN",
+      "mentions": 2,
+      "news": {
+        "id": 10660,
+        "title": "摩爾線程2萬卡GPU叢集完成部署 月底開發者大會受矚",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777199_5G50QQG9LEYAJC80L9KH6",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "id": "Waymo",
+      "tier": "down",
+      "label": "Waymo",
+      "sub": "採用 AMD x86 處理器",
+      "region": "US",
+      "mentions": 5,
+      "news": {
+        "id": 10693,
+        "title": "【動物農莊】Waymo採用超微x86處理器 強化自駕運算布局",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776982_4GR8Z11B9NCLOQ1SJ4UHI",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "id": "AyarLabs",
+      "tier": "up",
+      "label": "Ayar Labs",
+      "sub": "COUPE 光引擎投片",
+      "region": "US",
+      "mentions": 3,
+      "news": {
+        "id": 10466,
+        "title": "[News] MediaTek, Ayar Labs Advance CPO, NPO Push with Optical Engine Tape-Outs on TSMC COUPE; Boost AI ASIC Edge",
+        "url": "https://www.trendforce.com/news/2026/12/04/news-mediatek-ayar-labs-advance-cpo-npo-push-with-optical-engine-tape-outs-on-tsmcs-coupe-boost-ai-asic-edge/",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "id": "WonikIPS",
+      "tier": "up",
+      "label": "Wonik IPS",
+      "sub": "2027 產能大多售出",
+      "region": "KR",
+      "mentions": 1,
+      "news": {
+        "id": 10429,
+        "title": "Samsung supplier Wonik IPS sells most of its 2027 capacity",
+        "url": "https://www.digitimes.com/news/a20261204VL226/equipment-ips-2027-capacity-samsung.html",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "id": "ASR",
+      "tier": "down",
+      "label": "ASR 創芯",
+      "sub": "獲長鑫入股 20%",
+      "region": "CN",
+      "mentions": 2,
+      "news": {
+        "id": 10490,
+        "title": "CXMT's US$135 million ASIC stake hints at AI chip ambitions",
+        "url": "https://www.digitimes.com/news/a20261204PD204/cxmt-asic-dram-chips-3d.html",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "id": "Sony",
+      "tier": "mid",
+      "label": "Sony 索尼",
+      "sub": "與台積電合資獲准",
+      "region": "JP",
+      "mentions": 6,
+      "news": {
+        "id": 10420,
+        "title": "台積電獲准赴日投資 18.8 億美元，與 Sony 合攻影像感測器",
+        "url": "https://finance.technews.tw/2026/12/04/tsmc-approved-japan-investment-sony-image-sensors/",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "id": "Hygon",
+      "tier": "down",
+      "label": "海光 中科曙光",
+      "sub": "深算四號傳 12 月推出",
+      "region": "CN",
+      "mentions": 6,
+      "news": {
+        "id": 11081,
+        "title": "海光深算四號傳12月亮相 中科曙光推GPU超節點拚本土算力整合",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777663_NRG5T1DF7HCMEM2396KPA",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "Rebellions",
+      "tier": "down",
+      "label": "Rebellions",
+      "sub": "借重台灣供應鏈",
+      "region": "KR",
+      "mentions": 5,
+      "news": {
+        "id": 11919,
+        "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
+        "url": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "Advantest",
+      "tier": "up",
+      "label": "Advantest 愛德萬",
+      "sub": "推新型預燒測試系統",
+      "region": "JP",
+      "mentions": 3,
+      "news": {
+        "id": 11837,
+        "title": "愛德萬推新型預燒測試系統 因應先進封裝嚴苛熱管理需求",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778686_IYW7O9N5777KI37N2UQ4U",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "id": "Panasonic",
+      "tier": "up",
+      "label": "Panasonic",
+      "sub": "深化 NVIDIA 供應鏈",
+      "region": "JP",
+      "mentions": 4,
+      "news": {
+        "id": 11176,
+        "title": "Panasonic深化NVIDIA供應鏈布局 電池、電容雙軌搶攻AI商機",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777820_DBY92EH11D8X1N1SDU24R",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "id": "Robotec",
+      "tier": "down",
+      "label": "Robotec.ai",
+      "sub": "遭 AMD 收購",
+      "region": "EU",
+      "mentions": 1,
+      "news": {
+        "id": 11055,
+        "title": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
+        "url": "https://www.digitimes.com/news/a20261209VL238/amd-nvidia-hardware-software-testing.html",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "XCENA",
+      "tier": "down",
+      "label": "XCENA",
+      "sub": "CXL 混合記憶體驗證",
+      "region": "KR",
+      "mentions": 1,
+      "news": {
+        "id": 11246,
+        "title": "SK海力士攜XCENA驗證CXL混合記憶體 AI推論記憶體成本減少逾7成",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777916_3G4LBWOS0KQQDX7I4B0X3",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "Amlogic",
+      "tier": "down",
+      "label": "晶晨 Amlogic",
+      "sub": "傳打入三星電視",
+      "region": "CN",
+      "mentions": 1,
+      "news": {
+        "id": 11197,
+        "title": "Samsung reportedly taps Chinese chipmaker for 2027 TVs",
+        "url": "https://www.digitimes.com/news/a20261210VL234/samsung-2027-tv-chips-shipments.html",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "HP",
+      "tier": "down",
+      "label": "HP 惠普",
+      "sub": "考慮採用長鑫記憶體",
+      "region": "US",
+      "mentions": 3,
+      "news": {
+        "id": 11218,
+        "title": "因應全球記憶體暴漲 惠普擬導入中國記憶體供應鏈並轉向長期合約",
+        "url": "https://news.cnyes.com/news/id/6691041",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "id": "LGE",
+      "tier": "down",
+      "label": "LG 電子",
+      "sub": "奪 Meta 轉碼 ASIC",
+      "region": "KR",
+      "mentions": 219,
+      "news": {
+        "id": 11925,
+        "title": "擊敗博通！韓媒：LG電子拿下Meta Instagram影片轉碼ASIC晶片訂單",
+        "url": "https://news.cnyes.com/news/id/6699823",
+        "date": "2026-12-21"
+      }
+    },
+    {
+      "id": "Wolfspeed",
+      "tier": "up",
+      "label": "Wolfspeed",
+      "sub": "獲美光 2 億美元入股",
+      "region": "US",
+      "mentions": 4,
+      "news": {
+        "id": 11861,
+        "title": "Wolfspeed and Micron announce US$600M collaboration on silicon carbide and US packaging",
+        "url": "https://www.digitimes.com/news/a20261218VL212/wolfspeed-micron-packaging-silicon-investment.html",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "id": "STMicro",
+      "tier": "up",
+      "label": "STMicro 意法",
+      "sub": "再獲 AWS 雷射大單",
+      "region": "EU",
+      "mentions": 2,
+      "news": {
+        "id": 11690,
+        "title": "STMicroelectronics signs second multi-billion-dollar deal to supply AWS with AI data center lasers",
+        "url": "https://www.digitimes.com/news/a20261217PR201/aws-stmicroelectronics-amazon-data-center-data.html",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "id": "Toppan",
+      "tier": "up",
+      "label": "Toppan 凸版",
+      "sub": "傳攜博通建玻璃基板線",
+      "region": "JP",
+      "mentions": 6,
+      "news": {
+        "id": 11949,
+        "title": "【動物農莊】博通擴大玻璃基板供應鏈！ 三星電機迎來日本強敵Toppan",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778429_ZGW5TMXI13OG7RLUR5G8A",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "Accton",
+      "tier": "down",
+      "label": "智邦 Accton",
+      "sub": "遭誤列實體清單",
+      "region": "TW",
+      "news": {
+        "id": 12382,
+        "title": "AWS掃到多事之秋？ 台系ASIC伺服器組裝、散熱、滑軌鏈「出貨正常」",
+        "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779207_QT33QPGSL0SMDD8SO9PZL",
+        "date": "2026-12-23"
+      },
+      "mentions": 3
+    },
+    {
+      "id": "Kawasaki",
+      "tier": "down",
+      "label": "川崎重工",
+      "sub": "攜鴻海合資機器人",
+      "region": "JP",
+      "news": {
+        "id": 12350,
+        "title": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia",
+        "url": "https://www.digitimes.com/news/a20261224PD210/foxconn-subsidiary-nvidia-automation-robot.html",
+        "date": "2026-12-24"
+      },
+      "mentions": 2
+    },
+    {
+      "id": "Panmnesia",
+      "tier": "down",
+      "label": "Panmnesia",
+      "sub": "攜 AMD 探索 CXL",
+      "region": "KR",
+      "news": {
+        "id": 12348,
+        "title": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release",
+        "url": "https://www.digitimes.com/news/a20261224VL205/cxl-switch-amd-production-data-center.html",
+        "date": "2026-12-24"
+      },
+      "mentions": 2
+    },
+    {
+      "id": "GlobalWafers",
+      "tier": "up",
+      "label": "環球晶 GlobalWafers",
+      "sub": "美光認購可轉債",
+      "region": "TW",
+      "news": {
+        "id": 12436,
+        "title": "美光為何願以每股至少 900 元認購環球晶可轉債？徐秀蘭解析 10 年長約布局",
+        "url": "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds/",
+        "date": "2026-12-26"
+      },
+      "mentions": 4
+    },
+    {
+      "id": "Noetra",
+      "tier": "down",
+      "label": "Noetra",
+      "sub": "日本擬編 8,577 億日圓",
+      "region": "JP",
+      "news": {
+        "id": 12242,
+        "title": "Japan accelerates physical AI infrastructure as Noetra set to win support to buy Nvidia GPUs",
+        "url": "https://www.digitimes.com/news/a20261223PD235/2027-budget-nvidia-rapidus.html",
+        "date": "2026-12-23"
+      },
+      "mentions": 3
+    }
+  ],
+  "edges": [
+    {
+      "from": "Ajinomoto",
+      "to": "Ibiden",
+      "type": "supply",
+      "label": "ABF 樹脂材料"
+    },
+    {
+      "from": "Ajinomoto",
+      "to": "Shinko",
+      "type": "supply",
+      "label": "ABF 樹脂材料"
+    },
+    {
+      "from": "Ajinomoto",
+      "to": "Unimicron",
+      "type": "supply",
+      "label": "ABF 樹脂膜"
+    },
+    {
+      "from": "Ibiden",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "高階 ABF 載板"
+    },
+    {
+      "from": "Shinko",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "先進封裝載板"
+    },
+    {
+      "from": "Unimicron",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "CoWoS 載板"
+    },
+    {
+      "from": "ASML",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "EUV 設備 · 遭點名供應不足"
+    },
+    {
+      "from": "ASML",
+      "to": "Samsung",
+      "type": "supply",
+      "label": "High-NA EUV 18nm 間距佈線"
+    },
+    {
+      "from": "ASML",
+      "to": "SKHynix",
+      "type": "supply",
+      "label": "EUV 設備 · 備件漲價 10%"
+    },
+    {
+      "from": "TEL",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "晶圓塗佈與清洗設備"
+    },
+    {
+      "from": "LamResearch",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "薄膜沉積與蝕刻 · 遭點名供應不足"
+    },
+    {
+      "from": "BESI",
+      "to": "SKHynix",
+      "type": "supply",
+      "label": "傳獲首批 HBM 混合鍵合設備單"
+    },
+    {
+      "from": "BESI",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "3D IC 混合鍵合機"
+    },
+    {
+      "from": "AMAT",
+      "to": "SKHynix",
+      "type": "alliance",
+      "label": "EPIC Center HBM 合作"
+    },
+    {
+      "from": "AMAT",
+      "to": "Micron",
+      "type": "alliance",
+      "label": "EPIC Center DRAM 合作"
+    },
+    {
+      "from": "AMAT",
+      "to": "Samsung",
+      "type": "alliance",
+      "label": "EPIC Center 設備研發"
+    },
+    {
+      "from": "AMAT",
+      "to": "BESI",
+      "type": "alliance",
+      "label": "擴大合作 · 持股 9%"
+    },
+    {
+      "from": "ASML",
+      "to": "BESI",
+      "type": "competition",
+      "label": "混合鍵合技術競合"
+    },
+    {
+      "from": "TSMC",
+      "to": "ASE",
+      "type": "alliance",
+      "label": "CoWoS-S/R 外包合作"
+    },
+    {
+      "from": "TSMC",
+      "to": "Amkor",
+      "type": "alliance",
+      "label": "亞利桑那州封測合作"
+    },
+    {
+      "from": "TSMC",
+      "to": "KYEC",
+      "type": "alliance",
+      "label": "AI 晶片 CP/FT 測試委外"
+    },
+    {
+      "from": "ASE",
+      "to": "Amkor",
+      "type": "competition",
+      "label": "全球先進封測競合"
+    },
+    {
+      "from": "SKHynix",
+      "to": "Samsung",
+      "type": "competition",
+      "label": "DRAM 市佔 28% vs 三星 38%"
+    },
+    {
+      "from": "SKHynix",
+      "to": "Micron",
+      "type": "competition",
+      "label": "HBM 龍頭與產能爭奪"
+    },
+    {
+      "from": "Samsung",
+      "to": "Micron",
+      "type": "competition",
+      "label": "DRAM 市佔 38% vs 美光 22%"
+    },
+    {
+      "from": "TSMC",
+      "to": "JCET",
+      "type": "hostility",
+      "label": "先進製程美規設備限制"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "Rubin 代工 · 傳要求研擬 3D DRAM"
+    },
+    {
+      "from": "Broadcom",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "動土典禮要求更多晶圓"
+    },
+    {
+      "from": "AMD",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "亞利桑那出貨數百萬顆 EPYC"
+    },
+    {
+      "from": "Intel",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "夥伴關係 · 外部代工釋單"
+    },
+    {
+      "from": "Apple",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "亞利桑那最大客戶 · 逾 1 億顆"
+    },
+    {
+      "from": "MTK",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "A14 製程測試晶片"
+    },
+    {
+      "from": "AMD",
+      "to": "ASE",
+      "type": "cooperation",
+      "label": "MI450 部分封裝委外"
+    },
+    {
+      "from": "Broadcom",
+      "to": "ASE",
+      "type": "cooperation",
+      "label": "客製化 ASIC 封裝"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "KYEC",
+      "type": "cooperation",
+      "label": "Rubin 測試 · 支持德州測試產能"
+    },
+    {
+      "from": "Intel",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "NVIDIA 投資 50 億美金"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "AMD",
+      "type": "competition",
+      "label": "GPU 與 Vera CPU 雙線競爭"
+    },
+    {
+      "from": "Broadcom",
+      "to": "Intel",
+      "type": "competition",
+      "label": "自研 ASIC vs 通用晶片"
+    },
+    {
+      "from": "SKHynix",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "HBM4E 8 層量產 · 傳需求轉向"
+    },
+    {
+      "from": "Samsung",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "12 層 HBM4E 傳通過驗證"
+    },
+    {
+      "from": "Micron",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "HBM4 高毛利合約出貨"
+    },
+    {
+      "from": "Google",
+      "to": "Broadcom",
+      "type": "cooperation",
+      "label": "TPU 客製化 · 8i Max 傳下修"
+    },
+    {
+      "from": "Meta",
+      "to": "AMD",
+      "type": "cooperation",
+      "label": "MI450 6GW · Muse 帶動 EPYC"
+    },
+    {
+      "from": "Meta",
+      "to": "Broadcom",
+      "type": "cooperation",
+      "label": "MTIA 晶片客製化"
+    },
+    {
+      "from": "Meta",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "Rubin 算力集群採購"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Dell",
+      "type": "cooperation",
+      "label": "AI 訂單 KYC 盡職調查"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "HPE",
+      "type": "cooperation",
+      "label": "Enterprise AI 伺服器"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "SMCI",
+      "type": "cooperation",
+      "label": "通知暫停東南亞 AI 伺服器出貨"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Lenovo",
+      "type": "cooperation",
+      "label": "Vera Rubin NVL72 出貨"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Foxconn",
+      "type": "cooperation",
+      "label": "出貨審查大致未受波及"
+    },
+    {
+      "from": "CoreWeave",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "GPU 雲端算力大採購"
+    },
+    {
+      "from": "CoreWeave",
+      "to": "SMCI",
+      "type": "cooperation",
+      "label": "伺服器硬體整櫃採購"
+    },
+    {
+      "from": "Foxconn",
+      "to": "Dell",
+      "type": "cooperation",
+      "label": "AI 伺服器 L10/L11 組裝"
+    },
+    {
+      "from": "Foxconn",
+      "to": "HPE",
+      "type": "cooperation",
+      "label": "AI 伺服器代工製造"
+    },
+    {
+      "from": "Foxconn",
+      "to": "SMCI",
+      "type": "cooperation",
+      "label": "主板與機殼代工"
+    },
+    {
+      "from": "Dell",
+      "to": "SMCI",
+      "type": "competition",
+      "label": "AI 伺服器市佔率爭奪"
+    },
+    {
+      "from": "Dell",
+      "to": "HPE",
+      "type": "competition",
+      "label": "企業級 AI 伺服器競爭"
+    },
+    {
+      "from": "Lenovo",
+      "to": "Dell",
+      "type": "competition",
+      "label": "全球品牌伺服器競爭"
+    },
+    {
+      "from": "Netlist",
+      "to": "Micron",
+      "type": "cooperation",
+      "label": "6 億美元和解 · HBM 授權 5 年"
+    },
+    {
+      "from": "Netlist",
+      "to": "NVIDIA",
+      "type": "hostility",
+      "label": "HBM 專利訴訟 (下游)"
+    },
+    {
+      "from": "Netlist",
+      "to": "Broadcom",
+      "type": "hostility",
+      "label": "HBM 專利訴訟 (下游)"
+    },
+    {
+      "from": "Netlist",
+      "to": "Google",
+      "type": "hostility",
+      "label": "HBM 專利訴訟 (下游)"
+    },
+    {
+      "from": "SKHynix",
+      "to": "Winpac",
+      "type": "cooperation",
+      "label": "DDR4/DDR5 封裝委外"
+    },
+    {
+      "from": "Google",
+      "to": "MTK",
+      "type": "cooperation",
+      "label": "傳合作 TPU 客製 HBM5 base die"
+    },
+    {
+      "from": "AMD",
+      "to": "HPE",
+      "type": "supply",
+      "label": "Helios AI 機櫃"
+    },
+    {
+      "from": "Vultr",
+      "to": "HPE",
+      "type": "cooperation",
+      "label": "12 億美元 Helios 機櫃"
+    },
+    {
+      "from": "Huawei",
+      "to": "JCET",
+      "type": "cooperation",
+      "label": "ASIC 加速器封裝"
+    },
+    {
+      "from": "Google",
+      "to": "NVIDIA",
+      "type": "competition",
+      "label": "TorchTPU 挑戰 CUDA"
+    },
+    {
+      "from": "AWS",
+      "to": "NVIDIA",
+      "type": "competition",
+      "label": "Trainium3 對外銷售挑戰 NVIDIA"
+    },
+    {
+      "from": "Terafab",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "魏哲家證實正洽談"
+    },
+    {
+      "from": "Tesla",
+      "to": "Terafab",
+      "type": "alliance",
+      "label": "SpaceX、Tesla 支持的晶片計畫"
+    },
+    {
+      "from": "Qualcomm",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "2 款旗艦平台 2nm 代工"
+    },
+    {
+      "from": "TSMC",
+      "to": "Samsung",
+      "type": "competition",
+      "label": "德州先進製程擴產競賽"
+    },
+    {
+      "from": "Broadcom",
+      "to": "Anthropic",
+      "type": "alliance",
+      "label": "630 億美元融資 · 設備殘值支持"
+    },
+    {
+      "from": "Micron",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "NVHBM base die 外部代工"
+    },
+    {
+      "from": "Huawei",
+      "to": "NVIDIA",
+      "type": "competition",
+      "label": "UnifiedBus 免費授權拉攏生態"
+    },
+    {
+      "from": "MTK",
+      "to": "Samsung",
+      "type": "cooperation",
+      "label": "天璣 9500 搭載 Tab S12"
+    },
+    {
+      "from": "GF",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "CoWoS 矽中介層 · 20 億美元"
+    },
+    {
+      "from": "Broadcom",
+      "to": "OpenAI",
+      "type": "alliance",
+      "label": "洽逾 500 億美元晶片融資"
+    },
+    {
+      "from": "OpenAI",
+      "to": "Broadcom",
+      "type": "cooperation",
+      "label": "共同開發客製 AI 晶片"
+    },
+    {
+      "from": "SpaceX",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "傳明年採購約 2,500 億美元晶片"
+    },
+    {
+      "from": "SpaceX",
+      "to": "Terafab",
+      "type": "alliance",
+      "label": "與 Tesla、英特爾合資"
+    },
+    {
+      "from": "Intel",
+      "to": "Terafab",
+      "type": "alliance",
+      "label": "持續參與 Terafab"
+    },
+    {
+      "from": "Oracle",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "融資採購 AI 晶片"
+    },
+    {
+      "from": "Vicor",
+      "to": "Foxconn",
+      "type": "hostility",
+      "label": "VPD 337 調查"
+    },
+    {
+      "from": "Vicor",
+      "to": "Delta",
+      "type": "hostility",
+      "label": "VPD 337 調查"
+    },
+    {
+      "from": "Vicor",
+      "to": "Luxshare",
+      "type": "hostility",
+      "label": "VPD 337 調查"
+    },
+    {
+      "from": "Samsung",
+      "to": "AMD",
+      "type": "supply",
+      "label": "HBM 供應合作"
+    },
+    {
+      "from": "SKHynix",
+      "to": "AMD",
+      "type": "supply",
+      "label": "HBM 供應合作"
+    },
+    {
+      "from": "AMD",
+      "to": "Samsung",
+      "type": "cooperation",
+      "label": "探索晶圓代工合作"
+    },
+    {
+      "from": "Samsung",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "HBM base die 傳採台積電 3nm"
+    },
+    {
+      "from": "CXMT",
+      "to": "Samsung",
+      "type": "competition",
+      "label": "傳量產 HBM3E 挑戰主導權"
+    },
+    {
+      "from": "Huawei",
+      "to": "DeepSeek",
+      "type": "supply",
+      "label": "DeepSeek 加速轉向華為晶片"
+    },
+    {
+      "from": "Rapidus",
+      "to": "TSMC",
+      "type": "competition",
+      "label": "搶攻先進製程客戶"
+    },
+    {
+      "from": "Microsoft",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "Surface 搭 RTX Spark N1X"
+    },
+    {
+      "from": "AMAT",
+      "to": "Intel",
+      "type": "cooperation",
+      "label": "互連微縮與 Foveros 3D"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Figure",
+      "type": "alliance",
+      "label": "傳追加投資 10 億美元"
+    },
+    {
+      "from": "Google",
+      "to": "Marvell",
+      "type": "cooperation",
+      "label": "TPU 帶動 XPU 商機"
+    },
+    {
+      "from": "AWS",
+      "to": "Marvell",
+      "type": "cooperation",
+      "label": "Trainium 帶動 XPU 商機"
+    },
+    {
+      "from": "Microsoft",
+      "to": "Marvell",
+      "type": "cooperation",
+      "label": "Maia 帶動 XPU 商機"
+    },
+    {
+      "from": "Hanmi",
+      "to": "Semco",
+      "type": "supply",
+      "label": "245 億韓元設備訂單"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Semco",
+      "type": "alliance",
+      "label": "共同投資世宗、釜山載板產線"
+    },
+    {
+      "from": "Tesla",
+      "to": "Semco",
+      "type": "alliance",
+      "label": "傳合投 3.7 兆韓元擴 ABF"
+    },
+    {
+      "from": "Semco",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "AI 晶片載板長期供貨"
+    },
+    {
+      "from": "Unimicron",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "景碩獲 13 億美元擴產資金"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "ASE",
+      "type": "cooperation",
+      "label": "矽品 CPO 產能擴充"
+    },
+    {
+      "from": "Infineon",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "GaN 高壓 IBC 供電方案"
+    },
+    {
+      "from": "Fujifilm",
+      "to": "Samsung",
+      "type": "supply",
+      "label": "EUV 光阻、CMP 研磨液"
+    },
+    {
+      "from": "NTT",
+      "to": "Shinko",
+      "type": "alliance",
+      "label": "AI 光互連一條龍量產鏈"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Nokia",
+      "type": "cooperation",
+      "label": "GTC 柏林宣布合作"
+    },
+    {
+      "from": "SMCI",
+      "to": "Nokia",
+      "type": "cooperation",
+      "label": "Aerial RAN 邊緣方案"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Modal",
+      "type": "supply",
+      "label": "Vera CPU 訂單"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Intel",
+      "type": "competition",
+      "label": "Vera CPU 搶伺服器 CPU"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Meta",
+      "type": "alliance",
+      "label": "擬認購 Meta A 類普通股"
+    },
+    {
+      "from": "AMD",
+      "to": "Meta",
+      "type": "alliance",
+      "label": "擬認購 Meta A 類普通股"
+    },
+    {
+      "from": "Broadcom",
+      "to": "Meta",
+      "type": "alliance",
+      "label": "擬認購 Meta A 類普通股"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "CoreWeave",
+      "type": "alliance",
+      "label": "持股約一成 · 投資 20 億美元"
+    },
+    {
+      "from": "Google",
+      "to": "Meta",
+      "type": "supply",
+      "label": "Meta 擬經 Crux 租 375MW TPU"
+    },
+    {
+      "from": "Tesla",
+      "to": "SpaceX",
+      "type": "alliance",
+      "label": "合併談判終止 · 委員會解散"
+    },
+    {
+      "from": "CXMT",
+      "to": "Micron",
+      "type": "competition",
+      "label": "4F² vs 3D DRAM 路線"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Nscale",
+      "type": "alliance",
+      "label": "信用擔保進度停滯"
+    },
+    {
+      "from": "Nscale",
+      "to": "Anthropic",
+      "type": "cooperation",
+      "label": "Monarch 停工 · 承諾近 450 億美元"
+    },
+    {
+      "from": "Marvell",
+      "to": "Lumentum",
+      "type": "alliance",
+      "label": "1,150 億美元收購 · 拚 2027 完成"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Lumentum",
+      "type": "alliance",
+      "label": "曾投資 20 億美元"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Naver",
+      "type": "alliance",
+      "label": "10 億美元入股約 4.54%"
+    },
+    {
+      "from": "Faraday",
+      "to": "Samsung",
+      "type": "cooperation",
+      "label": "2 奈米 ASIC 代工訂單"
+    },
+    {
+      "from": "Arm",
+      "to": "Meta",
+      "type": "cooperation",
+      "label": "共同開發伺服器 CPU"
+    },
+    {
+      "from": "Oracle",
+      "to": "Cerebras",
+      "type": "cooperation",
+      "label": "2027 年起雲端提供 Cerebras"
+    },
+    {
+      "from": "Ibiden",
+      "to": "Intel",
+      "type": "supply",
+      "label": "2029 年起供應 AI 封裝載板"
+    },
+    {
+      "from": "Google",
+      "to": "Foxconn",
+      "type": "cooperation",
+      "label": "TPU 部署縮短至半年"
+    },
+    {
+      "from": "Anthropic",
+      "to": "AWS",
+      "type": "cooperation",
+      "label": "Trainium 納入多平台資源池"
+    },
+    {
+      "from": "Anthropic",
+      "to": "Google",
+      "type": "cooperation",
+      "label": "TPU 納入多平台資源池"
+    },
+    {
+      "from": "Oracle",
+      "to": "Microsoft",
+      "type": "supply",
+      "label": "AI 算力租約傳不續約"
+    },
+    {
+      "from": "Microsoft",
+      "to": "Nscale",
+      "type": "cooperation",
+      "label": "傳放棄德州擴租選擇權"
+    },
+    {
+      "from": "AMD",
+      "to": "FuriosaAI",
+      "type": "cooperation",
+      "label": "首爾異質 AI 叢集"
+    },
+    {
+      "from": "AMD",
+      "to": "Naver",
+      "type": "supply",
+      "label": "Naver Cloud 約 3.5 萬台 EPYC"
+    },
+    {
+      "from": "Winbond",
+      "to": "Infineon",
+      "type": "alliance",
+      "label": "收購記憶體事業 · 未定案"
+    },
+    {
+      "from": "JNTC",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "傳供 TGV 玻璃基板樣品"
+    },
+    {
+      "from": "Tesla",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "SI5 3/2 奈米代工"
+    },
+    {
+      "from": "Tesla",
+      "to": "Samsung",
+      "type": "cooperation",
+      "label": "SI5 代工 · SI6 至 2033"
+    },
+    {
+      "from": "Google",
+      "to": "Qualcomm",
+      "type": "alliance",
+      "label": "Alphabet 持股約 5.48 億美元"
+    },
+    {
+      "from": "Qualcomm",
+      "to": "AWS",
+      "type": "supply",
+      "label": "最多 600 億美元晶片採購"
+    },
+    {
+      "from": "Hoya",
+      "to": "Samsung",
+      "type": "supply",
+      "label": "EUV 光罩基板 · 傳 2027 難足量"
+    },
+    {
+      "from": "DEEPX",
+      "to": "Samsung",
+      "type": "cooperation",
+      "label": "DX-M2 採 2 奈米投片"
+    },
+    {
+      "from": "TSMC",
+      "to": "Anthropic",
+      "type": "alliance",
+      "label": "認購最多 5 億美元"
+    },
+    {
+      "from": "TSMC",
+      "to": "OpenAI",
+      "type": "alliance",
+      "label": "認購最多 5 億美元"
+    },
+    {
+      "from": "Google",
+      "to": "Anthropic",
+      "type": "alliance",
+      "label": "IPO 私募配售 100 億美元"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Anthropic",
+      "type": "alliance",
+      "label": "IPO 私募配售 100 億美元"
+    },
+    {
+      "from": "Anthropic",
+      "to": "AMD",
+      "type": "cooperation",
+      "label": "Mythos 3 天摸索 MI355X 推論"
+    },
+    {
+      "from": "Intel",
+      "to": "SKHynix",
+      "type": "cooperation",
+      "label": "共享記憶體架構"
+    },
+    {
+      "from": "Intel",
+      "to": "Microsoft",
+      "type": "cooperation",
+      "label": "EMIB 封裝 · 多年期 Xeon 供應"
+    },
+    {
+      "from": "SKHynix",
+      "to": "Kioxia",
+      "type": "alliance",
+      "label": "12/4 前後成最大股東"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Microsoft",
+      "type": "supply",
+      "label": "Vera Rubin NVL72 上 Azure"
+    },
+    {
+      "from": "Kioxia",
+      "to": "NVIDIA",
+      "type": "cooperation",
+      "label": "NAND 用於 AI 運算驗證"
+    },
+    {
+      "from": "MTK",
+      "to": "Tesla",
+      "type": "cooperation",
+      "label": "創意傳獲 AI5 ASIC 專案"
+    },
+    {
+      "from": "YMTC",
+      "to": "Samsung",
+      "type": "cooperation",
+      "label": "傳簽 Xtacking 交互授權"
+    },
+    {
+      "from": "YMTC",
+      "to": "SKHynix",
+      "type": "cooperation",
+      "label": "傳簽 Xtacking 交互授權"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Gigabyte",
+      "type": "supply",
+      "label": "加強自主審查 · 審過才排產"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Weimob",
+      "type": "supply",
+      "label": "擬購 5,000 張 RTX PRO 5500"
+    },
+    {
+      "from": "SpaceX",
+      "to": "Anthropic",
+      "type": "supply",
+      "label": "出租約 32.5 萬顆 NVIDIA 晶片"
+    },
+    {
+      "from": "Huawei",
+      "to": "SKHynix",
+      "type": "competition",
+      "label": "混合鍵合客製 HBM 引南韓警惕"
+    },
+    {
+      "from": "Semco",
+      "to": "Samsung",
+      "type": "supply",
+      "label": "Exynos 2700 封裝基板"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Compal",
+      "type": "supply",
+      "label": "AI 伺服器出貨審查 · 仁寶否認停貨"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "ASUS",
+      "type": "supply",
+      "label": "AI 伺服器出貨審查 · 華碩稱正常"
+    },
+    {
+      "from": "Compal",
+      "to": "ASUS",
+      "type": "competition",
+      "label": "AI 伺服器代工競爭"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Cerebras",
+      "type": "cooperation",
+      "label": "GB300 prefill + CS-3 decode"
+    },
+    {
+      "from": "MiniMax",
+      "to": "Huawei",
+      "type": "cooperation",
+      "label": "M4 於昇騰 950DT 推理部署"
+    },
+    {
+      "from": "MooreThreads",
+      "to": "NVIDIA",
+      "type": "competition",
+      "label": "國產 GPU 2 萬卡叢集"
+    },
+    {
+      "from": "AMD",
+      "to": "Waymo",
+      "type": "supply",
+      "label": "x86 嵌入式處理器 · 多年期"
+    },
+    {
+      "from": "Waymo",
+      "to": "Tesla",
+      "type": "competition",
+      "label": "Robotaxi 商業化競爭"
+    },
+    {
+      "from": "AyarLabs",
+      "to": "MTK",
+      "type": "cooperation",
+      "label": "COUPE 光引擎投片"
+    },
+    {
+      "from": "TSMC",
+      "to": "AyarLabs",
+      "type": "supply",
+      "label": "COUPE 矽光子平台"
+    },
+    {
+      "from": "JCET",
+      "to": "TSMC",
+      "type": "competition",
+      "label": "XDIPE 對標 COUPE"
+    },
+    {
+      "from": "WonikIPS",
+      "to": "Samsung",
+      "type": "supply",
+      "label": "記憶體設備 · 2027 產能售罄"
+    },
+    {
+      "from": "CXMT",
+      "to": "ASR",
+      "type": "alliance",
+      "label": "1.35 億美元入股 20%"
+    },
+    {
+      "from": "TSMC",
+      "to": "Sony",
+      "type": "alliance",
+      "label": "日本合資 2,820 億日圓"
+    },
+    {
+      "from": "TSMC",
+      "to": "Microsoft",
+      "type": "supply",
+      "label": "Maia 數 GW 部署代工"
+    },
+    {
+      "from": "AWS",
+      "to": "TSMC",
+      "type": "cooperation",
+      "label": "CoWoS 首選台廠 · 籲加速擴產"
+    },
+    {
+      "from": "Samsung",
+      "to": "AWS",
+      "type": "supply",
+      "label": "洽 Trainium4 HBM4/4E"
+    },
+    {
+      "from": "SKHynix",
+      "to": "AWS",
+      "type": "supply",
+      "label": "洽 Trainium4 HBM4/4E"
+    },
+    {
+      "from": "Meta",
+      "to": "CoreWeave",
+      "type": "cooperation",
+      "label": "合約擔保 43.5 億美元貸款"
+    },
+    {
+      "from": "OpenAI",
+      "to": "NVIDIA",
+      "type": "competition",
+      "label": "自研 Jalapeño 推理晶片"
+    },
+    {
+      "from": "Apple",
+      "to": "Semco",
+      "type": "competition",
+      "label": "傳 MLCC 降價要求遭拒"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Rapidus",
+      "type": "cooperation",
+      "label": "數位分身加速晶圓廠"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "TEL",
+      "type": "cooperation",
+      "label": "AI 導入製造與封裝檢測"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Advantest",
+      "type": "cooperation",
+      "label": "AI 加速半導體測試"
+    },
+    {
+      "from": "Advantest",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "測試設備 · 獲優良供應商獎"
+    },
+    {
+      "from": "Samsung",
+      "to": "Rebellions",
+      "type": "alliance",
+      "label": "擬投資約 3,000 億韓元"
+    },
+    {
+      "from": "Hygon",
+      "to": "NVIDIA",
+      "type": "competition",
+      "label": "曙光超節點對標 GB300 NVL72"
+    },
+    {
+      "from": "SKHynix",
+      "to": "XCENA",
+      "type": "cooperation",
+      "label": "CXL 混合記憶體 · 成本降逾 7 成"
+    },
+    {
+      "from": "AMD",
+      "to": "Robotec",
+      "type": "alliance",
+      "label": "收購 · 挑戰 NVIDIA 機器人堆疊"
+    },
+    {
+      "from": "Panasonic",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "電池與電容 · 合作 20 年"
+    },
+    {
+      "from": "Amlogic",
+      "to": "Samsung",
+      "type": "supply",
+      "label": "傳供 2027 入門電視晶片"
+    },
+    {
+      "from": "CXMT",
+      "to": "HP",
+      "type": "supply",
+      "label": "考慮用於中國銷售 PC"
+    },
+    {
+      "from": "Samsung",
+      "to": "HP",
+      "type": "supply",
+      "label": "明年起改簽長期合約"
+    },
+    {
+      "from": "LamResearch",
+      "to": "Samsung",
+      "type": "cooperation",
+      "label": "High-NA 18nm 釕佈線驗證"
+    },
+    {
+      "from": "TEL",
+      "to": "SKHynix",
+      "type": "supply",
+      "label": "龍仁聚落旁擴研發據點"
+    },
+    {
+      "from": "AMAT",
+      "to": "TSMC",
+      "type": "supply",
+      "label": "遭點名設備供應不足"
+    },
+    {
+      "from": "YMTC",
+      "to": "Kioxia",
+      "type": "competition",
+      "label": "NAND 擴產 · 鎧俠首當其衝"
+    },
+    {
+      "from": "LGE",
+      "to": "Meta",
+      "type": "cooperation",
+      "label": "Instagram 轉碼 ASIC · 2H27"
+    },
+    {
+      "from": "LGE",
+      "to": "Broadcom",
+      "type": "competition",
+      "label": "擊敗博通拿下 Meta 訂單"
+    },
+    {
+      "from": "Micron",
+      "to": "Wolfspeed",
+      "type": "alliance",
+      "label": "6 億美元合作 · 2 億美元入股"
+    },
+    {
+      "from": "STMicro",
+      "to": "AWS",
+      "type": "supply",
+      "label": "光互連雷射 · 第二份數十億美元約"
+    },
+    {
+      "from": "Toppan",
+      "to": "Broadcom",
+      "type": "alliance",
+      "label": "傳合資建新加坡玻璃基板線"
+    },
+    {
+      "from": "Micron",
+      "to": "Apple",
+      "type": "supply",
+      "label": "85 億美元美製低功耗記憶體"
+    },
+    {
+      "from": "SpaceX",
+      "to": "Broadcom",
+      "type": "cooperation",
+      "label": "傳合作自研 AI 晶片 · 馬斯克否認"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "AWS",
+      "type": "supply",
+      "label": "GPU 付款期傳最長 364 天"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Anthropic",
+      "type": "supply",
+      "label": "傳融資 170 億美元採購晶片"
+    },
+    {
+      "from": "SKHynix",
+      "to": "TSMC",
+      "type": "alliance",
+      "label": "加入大型光罩開發聯盟"
+    },
+    {
+      "from": "Google",
+      "to": "OpenAI",
+      "type": "supply",
+      "label": "擬採購 TPU 降低成本"
+    },
+    {
+      "from": "Oracle",
+      "to": "OpenAI",
+      "type": "supply",
+      "label": "算力承諾佔積壓訂單約一半"
+    },
+    {
+      "from": "Samsung",
+      "to": "Broadcom",
+      "type": "cooperation",
+      "label": "傳合作面板級封裝 PLP"
+    },
+    {
+      "from": "Semco",
+      "to": "Broadcom",
+      "type": "supply",
+      "label": "玻璃基板傳通過初步測試"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "OpenAI",
+      "type": "alliance",
+      "label": "俄亥俄園區最高 1,050 億信用支持"
+    },
+    {
+      "from": "Accton",
+      "to": "AWS",
+      "type": "supply",
+      "label": "Trainium3 網通 · 出貨正常"
+    },
+    {
+      "from": "Foxconn",
+      "to": "Kawasaki",
+      "type": "alliance",
+      "label": "台灣 AI 機器人合資"
+    },
+    {
+      "from": "AMD",
+      "to": "Panmnesia",
+      "type": "cooperation",
+      "label": "CXL 3.2 跨機櫃記憶體"
+    },
+    {
+      "from": "Micron",
+      "to": "GlobalWafers",
+      "type": "alliance",
+      "label": "認購可轉債 · 10 年長約"
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Noetra",
+      "type": "supply",
+      "label": "GPU 採購 · 日本預算支持"
+    },
+    {
+      "from": "Ibiden",
+      "to": "NVIDIA",
+      "type": "supply",
+      "label": "IC 載板 · 訂單排至 2035"
+    }
+  ],
+  "analysis": {
+    "overview": "本週圖譜為 101 個節點、220 條關係,NVIDIA (56 條) 仍是最大樞紐,台積電 (35 條) 與三星 (25 條) 次之。新增節點集中在記憶體上下游與實體 AI:環球晶、Panmnesia、Noetra、川崎重工,以及被誤列實體清單的智邦;本週最大變數是 MATCH 法案把管制從晶片推到上游設備與維修。",
+    "supply": "供應關係增至 63 條。上游 Ibiden 載板訂單排至 2035 年、三星電機玻璃基板傳通過博通初測;下游 NVIDIA 供 GPU 給日本 Noetra,智邦供 AWS Trainium3 網通設備且出貨正常。景碩獲 NVIDIA 13 億美元擴產資金,顯示客戶直接出資鎖定載板產能。",
+    "cooperation": "合作關係 80 條。三星傳與博通合作面板級封裝 PLP,AMD 攜 Panmnesia 探索 CXL 3.2 跨機櫃記憶體;記憶體與封裝成為 AI 系統效能的合作重心。",
+    "alliance": "結盟關係增至 42 條:美光認購環球晶可轉債並布局 10 年長約,鴻海與川崎重工成立 AI 機器人合資,NVIDIA 對 OpenAI 俄亥俄園區提供最高 1,050 億美元信用支持。長約與資本綁定成為供應鏈常態。",
+    "competition": "競爭關係維持 28 條。記憶體端三星以 1.4 奈米試產線與 HBM4E 追趕,SK 海力士則量產 8 層 HBM4E;AI 加速器端,摩根大通估 ASIC 在主要 AI 實驗室部署中合計 52.4%,高於 NVIDIA GPU 的 28%。",
+    "hostility": "對立關係維持 7 條 (Vicor、Netlist 訴訟與台積電對中國封測的設備限制)。圖外的對立快速升高:MATCH 法案點名中芯、長鑫、長江存儲等五家中國晶片廠,中國則研議以稀土反制,日本、歐盟與荷蘭也批評其域外管制。",
+    "watch": [
+      "1/2 出口管制現代化法案生效後的執行細則與 ASML 維修許可",
+      "中國是否擴大稀土管制至含稀土的外國設備",
+      "DDR5 現貨跌破合約價後長約價格走向",
+      "CES 2027 (1/6–1/9) NVIDIA 與記憶體大廠新品"
+    ]
+  },
+  "week": "2026-W53",
+  "date": "2026-12-28"
+}
